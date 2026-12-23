@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RRB Group D — 25/25 Aptitude Master Timetable</title>
+  <title>RRB Group D — 25/25 Aptitude Timetable</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --border: #334155;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
     }
     * { box-sizing: border-box; }
     body {
@@ -18,89 +19,80 @@
       font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
       background: var(--bg);
       color: var(--text);
-      padding: 24px;
-      line-height: 1.5;
+      padding: 28px 20px;
+      line-height: 1.55;
     }
-    .container { max-width: 1400px; margin: 0 auto; }
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    /* Header */
     .header {
-      background: linear-gradient(135deg, #1d4ed8, #7c3aed, #db2777);
-      padding: 28px;
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #fff;
+      padding: 28px 32px;
       border-radius: 16px;
-      margin-bottom: 24px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+      margin-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.18);
     }
-    .header h1 { margin: 0 0 8px; font-size: 28px; }
-    .header p { margin: 0; color: #e2e8f0; font-size: 15px; }
-    .stats-grid {
+    .header h1 { margin: 0 0 6px; font-size: 26px; font-weight: 700; }
+    .header p { margin: 0; color: #dbeafe; font-size: 15px; }
+
+    /* Summary Bar */
+    .summary-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
       gap: 14px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
-    .stat-card {
+    .stat {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 16px;
+      padding: 16px 18px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
     }
-    .stat-card .label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
-    .stat-card .value { font-size: 24px; font-weight: 700; margin-top: 4px; color: #38bdf8; }
-    .slot-box {
-      background: #172554;
-      border: 1px solid #3b82f6;
+    .stat .label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; }
+    .stat .val { font-size: 22px; font-weight: 700; color: var(--accent); margin-top: 4px; }
+
+    /* Daily Slot Strip */
+    .slot-bar {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
       border-radius: 12px;
-      padding: 16px 20px;
+      padding: 14px 18px;
       margin-bottom: 24px;
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
-      justify-content: space-between;
       align-items: center;
+      gap: 10px;
+      font-size: 14px;
     }
     .slot-pill {
-      background: rgba(59, 130, 246, 0.2);
-      border: 1px solid #60a5fa;
-      padding: 6px 12px;
+      background: #fff;
+      border: 1px solid #93c5fd;
+      color: #1e40af;
+      padding: 5px 12px;
       border-radius: 999px;
+      font-weight: 600;
       font-size: 13px;
     }
-    .table-wrap {
-      overflow-x: auto;
+
+    /* Phase Cards */
+    .phase-card {
       background: var(--card);
-      border-radius: 14px;
       border: 1px solid var(--border);
-      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      border-radius: 14px;
+      margin-bottom: 22px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
     }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 1050px;
-    }
-    th {
-      background: #0f172a;
-      color: #e2e8f0;
-      text-align: left;
-      padding: 14px 12px;
-      font-size: 13px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      border-bottom: 2px solid var(--border);
-      position: sticky;
-      top: 0;
-    }
-    td {
-      padding: 12px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-      font-size: 14px;
-    }
-    tr:hover td { background: rgba(255,255,255,0.03); }
-    .phase-row td {
-      font-weight: 700;
-      font-size: 14px;
-      letter-spacing: 0.03em;
+    .phase-header {
+      padding: 14px 20px;
       color: #fff;
-      padding: 10px 14px;
+      font-weight: 700;
+      font-size: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }
     .p1 { background: linear-gradient(90deg, #0284c7, #0369a1); }
     .p2 { background: linear-gradient(90deg, #059669, #047857); }
@@ -111,467 +103,443 @@
     .p7 { background: linear-gradient(90deg, #4f46e5, #3730a3); }
     .p8 { background: linear-gradient(90deg, #0f766e, #115e59); }
 
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th {
+      background: #f1f5f9;
+      color: #334155;
+      text-align: left;
+      padding: 12px 14px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--border);
+    }
+    td {
+      padding: 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      font-size: 14px;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #f8fafc; }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    li:last-child { margin-bottom: 0; }
+
+    .day-col { width: 90px; font-weight: 700; color: #1e293b; white-space: nowrap; }
+    .topic-col { width: 190px; font-weight: 700; color: #0f172a; }
+    .qm-col { width: 115px; text-align: center; white-space: nowrap; }
+
     .badge {
       display: inline-block;
-      padding: 3px 8px;
-      border-radius: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
       font-size: 12px;
-      font-weight: 600;
-      white-space: nowrap;
+      font-weight: 700;
+      margin-bottom: 4px;
     }
-    .q-badge { background: rgba(56, 189, 248, 0.18); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); }
-    .m-badge { background: rgba(52, 211, 153, 0.18); color: #34d399; border: 1px solid rgba(52, 211, 153, 0.4); }
-    .hot { background: rgba(251, 146, 60, 0.18); color: #fb923c; border: 1px solid rgba(251, 146, 60, 0.4); font-size: 11px; padding: 2px 6px; border-radius: 4px; display: inline-block; margin-bottom: 4px; }
-    .yt-link {
+    .q-badge { background: #e0f2fe; color: #0369a1; }
+    .m-badge { background: #dcfce7; color: #15803d; }
+
+    .tag-hot {
       display: inline-block;
-      margin: 2px 4px 2px 0;
-      padding: 4px 8px;
-      background: rgba(239, 68, 68, 0.16);
-      color: #fca5a5;
-      border: 1px solid rgba(239, 68, 68, 0.35);
-      border-radius: 6px;
-      text-decoration: none;
-      font-size: 12px;
+      background: #ffedd5;
+      color: #c2410c;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+      text-transform: uppercase;
     }
-    .yt-link:hover { background: rgba(239, 68, 68, 0.3); color: #fff; }
-    .chk { width: 18px; height: 18px; cursor: pointer; accent-color: #22c55e; }
-    .done-row { opacity: 0.55; }
-    .footer-note { margin-top: 18px; color: var(--muted); font-size: 13px; }
+    .chk { width: 18px; height: 18px; cursor: pointer; accent-color: #16a34a; }
+    .done-row { background: #f0fdf4 !important; opacity: 0.7; }
+    .done-row .topic-col { text-decoration: line-through; color: #64748b; }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 12px;
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="header">
-      <h1>RRB Group D — 25/25 Aptitude (Mathematics) Master Timetable</h1>
-      <p>Daily Slot: <strong>10:00 AM – 12:00 PM (2 Hours)</strong> | Connected Topic Order | Based on 2025–2026 &amp; PYQ Shift Analysis</p>
+      <h1>RRB Group D — 25/25 Aptitude Master Timetable</h1>
+      <p>Daily Slot: <strong>10:00 AM – 12:00 PM (2 Hours)</strong> &bull; Connected Topic Sequence &bull; Target: 25 / 25 Marks</p>
     </div>
 
-    <div class="stats-grid">
-      <div class="stat-card"><div class="label">Target Score</div><div class="value">25 / 25 Marks</div></div>
-      <div class="stat-card"><div class="label">Total Syllabus Days</div><div class="value">59 Days + Mocks</div></div>
-      <div class="stat-card"><div class="label">Completed Topics</div><div class="value" id="progressCount">0 / 28</div></div>
-      <div class="stat-card"><div class="label">Negative Marking</div><div class="value">1/3rd (Accuracy First)</div></div>
+    <div class="summary-grid">
+      <div class="stat"><div class="label">Target Score</div><div class="val">25 / 25 Marks</div></div>
+      <div class="stat"><div class="label">Total Plan</div><div class="val">59 Days + Mocks</div></div>
+      <div class="stat"><div class="label">Completed</div><div class="val" id="progressCount">0 / 31</div></div>
+      <div class="stat"><div class="label">Negative Marking</div><div class="val">1/3rd (Accuracy!)</div></div>
     </div>
 
-    <div class="slot-box">
-      <strong>Daily 2-Hour Routine (10:00 AM – 12:00 PM):</strong>
-      <span class="slot-pill">10:00–10:15 Speed Drills + Recap</span>
-      <span class="slot-pill">10:15–11:05 Concept + Examples</span>
+    <div class="slot-bar">
+      <strong>10 AM – 12 PM Routine:</strong>
+      <span class="slot-pill">10:00–10:15 Speed Drills &amp; Recap</span>
+      <span class="slot-pill">10:15–11:05 Video Concept</span>
       <span class="slot-pill">11:05–11:10 Break</span>
-      <span class="slot-pill">11:10–12:00 Timed PYQs + Error Log</span>
+      <span class="slot-pill">11:10–12:00 Models &amp; PYQ Practice</span>
     </div>
 
-    <div class="table-wrap">
+    <!-- PHASE 1 -->
+    <div class="phase-card">
+      <div class="phase-header p1"><span>Phase 1: Calculation &amp; Number Foundation (Days 1–9)</span><span>4–5 Questions</span></div>
       <table>
         <thead>
-          <tr>
-            <th>Done</th>
-            <th>Day(s)</th>
-            <th>Topic</th>
-            <th>Sub-Topics to Learn</th>
-            <th>Expected Qs</th>
-            <th>Marks</th>
-            <th>High-Priority / Frequently Asked (Special Care!)</th>
-            <th>YouTube (Telugu / English)</th>
-          </tr>
+          <tr><th>Done</th><th>Day</th><th>Topic</th><th>What to Learn</th><th>Qs &amp; Marks</th><th>High-Priority / Frequently Asked</th></tr>
         </thead>
-        <tbody id="planBody">
-          <tr class="phase-row"><td colspan="8" class="p1">PHASE 1: CALCULATION &amp; NUMBER FOUNDATION (Days 1–9) — Unlocks Speed for All 25 Questions</td></tr>
+        <tbody>
           <tr>
-            <td><input type="checkbox" class="chk" data-id="t1"></td>
-            <td><strong>Day 1–2</strong></td>
-            <td><strong>Speed Maths &amp; Square/Cube Roots</strong></td>
-            <td>Tables 1–25, Squares 1–30, Cubes 1–15, Square/Cube root shortcuts, Fraction-to-% table</td>
-            <td><span class="badge q-badge">0–1 Q</span></td>
-            <td><span class="badge m-badge">0–1 Mark</span></td>
-            <td><span class="hot">HIGH PRIORITY</span><br>Non-perfect square roots, decimal square roots, 1/2 to 1/20 fraction values (saves 10–15 mins overall).</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Speed+Maths+Square+Root+RRB+Group+D">Adda247 Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Quick+Tricks+by+Sahil+Sir+Calculation+Tricks">Sahil Sir (Eng/Hin)</a>
-            </td>
+            <td><input type="checkbox" class="chk" data-id="d1"></td>
+            <td class="day-col">Day 1–2</td>
+            <td class="topic-col">Speed Maths &amp; Roots</td>
+            <td><ul><li>Tables 1–25, Squares 1–30, Cubes 1–15</li><li>Square root &amp; cube root shortcuts</li><li>Fraction-to-% table (1/2 to 1/20)</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">0–1 Q</span><br><span class="badge m-badge">0–1 Mark</span></td>
+            <td><span class="tag-hot">Speed Booster</span><ul><li>Non-perfect &amp; decimal square roots</li><li>Saves 10–15 mins across all 25 Qs</li></ul></td>
           </tr>
           <tr>
-            <td><input type="checkbox" class="chk" data-id="t2"></td>
-            <td><strong>Day 3–5</strong></td>
-            <td><strong>Number System</strong></td>
-            <td>Types of numbers, Divisibility rules, Unit digit, Remainder theorem, Indices &amp; Surds, Trailing zeros</td>
-            <td><span class="badge q-badge">1–2 Qs</span></td>
-            <td><span class="badge m-badge">1–2 Marks</span></td>
-            <td><span class="hot">MUST-NOT-MISS</span><br>Divisibility by 8, 9, 11, 72, 88; Indices like 5^(n+2)=3125; Unit digit cyclicity.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=PR+Academy+Telugu+Number+System+RRB+Group+D">PR Academy Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Number+System+RRB+Group+D">Adda247 Telugu</a>
-            </td>
+            <td><input type="checkbox" class="chk" data-id="d2"></td>
+            <td class="day-col">Day 3–5</td>
+            <td class="topic-col">Number System</td>
+            <td><ul><li>Types of numbers &amp; divisibility rules</li><li>Unit digit &amp; remainder theorem</li><li>Indices, surds &amp; trailing zeros</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1–2 Qs</span><br><span class="badge m-badge">1–2 Marks</span></td>
+            <td><span class="tag-hot">Must-Not-Miss</span><ul><li>Divisibility by 8, 9, 11, 72, 88</li><li>Indices like 5<sup>n+2</sup> = 3125</li><li>Unit digit cyclicity</li></ul></td>
           </tr>
           <tr>
-            <td><input type="checkbox" class="chk" data-id="t3"></td>
-            <td><strong>Day 6</strong></td>
-            <td><strong>Decimals &amp; Fractions</strong></td>
-            <td>Terminating vs recurring decimals, bar-to-fraction conversion, comparing fractions</td>
-            <td><span class="badge q-badge">1 Q</span></td>
-            <td><span class="badge m-badge">1 Mark</span></td>
-            <td><span class="hot">FREQUENT</span><br>Recurring/Bar decimals (e.g., 0.36 bar, 0.27 bar) &amp; ascending/descending fraction order.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Decimals+Fractions+RRB+Group+D">Adda247 Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Sahil+Sir+Decimals+Fractions+RRB+Group+D">Sahil Sir</a>
-            </td>
+            <td><input type="checkbox" class="chk" data-id="d3"></td>
+            <td class="day-col">Day 6</td>
+            <td class="topic-col">Decimals &amp; Fractions</td>
+            <td><ul><li>Terminating vs recurring decimals</li><li>Bar-to-fraction conversion</li><li>Comparing fractions quickly</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1 Q</span><br><span class="badge m-badge">1 Mark</span></td>
+            <td><span class="tag-hot">Frequent</span><ul><li>Recurring bar decimals (0.36&#773;, 0.27&#773;)</li><li>Ascending / descending order</li></ul></td>
           </tr>
           <tr>
-            <td><input type="checkbox" class="chk" data-id="t4"></td>
-            <td><strong>Day 7</strong></td>
-            <td><strong>BODMAS &amp; Simplification</strong></td>
-            <td>VBODMAS order, nested brackets (), {}, [], vinculum bar, fraction/decimal expressions</td>
-            <td><span class="badge q-badge">1–2 Qs</span></td>
-            <td><span class="badge m-badge">1–2 Marks</span></td>
-            <td><span class="hot">EVERY SHIFT</span><br>Vinculum bar + "of" before division trap; sign changes inside brackets.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Simplification+BODMAS+RRB+Group+D">Adda247 Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Sahil+Sir+BODMAS+Simplification+Railway">Sahil Sir</a>
-            </td>
+            <td><input type="checkbox" class="chk" data-id="d4"></td>
+            <td class="day-col">Day 7</td>
+            <td class="topic-col">BODMAS &amp; Simplification</td>
+            <td><ul><li>VBODMAS priority rules</li><li>Nested brackets (), {}, [] &amp; bar</li><li>Fraction &amp; decimal expressions</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1–2 Qs</span><br><span class="badge m-badge">1–2 Marks</span></td>
+            <td><span class="tag-hot">Every Shift</span><ul><li>"of" before division (&divide;) trap</li><li>Sign flips inside brackets</li></ul></td>
           </tr>
           <tr>
-            <td><input type="checkbox" class="chk" data-id="t5"></td>
-            <td><strong>Day 8–9</strong></td>
-            <td><strong>LCM &amp; HCF</strong></td>
-            <td>Prime factorization, LCM×HCF = a×b, Fractional LCM/HCF, word problems</td>
-            <td><span class="badge q-badge">1–2 Qs</span></td>
-            <td><span class="badge m-badge">1–2 Marks</span></td>
-            <td><span class="hot">HIGH PRIORITY</span><br>Bells/traffic lights ringing together, smallest/largest number leaving same remainder, LCM×HCF=a×b.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+LCM+HCF+RRB+Group+D">Adda247 Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=PR+Academy+Telugu+LCM+HCF">PR Academy Telugu</a>
-            </td>
-          </tr>
-
-          <tr class="phase-row"><td colspan="8" class="p2">PHASE 2: THE ARITHMETIC ENGINE (Days 10–19) — Core Foundation for 60%+ of Paper</td></tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t6"></td>
-            <td><strong>Day 10–12</strong></td>
-            <td><strong>Ratio, Proportion &amp; Partnership</strong></td>
-            <td>Combining A:B &amp; B:C, mean/third/fourth proportional, income-expenditure, coins, partnership</td>
-            <td><span class="badge q-badge">2 Qs</span></td>
-            <td><span class="badge m-badge">2 Marks</span></td>
-            <td><span class="hot">HIGH PRIORITY</span><br>Mean &amp; 3rd proportional, Income–Expenditure–Savings, Coin ratio, Profit = Investment × Time.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Ratio+and+Proportion+RRB+Group+D">Adda247 Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Aditya+Ranjan+Ratio+Proportion+Railway">Aditya Ranjan</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t7"></td>
-            <td><strong>Day 13</strong></td>
-            <td><strong>Averages</strong></td>
-            <td>Basic &amp; weighted average, consecutive numbers, member added/removed/replaced</td>
-            <td><span class="badge q-badge">1 Q</span></td>
-            <td><span class="badge m-badge">1 Mark</span></td>
-            <td><span class="hot">FREQUENT</span><br>Teacher/new person joins or replaces someone; wrong number misread correction.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Averages+RRB+Group+D">Adda247 Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Sahil+Sir+Average+RRB+Group+D">Sahil Sir</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t8"></td>
-            <td><strong>Day 14</strong></td>
-            <td><strong>Age Calculations</strong></td>
-            <td>Past/present/future age ratios, sum/difference of ages</td>
-            <td><span class="badge q-badge">1 Q</span></td>
-            <td><span class="badge m-badge">1 Mark</span></td>
-            <td><span class="hot">QUICK MARK</span><br>Constant age-difference ratio trick &amp; cross-multiplication method.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Problems+on+Ages+RRB+Group+D">Adda247 Telugu</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t9"></td>
-            <td><strong>Day 15–18</strong></td>
-            <td><strong>Percentage</strong></td>
-            <td>% to fraction, successive % change, price-consumption, population, elections, pass/fail</td>
-            <td><span class="badge q-badge">2–3 Qs</span></td>
-            <td><span class="badge m-badge">2–3 Marks</span></td>
-            <td><span class="hot">MOST IMPORTANT</span><br>Successive % (x+y+xy/100), Price rise vs consumption reduction, Election votes, Population growth/depreciation.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Percentage+RRB+Group+D">Adda247 Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Aditya+Ranjan+Percentage+Railway">Aditya Ranjan</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t10"></td>
-            <td><strong>Day 19</strong></td>
-            <td><strong>Phase 1 &amp; 2 Revision + Mini Test</strong></td>
-            <td>Revise all formulas &amp; error log + 25-Q timed test on Phases 1 &amp; 2</td>
-            <td><span class="badge q-badge">Checkpoint</span></td>
-            <td><span class="badge m-badge">Target 22+</span></td>
-            <td>Analyze every wrong or slow (&gt;60s) question.</td>
-            <td>Self-Test / PYQ</td>
-          </tr>
-
-          <tr class="phase-row"><td colspan="8" class="p3">PHASE 3: COMMERCIAL ARITHMETIC (Days 20–28) — Direct Application of Ratio &amp; Percentage</td></tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t11"></td>
-            <td><strong>Day 20–23</strong></td>
-            <td><strong>Profit, Loss &amp; Discount</strong></td>
-            <td>CP/SP/MP relations, successive discounts, dishonest shopkeeper, article-based CP=SP</td>
-            <td><span class="badge q-badge">2 Qs</span></td>
-            <td><span class="badge m-badge">2 Marks</span></td>
-            <td><span class="hot">EVERY SHIFT</span><br>42 CP = 36 SP type; Equivalent single discount of 20% &amp; 10%; Faulty weight (900g instead of 1kg).</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Profit+and+Loss+RRB+Group+D">Adda247 Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Sahil+Sir+Profit+and+Loss+RRB+Group+D">Sahil Sir</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t12"></td>
-            <td><strong>Day 24–25</strong></td>
-            <td><strong>Simple Interest (SI)</strong></td>
-            <td>SI = PRT/100, Amount = P + SI, money doubling/tripling, finding R or T</td>
-            <td><span class="badge q-badge">1 Q</span></td>
-            <td><span class="badge m-badge">1 Mark</span></td>
-            <td><span class="hot">FREQUENT</span><br>Sum becomes N times in T years; splitting principal at two different rates.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Simple+Interest+RRB+Group+D">Adda247 Telugu</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t13"></td>
-            <td><strong>Day 26–27</strong></td>
-            <td><strong>Compound Interest (CI) &amp; SI–CI Diff</strong></td>
-            <td>Ratio/Tree method, 2-yr &amp; 3-yr CI-SI difference, half-yearly &amp; quarterly compounding</td>
-            <td><span class="badge q-badge">1–2 Qs</span></td>
-            <td><span class="badge m-badge">1–2 Marks</span></td>
-            <td><span class="hot">CALCULATIVE TRAP</span><br>2-yr diff = P(R/100)²; 3-yr diff; Half-yearly (R/2, 2T) &amp; Quarterly (R/4, 4T).</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Compound+Interest+RRB+Group+D">Adda247 Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Sahil+Sir+Compound+Interest+RRB+Group+D">Sahil Sir</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t14"></td>
-            <td><strong>Day 28</strong></td>
-            <td><strong>Phase 3 Revision + Mini Test</strong></td>
-            <td>Revise P&amp;L, SI, CI shortcuts + 25-Q timed test</td>
-            <td><span class="badge q-badge">Checkpoint</span></td>
-            <td><span class="badge m-badge">Target 22+</span></td>
-            <td>Practice option elimination on decimal CI answers.</td>
-            <td>Self-Test / PYQ</td>
-          </tr>
-
-          <tr class="phase-row"><td colspan="8" class="p4">PHASE 4: WORK &amp; MOTION (Days 29–37) — Uses LCM Method + Speed/Efficiency Ratios</td></tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t15"></td>
-            <td><strong>Day 29–31</strong></td>
-            <td><strong>Time &amp; Work</strong></td>
-            <td>LCM method, efficiency ratios, alternate days, leaving/joining mid-way, MDH formula</td>
-            <td><span class="badge q-badge">1–2 Qs</span></td>
-            <td><span class="badge m-badge">1–2 Marks</span></td>
-            <td><span class="hot">HIGH PRIORITY</span><br>Alternate-day work; A is 50% more efficient than B; Men/Women/Days (M1D1H1/W1 = M2D2H2/W2).</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Time+and+Work+RRB+Group+D">Adda247 Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Aditya+Ranjan+Time+and+Work+Railway">Aditya Ranjan</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t16"></td>
-            <td><strong>Day 32</strong></td>
-            <td><strong>Pipes &amp; Cisterns</strong></td>
-            <td>Inlet &amp; outlet pipes (negative work), alternate opening, leak-emptying tank</td>
-            <td><span class="badge q-badge">1 Q</span></td>
-            <td><span class="badge m-badge">1 Mark</span></td>
-            <td><span class="hot">FREQUENT</span><br>2 inlet + 1 outlet pipe working together; finding tank capacity from leak rate.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Pipes+and+Cisterns+RRB+Group+D">Adda247 Telugu</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t17"></td>
-            <td><strong>Day 33–34</strong></td>
-            <td><strong>Time, Speed &amp; Distance</strong></td>
-            <td>km/h ↔ m/s, average speed, speed-time inverse ratio, early/late arrival</td>
-            <td><span class="badge q-badge">1–2 Qs</span></td>
-            <td><span class="badge m-badge">1–2 Marks</span></td>
-            <td><span class="hot">HIGH PRIORITY</span><br>Average speed = 2xy/(x+y); Early/Late office arrival formula; km/h to m/s (×5/18).</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Time+Speed+Distance+RRB+Group+D">Adda247 Telugu</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t18"></td>
-            <td><strong>Day 35</strong></td>
-            <td><strong>Problems on Trains</strong></td>
-            <td>Crossing pole/man vs platform/bridge, two trains same vs opposite direction</td>
-            <td><span class="badge q-badge">1 Q</span></td>
-            <td><span class="badge m-badge">1 Mark</span></td>
-            <td><span class="hot">EVERY SHIFT</span><br>Relative speed (S1+S2 opposite, S1-S2 same) &amp; sum of train lengths.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Trains+Problems+RRB+Group+D">Adda247 Telugu</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t19"></td>
-            <td><strong>Day 36</strong></td>
-            <td><strong>Boats &amp; Streams</strong></td>
-            <td>Downstream (u+v), Upstream (u-v), finding boat speed &amp; stream speed</td>
-            <td><span class="badge q-badge">0–1 Q</span></td>
-            <td><span class="badge m-badge">0–1 Mark</span></td>
-            <td><span class="hot">DIRECT FORMULA</span><br>Boat speed = (D+U)/2, Stream = (D-U)/2; equal distance round-trip time.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Boats+and+Streams+RRB+Group+D">Adda247 Telugu</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t20"></td>
-            <td><strong>Day 37</strong></td>
-            <td><strong>Phase 4 Revision + Mini Test</strong></td>
-            <td>Revise Work &amp; Motion + 25-Q timed test</td>
-            <td><span class="badge q-badge">Checkpoint</span></td>
-            <td><span class="badge m-badge">Target 22+</span></td>
-            <td>Watch out for unit traps (minutes vs hours, m vs km).</td>
-            <td>Self-Test / PYQ</td>
-          </tr>
-
-          <tr class="phase-row"><td colspan="8" class="p5">PHASE 5: PURE MATHS PART 1 — ALGEBRA &amp; GEOMETRY (Days 38–46)</td></tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t21"></td>
-            <td><strong>Day 38–41</strong></td>
-            <td><strong>Algebra</strong></td>
-            <td>Identities, x + 1/x patterns, linear &amp; quadratic equations (roots, discriminant)</td>
-            <td><span class="badge q-badge">1–2 Qs</span></td>
-            <td><span class="badge m-badge">1–2 Marks</span></td>
-            <td><span class="hot">HIGH PRIORITY</span><br>x + 1/x = k → x²+1/x², x³+1/x³; a³+b³ &amp; a³-b³ identities; sum/product of quadratic roots.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=PR+Academy+Telugu+Pure+Maths+Algebra+RRB+Group+D">PR Academy Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Sahil+Sir+Algebra+RRB+Group+D">Sahil Sir</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t22"></td>
-            <td><strong>Day 42–45</strong></td>
-            <td><strong>Geometry</strong></td>
-            <td>Lines &amp; parallel angles, triangles (congruence/similarity), circle chords &amp; tangents, polygons</td>
-            <td><span class="badge q-badge">1 Q</span></td>
-            <td><span class="badge m-badge">1 Mark</span></td>
-            <td><span class="hot">HIGH PRIORITY</span><br>Sum of interior angles of n-gon (n-2)×180°; Cyclic quadrilateral; Tangent-chord angles; Triangle centers.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=PR+Academy+Telugu+Geometry+RRB+Group+D">PR Academy Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=RSB+Education+Telugu+Geometry">RSB Education</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t23"></td>
-            <td><strong>Day 46</strong></td>
-            <td><strong>Phase 5 Revision + Mini Test</strong></td>
-            <td>Revise Algebra identities &amp; Geometry theorems + 25-Q test</td>
-            <td><span class="badge q-badge">Checkpoint</span></td>
-            <td><span class="badge m-badge">Target 22+</span></td>
-            <td>Memorize all 8 core algebraic identities &amp; polygon formulas.</td>
-            <td>Self-Test / PYQ</td>
-          </tr>
-
-          <tr class="phase-row"><td colspan="8" class="p6">PHASE 6: PURE MATHS PART 2 — TRIGONOMETRY &amp; MENSURATION (Days 47–55)</td></tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t24"></td>
-            <td><strong>Day 47–49</strong></td>
-            <td><strong>Trigonometry &amp; Heights/Distances</strong></td>
-            <td>Standard angles 0°–90°, basic identities, complementary angles, 30°/45°/60° elevation</td>
-            <td><span class="badge q-badge">1 Q</span></td>
-            <td><span class="badge m-badge">1 Mark</span></td>
-            <td><span class="hot">DIRECT MARKS</span><br>sin(90°-θ)=cosθ; sin²θ+cos²θ=1; exact values of sin/cos/tan at 30°, 45°, 60°.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=RSB+Education+Telugu+Trigonometry+RRB+Group+D">RSB Education Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=PR+Academy+Telugu+Trigonometry">PR Academy Telugu</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t25"></td>
-            <td><strong>Day 50–51</strong></td>
-            <td><strong>Mensuration 2D (Area &amp; Perimeter)</strong></td>
-            <td>Triangle (Heron's, equilateral), Rectangle, Square, Circle, Sector, Rhombus, Trapezium</td>
-            <td><span class="badge q-badge">1–2 Qs</span></td>
-            <td><span class="badge m-badge">1–2 Marks</span></td>
-            <td><span class="hot">VERY FREQUENT</span><br>Rhombus diagonals → Area (½ d1 d2) &amp; Perimeter; Area of paths/rings; Equilateral triangle (√3/4 a²).</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=RSB+Education+Telugu+Mensuration+RRB+Group+D">RSB Education Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Mensuration+RRB+Group+D">Adda247 Telugu</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t26"></td>
-            <td><strong>Day 52–54</strong></td>
-            <td><strong>Mensuration 3D (Volume &amp; Surface Area)</strong></td>
-            <td>Cube, Cuboid, Cylinder, Cone, Sphere, Hemisphere, melting &amp; recasting shapes</td>
-            <td><span class="badge q-badge">1–2 Qs</span></td>
-            <td><span class="badge m-badge">1–2 Marks</span></td>
-            <td><span class="hot">REVERSE TWIST</span><br>TSA/Volume given → find radius/height; Sphere melted into cones/bullets; π=22/7 divisibility by 11 trick!</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=RSB+Education+Telugu+Mensuration+3D+Volume">RSB Education Telugu</a>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Sahil+Sir+Mensuration+3D+RRB+Group+D">Sahil Sir</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t27"></td>
-            <td><strong>Day 55</strong></td>
-            <td><strong>Phase 6 Revision + Mini Test</strong></td>
-            <td>Revise all 2D/3D formulas &amp; Trig table + 25-Q test</td>
-            <td><span class="badge q-badge">Checkpoint</span></td>
-            <td><span class="badge m-badge">Target 23+</span></td>
-            <td>Test yourself on writing all 3D CSA/TSA/Volume formulas in 3 mins.</td>
-            <td>Self-Test / PYQ</td>
-          </tr>
-
-          <tr class="phase-row"><td colspan="8" class="p7">PHASE 7: STATISTICS &amp; QUICK-WIN MISC (Days 56–59)</td></tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t28"></td>
-            <td><strong>Day 56–57</strong></td>
-            <td><strong>Elementary Statistics &amp; DI</strong></td>
-            <td>Mean, Median, Mode, Range, Variance/SD basics, simple Table/Bar DI</td>
-            <td><span class="badge q-badge">1 Q</span></td>
-            <td><span class="badge m-badge">1 Mark</span></td>
-            <td><span class="hot">FREE MARK</span><br>Empirical formula: Mode = 3·Median − 2·Mean; Range = Max − Min; Median after sorting!</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Statistics+Mean+Median+Mode+RRB+Group+D">Adda247 Telugu</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t29"></td>
-            <td><strong>Day 58</strong></td>
-            <td><strong>Calendar &amp; Clock</strong></td>
-            <td>Odd days, leap year rules, angle between hands, mirror/water clock time</td>
-            <td><span class="badge q-badge">0–1 Q</span></td>
-            <td><span class="badge m-badge">0–1 Mark</span></td>
-            <td><span class="hot">BONUS FOR REASONING</span><br>Angle = |30H − 5.5M|; Day of a given date using odd days.</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+Calendar+Clock+RRB+Group+D">Adda247 Telugu</a>
-            </td>
-          </tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t30"></td>
-            <td><strong>Day 59</strong></td>
-            <td><strong>Full Formula Sheet &amp; Error-Log Revision</strong></td>
-            <td>Full 1-hour formula sweep + re-solve every Error Log question from Days 1–58</td>
-            <td><span class="badge q-badge">Full Sweep</span></td>
-            <td><span class="badge m-badge">25/25 Ready</span></td>
-            <td>Zero new topics today—consolidate everything!</td>
-            <td>Your Notes</td>
-          </tr>
-
-          <tr class="phase-row"><td colspan="8" class="p8">PHASE 8: 2025–2026 PYQ SHIFTS &amp; TIMED MOCK MASTERY (Day 60 Onwards)</td></tr>
-          <tr>
-            <td><input type="checkbox" class="chk" data-id="t31"></td>
-            <td><strong>Day 60+</strong></td>
-            <td><strong>Full 25-Q Sectional Mocks &amp; 2025–26 PYQs</strong></td>
-            <td>Solve 25 Maths Qs in 20–22 mins → 40 mins deep analysis → Sunday full Error-Log review</td>
-            <td><span class="badge q-badge">25 Qs / Mock</span></td>
-            <td><span class="badge m-badge">Target: 25/25</span></td>
-            <td><span class="hot">EXAM STRATEGY</span><br>Skip/flag the 2–3 lengthy traps in Round 1; finish 22 fast Qs in 15 mins, then attack flagged Qs!</td>
-            <td>
-              <a class="yt-link" target="_blank" href="https://www.youtube.com/results?search_query=Adda247+Telugu+RRB+Group+D+Maths+Marathon">Adda247 Telugu Marathon</a>
-            </td>
+            <td><input type="checkbox" class="chk" data-id="d5"></td>
+            <td class="day-col">Day 8–9</td>
+            <td class="topic-col">LCM &amp; HCF</td>
+            <td><ul><li>Prime factorization method</li><li>LCM &times; HCF = a &times; b</li><li>Fractional LCM &amp; HCF</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1–2 Qs</span><br><span class="badge m-badge">1–2 Marks</span></td>
+            <td><span class="tag-hot">High Priority</span><ul><li>Bells / traffic lights ringing together</li><li>Smallest number leaving same remainder</li></ul></td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <p class="footer-note">Tip: Click the checkboxes as you finish each topic — your progress is saved automatically in your browser! Total Expected Questions across all topics = <strong>25 Questions (25 Marks)</strong>.</p>
+    <!-- PHASE 2 -->
+    <div class="phase-card">
+      <div class="phase-header p2"><span>Phase 2: The Arithmetic Engine (Days 10–19)</span><span>6–7 Questions</span></div>
+      <table>
+        <thead>
+          <tr><th>Done</th><th>Day</th><th>Topic</th><th>What to Learn</th><th>Qs &amp; Marks</th><th>High-Priority / Frequently Asked</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d6"></td>
+            <td class="day-col">Day 10–12</td>
+            <td class="topic-col">Ratio, Proportion &amp; Partnership</td>
+            <td><ul><li>Combining ratios (A:B, B:C)</li><li>Mean, 3rd &amp; 4th proportional</li><li>Income-expenditure, coins, partnership</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">2 Qs</span><br><span class="badge m-badge">2 Marks</span></td>
+            <td><span class="tag-hot">High Priority</span><ul><li>Mean &amp; 3rd proportional</li><li>Income–Expenditure–Savings</li><li>Profit = Investment &times; Time</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d7"></td>
+            <td class="day-col">Day 13</td>
+            <td class="topic-col">Averages</td>
+            <td><ul><li>Basic &amp; weighted average</li><li>Consecutive even/odd/natural numbers</li><li>Member joined / left / replaced</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1 Q</span><br><span class="badge m-badge">1 Mark</span></td>
+            <td><span class="tag-hot">Frequent</span><ul><li>Teacher / new person joins or replaces</li><li>Wrong number misread correction</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d8"></td>
+            <td class="day-col">Day 14</td>
+            <td class="topic-col">Age Calculations</td>
+            <td><ul><li>Past, present &amp; future age ratios</li><li>Sum &amp; difference of ages</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1 Q</span><br><span class="badge m-badge">1 Mark</span></td>
+            <td><span class="tag-hot">Quick Mark</span><ul><li>Constant age-difference trick</li><li>Cross-multiplication ratio method</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d9"></td>
+            <td class="day-col">Day 15–18</td>
+            <td class="topic-col">Percentage</td>
+            <td><ul><li>% &harr; Fraction conversions</li><li>Successive % change</li><li>Price-consumption, population, elections, pass/fail</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">2–3 Qs</span><br><span class="badge m-badge">2–3 Marks</span></td>
+            <td><span class="tag-hot">Most Important</span><ul><li>Successive % (x + y + xy/100)</li><li>Price rise vs consumption cut</li><li>Election &amp; population problems</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d10"></td>
+            <td class="day-col">Day 19</td>
+            <td class="topic-col">Phase 1 &amp; 2 Revision + Test</td>
+            <td><ul><li>Revise formulas &amp; Error Log</li><li>Solve 25-Q timed checkpoint test</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">Checkpoint</span><br><span class="badge m-badge">Target 22+</span></td>
+            <td><ul><li>Review every wrong or slow (&gt;60s) question</li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- PHASE 3 -->
+    <div class="phase-card">
+      <div class="phase-header p3"><span>Phase 3: Commercial Arithmetic (Days 20–28)</span><span>4–5 Questions</span></div>
+      <table>
+        <thead>
+          <tr><th>Done</th><th>Day</th><th>Topic</th><th>What to Learn</th><th>Qs &amp; Marks</th><th>High-Priority / Frequently Asked</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d11"></td>
+            <td class="day-col">Day 20–23</td>
+            <td class="topic-col">Profit, Loss &amp; Discount</td>
+            <td><ul><li>CP, SP &amp; MP relationships</li><li>Successive discounts</li><li>Dishonest shopkeeper &amp; CP=SP articles</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">2 Qs</span><br><span class="badge m-badge">2 Marks</span></td>
+            <td><span class="tag-hot">Every Shift</span><ul><li>42 CP = 36 SP type</li><li>Equivalent discount (20% &amp; 10%)</li><li>Faulty weight (900g for 1kg)</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d12"></td>
+            <td class="day-col">Day 24–25</td>
+            <td class="topic-col">Simple Interest (SI)</td>
+            <td><ul><li>SI = (P &times; R &times; T) / 100</li><li>Money doubling / tripling</li><li>Finding Rate or Time</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1 Q</span><br><span class="badge m-badge">1 Mark</span></td>
+            <td><span class="tag-hot">Frequent</span><ul><li>Sum becomes N times in T years</li><li>Splitting principal at two rates</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d13"></td>
+            <td class="day-col">Day 26–27</td>
+            <td class="topic-col">Compound Interest (CI)</td>
+            <td><ul><li>Ratio / Tree method</li><li>2-yr &amp; 3-yr CI–SI difference</li><li>Half-yearly &amp; quarterly compounding</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1–2 Qs</span><br><span class="badge m-badge">1–2 Marks</span></td>
+            <td><span class="tag-hot">Calculative Trap</span><ul><li>2-yr diff = P(R/100)&sup2;</li><li>3-yr CI–SI difference</li><li>Half-yearly (R/2, 2T)</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d14"></td>
+            <td class="day-col">Day 28</td>
+            <td class="topic-col">Phase 3 Revision + Test</td>
+            <td><ul><li>Revise P&amp;L, SI, CI shortcuts</li><li>Solve 25-Q timed checkpoint test</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">Checkpoint</span><br><span class="badge m-badge">Target 22+</span></td>
+            <td><ul><li>Practice option elimination on decimal CI</li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- PHASE 4 -->
+    <div class="phase-card">
+      <div class="phase-header p4"><span>Phase 4: Work &amp; Motion (Days 29–37)</span><span>4–5 Questions</span></div>
+      <table>
+        <thead>
+          <tr><th>Done</th><th>Day</th><th>Topic</th><th>What to Learn</th><th>Qs &amp; Marks</th><th>High-Priority / Frequently Asked</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d15"></td>
+            <td class="day-col">Day 29–31</td>
+            <td class="topic-col">Time &amp; Work</td>
+            <td><ul><li>LCM &amp; Efficiency method</li><li>Alternate-day work &amp; leaving mid-way</li><li>MDH formula</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1–2 Qs</span><br><span class="badge m-badge">1–2 Marks</span></td>
+            <td><span class="tag-hot">High Priority</span><ul><li>Alternate-day work</li><li>Efficiency % (A is 50% more efficient)</li><li>M1&middot;D1&middot;H1 / W1 = M2&middot;D2&middot;H2 / W2</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d16"></td>
+            <td class="day-col">Day 32</td>
+            <td class="topic-col">Pipes &amp; Cisterns</td>
+            <td><ul><li>Inlet &amp; outlet (negative work)</li><li>Alternate pipe opening &amp; leaks</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1 Q</span><br><span class="badge m-badge">1 Mark</span></td>
+            <td><span class="tag-hot">Frequent</span><ul><li>2 inlet + 1 outlet pipe together</li><li>Tank capacity from leak rate</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d17"></td>
+            <td class="day-col">Day 33–34</td>
+            <td class="topic-col">Time, Speed &amp; Distance</td>
+            <td><ul><li>km/h &harr; m/s (&times;5/18, &times;18/5)</li><li>Average speed &amp; inverse ratio</li><li>Early / late arrival problems</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1–2 Qs</span><br><span class="badge m-badge">1–2 Marks</span></td>
+            <td><span class="tag-hot">High Priority</span><ul><li>Average speed = 2xy / (x+y)</li><li>Early / late office arrival formula</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d18"></td>
+            <td class="day-col">Day 35</td>
+            <td class="topic-col">Problems on Trains</td>
+            <td><ul><li>Crossing pole/man vs platform</li><li>Two trains same vs opposite direction</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1 Q</span><br><span class="badge m-badge">1 Mark</span></td>
+            <td><span class="tag-hot">Every Shift</span><ul><li>Relative speed (S1+S2 / S1&minus;S2)</li><li>Sum of train lengths</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d19"></td>
+            <td class="day-col">Day 36</td>
+            <td class="topic-col">Boats &amp; Streams</td>
+            <td><ul><li>Downstream (u+v) &amp; Upstream (u&minus;v)</li><li>Boat speed &amp; stream speed</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">0–1 Q</span><br><span class="badge m-badge">0–1 Mark</span></td>
+            <td><span class="tag-hot">Direct Formula</span><ul><li>Boat = (D+U)/2, Stream = (D&minus;U)/2</li><li>Round-trip time problems</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d20"></td>
+            <td class="day-col">Day 37</td>
+            <td class="topic-col">Phase 4 Revision + Test</td>
+            <td><ul><li>Revise Work &amp; Motion shortcuts</li><li>Solve 25-Q timed checkpoint test</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">Checkpoint</span><br><span class="badge m-badge">Target 22+</span></td>
+            <td><ul><li>Watch unit traps (mins vs hrs, m vs km)</li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- PHASE 5 -->
+    <div class="phase-card">
+      <div class="phase-header p5"><span>Phase 5: Pure Maths Part 1 — Algebra &amp; Geometry (Days 38–46)</span><span>2–3 Questions</span></div>
+      <table>
+        <thead>
+          <tr><th>Done</th><th>Day</th><th>Topic</th><th>What to Learn</th><th>Qs &amp; Marks</th><th>High-Priority / Frequently Asked</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d21"></td>
+            <td class="day-col">Day 38–41</td>
+            <td class="topic-col">Algebra</td>
+            <td><ul><li>Algebraic identities</li><li>x + 1/x patterns</li><li>Linear &amp; quadratic roots</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1–2 Qs</span><br><span class="badge m-badge">1–2 Marks</span></td>
+            <td><span class="tag-hot">High Priority</span><ul><li>x + 1/x = k &rarr; x&sup2;+1/x&sup2;, x&sup3;+1/x&sup3;</li><li>a&sup3; &plusmn; b&sup3; identities</li><li>Sum &amp; product of roots</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d22"></td>
+            <td class="day-col">Day 42–45</td>
+            <td class="topic-col">Geometry</td>
+            <td><ul><li>Parallel lines &amp; angles</li><li>Triangle similarity &amp; congruence</li><li>Circle chords, tangents &amp; polygons</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1 Q</span><br><span class="badge m-badge">1 Mark</span></td>
+            <td><span class="tag-hot">High Priority</span><ul><li>Polygon interior angles (n&minus;2)&times;180&deg;</li><li>Cyclic quadrilateral &amp; tangent theorems</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d23"></td>
+            <td class="day-col">Day 46</td>
+            <td class="topic-col">Phase 5 Revision + Test</td>
+            <td><ul><li>Revise identities &amp; theorems</li><li>Solve 25-Q timed checkpoint test</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">Checkpoint</span><br><span class="badge m-badge">Target 22+</span></td>
+            <td><ul><li>Memorize all 8 core identities &amp; polygon formulas</li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- PHASE 6 -->
+    <div class="phase-card">
+      <div class="phase-header p6"><span>Phase 6: Pure Maths Part 2 — Trigonometry &amp; Mensuration (Days 47–55)</span><span>3–4 Questions</span></div>
+      <table>
+        <thead>
+          <tr><th>Done</th><th>Day</th><th>Topic</th><th>What to Learn</th><th>Qs &amp; Marks</th><th>High-Priority / Frequently Asked</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d24"></td>
+            <td class="day-col">Day 47–49</td>
+            <td class="topic-col">Trigonometry &amp; Heights</td>
+            <td><ul><li>Standard angles (0&deg;–90&deg;)</li><li>Basic &amp; complementary identities</li><li>30&deg;/45&deg;/60&deg; heights &amp; distances</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1 Q</span><br><span class="badge m-badge">1 Mark</span></td>
+            <td><span class="tag-hot">Direct Marks</span><ul><li>sin(90&deg;&minus;&theta;) = cos&theta;</li><li>sin&sup2;&theta; + cos&sup2;&theta; = 1</li><li>Exact angle values</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d25"></td>
+            <td class="day-col">Day 50–51</td>
+            <td class="topic-col">Mensuration 2D</td>
+            <td><ul><li>Triangle (Heron's, equilateral)</li><li>Rectangle, Square, Circle, Sector</li><li>Rhombus &amp; Trapezium</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1–2 Qs</span><br><span class="badge m-badge">1–2 Marks</span></td>
+            <td><span class="tag-hot">Very Frequent</span><ul><li>Rhombus diagonals &rarr; Area (&frac12; d1 d2) &amp; Perimeter</li><li>Equilateral triangle (&radic;3/4 a&sup2;)</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d26"></td>
+            <td class="day-col">Day 52–54</td>
+            <td class="topic-col">Mensuration 3D</td>
+            <td><ul><li>Cube, Cuboid, Cylinder, Cone</li><li>Sphere &amp; Hemisphere</li><li>Melting &amp; recasting shapes</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1–2 Qs</span><br><span class="badge m-badge">1–2 Marks</span></td>
+            <td><span class="tag-hot">Reverse Twist</span><ul><li>TSA/Volume given &rarr; find radius/height</li><li>&pi; = 22/7 divisibility-by-11 option trick</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d27"></td>
+            <td class="day-col">Day 55</td>
+            <td class="topic-col">Phase 6 Revision + Test</td>
+            <td><ul><li>Revise 2D/3D formulas &amp; Trig table</li><li>Solve 25-Q timed checkpoint test</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">Checkpoint</span><br><span class="badge m-badge">Target 23+</span></td>
+            <td><ul><li>Write all 3D CSA/TSA/Volume formulas in 3 mins</li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- PHASE 7 -->
+    <div class="phase-card">
+      <div class="phase-header p7"><span>Phase 7: Statistics &amp; Quick-Win Misc (Days 56–59)</span><span>1–2 Questions</span></div>
+      <table>
+        <thead>
+          <tr><th>Done</th><th>Day</th><th>Topic</th><th>What to Learn</th><th>Qs &amp; Marks</th><th>High-Priority / Frequently Asked</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d28"></td>
+            <td class="day-col">Day 56–57</td>
+            <td class="topic-col">Statistics &amp; Basic DI</td>
+            <td><ul><li>Mean, Median, Mode, Range</li><li>Standard Deviation basics</li><li>Simple Table / Bar DI</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">1 Q</span><br><span class="badge m-badge">1 Mark</span></td>
+            <td><span class="tag-hot">Free Mark</span><ul><li>Mode = 3&middot;Median &minus; 2&middot;Mean</li><li>Sort data before finding Median!</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d29"></td>
+            <td class="day-col">Day 58</td>
+            <td class="topic-col">Calendar &amp; Clock</td>
+            <td><ul><li>Odd days &amp; leap year rules</li><li>Angle between hour &amp; minute hands</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">0–1 Q</span><br><span class="badge m-badge">0–1 Mark</span></td>
+            <td><span class="tag-hot">Bonus Reasoning</span><ul><li>Angle = |30H &minus; 5.5M|</li><li>Day of a given date</li></ul></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d30"></td>
+            <td class="day-col">Day 59</td>
+            <td class="topic-col">Full Formula &amp; Error Sweep</td>
+            <td><ul><li>1-hr full formula sweep</li><li>Re-solve every Error Log question</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">Full Sweep</span><br><span class="badge m-badge">25/25 Ready</span></td>
+            <td><ul><li>Zero new topics—consolidate everything</li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- PHASE 8 -->
+    <div class="phase-card">
+      <div class="phase-header p8"><span>Phase 8: 2025–2026 PYQ Shifts &amp; Timed Mock Mastery (Day 60 Onwards)</span><span>25/25 Target</span></div>
+      <table>
+        <thead>
+          <tr><th>Done</th><th>Day</th><th>Topic</th><th>What to Do</th><th>Qs &amp; Marks</th><th>Exam Strategy</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="checkbox" class="chk" data-id="d31"></td>
+            <td class="day-col">Day 60+</td>
+            <td class="topic-col">25-Q Sectional Mocks &amp; PYQs</td>
+            <td><ul><li>Solve 25 Maths Qs in 20–22 mins</li><li>40 mins deep mistake analysis</li><li>Sunday full Error-Log revision</li></ul></td>
+            <td class="qm-col"><span class="badge q-badge">25 Qs / Mock</span><br><span class="badge m-badge">Target 25/25</span></td>
+            <td><span class="tag-hot">2-Round Rule</span><ul><li>Round 1 (15 mins): Clear 22 fast Qs</li><li>Round 2 (5–7 mins): Attack the 2–3 lengthy traps</li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="footer">Progress is saved automatically in your browser. Total Expected Questions = <strong>25 Questions (25 Marks)</strong>.</div>
   </div>
 
   <script>
@@ -594,10 +562,10 @@
     }
 
     checkboxes.forEach(cb => {
-      const saved = localStorage.getItem('rrb_apt_' + cb.dataset.id);
+      const saved = localStorage.getItem('rrb_apt_v2_' + cb.dataset.id);
       if (saved === 'true') cb.checked = true;
       cb.addEventListener('change', () => {
-        localStorage.setItem('rrb_apt_' + cb.dataset.id, cb.checked);
+        localStorage.setItem('rrb_apt_v2_' + cb.dataset.id, cb.checked);
         updateProgress();
       });
     });
