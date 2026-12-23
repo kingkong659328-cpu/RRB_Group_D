@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RRB Group D — General Science Progress Tracker</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-2: #263349;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #334155;
+      --bio: #10b981;
+      --chem: #f59e0b;
+      --phys: #38bdf8;
+      --accent: #6366f1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 24px;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 1.75rem; font-weight: 700; }
+    .subtitle { color: var(--muted); font-size: 0.95rem; margin-top: 4px; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    button {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: 0.15s ease;
+    }
+    button:hover { border-color: var(--accent); background: #31415c; }
+    button.primary { background: var(--accent); border-color: var(--accent); }
+    button.primary:hover { opacity: 0.9; }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .stat-label { color: var(--muted); font-size: 0.85rem; font-weight: 600; }
+    .stat-value { font-size: 1.7rem; font-weight: 700; margin: 6px 0; }
+    .progress-bar {
+      height: 8px;
+      background: #0f172a;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .progress-fill { height: 100%; border-radius: 999px; transition: width 0.3s ease; }
+
+    .slot-banner {
+      background: linear-gradient(135deg, #1e293b, #1e1b4b);
+      border: 1px solid #4338ca;
+      border-radius: 12px;
+      padding: 14px 20px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+    }
+    .slot-banner strong { color: #a5b4fc; }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .tab {
+      padding: 8px 16px;
+      border-radius: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .tab.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 820px; }
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    th {
+      background: #162032;
+      color: var(--muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr.row-done { background: rgba(16, 185, 129, 0.08); }
+    tr.row-done td.lesson-name { text-decoration: line-through; color: var(--muted); }
+
+    .lesson-name { font-weight: 600; color: var(--text); }
+    .subtopic-list {
+      margin: 0;
+      padding-left: 18px;
+      color: #cbd5e1;
+      font-size: 0.87rem;
+    }
+    .subtopic-list li { margin-bottom: 3px; }
+    .subtopic-list li:last-child { margin-bottom: 0; }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .badge-bio { background: rgba(16,185,129,0.18); color: #34d399; }
+    .badge-chem { background: rgba(245,158,11,0.18); color: #fbbf24; }
+    .badge-phys { background: rgba(56,189,248,0.18); color: #7dd3fc; }
+    .prio-vh { color: #f87171; font-weight: 700; }
+    .prio-h { color: #fbbf24; font-weight: 600; }
+    .prio-m { color: #94a3b8; }
+
+    input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--bio);
+      cursor: pointer;
+    }
+    .center { text-align: center; vertical-align: middle; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>RRB Group D — General Science Progress Tracker</h1>
+        <p class="subtitle">Target: 25/25 Marks | Daily Slot: 2:00 PM – 5:00 PM (Connected NCERT Sequence)</p>
+      </div>
+      <div class="actions">
+        <button class="primary" onclick="exportData()">Export Backup (JSON)</button>
+        <button onclick="document.getElementById('importFile').click()">Import Backup</button>
+        <input type="file" id="importFile" accept=".json" style="display:none" onchange="importData(event)" />
+        <button onclick="resetProgress()" style="color:#fca5a5;">Reset</button>
+      </div>
+    </header>
+
+    <div class="slot-banner">
+      <strong>Daily Flow (2:00 PM – 5:00 PM):</strong> Concept Class → Confirm Clear → Topic Test (All 6 RRB Models) → Discuss Traps → Tick Done &amp; Revise
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Overall Completion</div>
+        <div class="stat-value" id="overallPct">0%</div>
+        <div class="stat-label" id="overallCount">0 / 30 Lessons Completed</div>
+        <div class="progress-bar"><div class="progress-fill" id="overallBar" style="width:0%; background:var(--accent);"></div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Biology (Days 1–10)</div>
+        <div class="stat-value" id="bioPct">0%</div>
+        <div class="stat-label">Expected: 7–10 Marks</div>
+        <div class="progress-bar"><div class="progress-fill" id="bioBar" style="width:0%; background:var(--bio);"></div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Chemistry (Days 11–20)</div>
+        <div class="stat-value" id="chemPct">0%</div>
+        <div class="stat-label">Expected: 7–10 Marks</div>
+        <div class="progress-bar"><div class="progress-fill" id="chemBar" style="width:0%; background:var(--chem);"></div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Physics (Days 21–30)</div>
+        <div class="stat-value" id="physPct">0%</div>
+        <div class="stat-label">Expected: 7–9 Marks</div>
+        <div class="progress-bar"><div class="progress-fill" id="physBar" style="width:0%; background:var(--phys);"></div></div>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <div class="tab active" onclick="setFilter('all', this)">All (30 Days)</div>
+      <div class="tab" onclick="setFilter('Biology', this)">Biology (1–10)</div>
+      <div class="tab" onclick="setFilter('Chemistry', this)">Chemistry (11–20)</div>
+      <div class="tab" onclick="setFilter('Physics', this)">Physics (21–30)</div>
+      <div class="tab" onclick="setFilter('Very High', this)">Very High Priority</div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Subject</th>
+            <th>Lesson Name</th>
+            <th>Subtopics Covered</th>
+            <th>Priority</th>
+            <th class="center">Done</th>
+          </tr>
+        </thead>
+        <tbody id="trackerBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const SYLLABUS = [
+      {
+        day: 1, subject: 'Biology', lesson: 'Cell — The Fundamental Unit of Life', priority: 'Very High',
+        subtopics: ['Cell theory & discovery', 'Prokaryotic vs. Eukaryotic cells', 'Organelles: Mitochondria, Lysosomes, Ribosomes, Plastids', 'Mitosis vs. Meiosis basics']
+      },
+      {
+        day: 2, subject: 'Biology', lesson: 'Tissues (Plant & Animal)', priority: 'High',
+        subtopics: ['Meristematic vs. Permanent plant tissues', 'Xylem & Phloem functions', 'Animal tissues: Epithelial, Connective (Blood/Bone), Muscular, Nervous']
+      },
+      {
+        day: 3, subject: 'Biology', lesson: 'Diversity in Living Organisms', priority: 'High',
+        subtopics: ['5-Kingdom classification (Whittaker)', 'Plantae divisions (Thallophyta to Angiosperms)', 'Animalia phyla & Vertebrate classes']
+      },
+      {
+        day: 4, subject: 'Biology', lesson: 'Life Processes I — Nutrition & Digestion', priority: 'Very High',
+        subtopics: ['Photosynthesis equation & steps in plants', 'Human digestive tract & glands', 'Enzymes: Amylase, Pepsin, Trypsin, Lipase & Bile juice']
+      },
+      {
+        day: 5, subject: 'Biology', lesson: 'Life Processes II — Respiration & Transportation', priority: 'Very High',
+        subtopics: ['Aerobic vs. Anaerobic respiration', 'Human lungs, alveoli & breathing', 'Heart chambers, double circulation, RBC/WBC/Platelets & Blood groups']
+      },
+      {
+        day: 6, subject: 'Biology', lesson: 'Life Processes III — Excretion & Control/Coordination', priority: 'Very High',
+        subtopics: ['Nephron structure & urine formation', 'Brain parts (Cerebrum, Cerebellum, Medulla) & Reflex arc', 'Endocrine glands, hormones & Plant hormones (Auxin, Gibberellin, ABA)']
+      },
+      {
+        day: 7, subject: 'Biology', lesson: 'How Do Organisms Reproduce?', priority: 'High',
+        subtopics: ['Asexual modes: Fission, Budding, Regeneration, Spore formation', 'Flower parts, pollination & fertilization', 'Human reproductive system basics']
+      },
+      {
+        day: 8, subject: 'Biology', lesson: 'Heredity & Evolution', priority: 'High',
+        subtopics: ['Mendel’s laws & monohybrid/dihybrid ratios', 'Sex determination in humans', 'Homologous vs. Analogous organs & Fossils']
+      },
+      {
+        day: 9, subject: 'Biology', lesson: 'Health, Diseases & Our Environment', priority: 'Very High',
+        subtopics: ['Vitamins & deficiency diseases', 'Bacterial, Viral, Protozoan diseases & Vaccines', 'Food chains, trophic levels, 10% law & Ozone']
+      },
+      {
+        day: 10, subject: 'Biology', lesson: 'Biology Mega Revision & Full PYQ Test', priority: 'Very High',
+        subtopics: ['50-question Biology PYQ & expected test', 'All 6 RRB question models review', 'Weak-topic & diagram revision']
+      },
+
+      {
+        day: 11, subject: 'Chemistry', lesson: 'Matter & Separation Techniques', priority: 'Medium',
+        subtopics: ['States of matter & Latent heat', 'Sublimation, Evaporation & Boiling', 'Solutions, Colloids, Suspensions & Separation (Chromatography, Distillation)']
+      },
+      {
+        day: 12, subject: 'Chemistry', lesson: 'Atoms, Molecules & Atomic Structure', priority: 'High',
+        subtopics: ['Laws of chemical combination & Mole concept', 'Electron, Proton, Neutron & Atomic models', 'Valency, Atomic number/mass, Isotopes & Isobars']
+      },
+      {
+        day: 13, subject: 'Chemistry', lesson: 'Periodic Classification of Elements', priority: 'Very High',
+        subtopics: ['Dobereiner’s Triads, Newlands’ Octaves & Mendeleev', 'Modern Periodic Table (Groups & Periods)', 'Trends: Atomic size, Valency, Metallic & Non-metallic character']
+      },
+      {
+        day: 14, subject: 'Chemistry', lesson: 'Chemical Reactions & Equations', priority: 'Very High',
+        subtopics: ['Balancing chemical equations', 'Combination, Decomposition, Displacement & Double Displacement', 'Oxidation, Reduction (Redox), Rancidity & Exothermic/Endothermic']
+      },
+      {
+        day: 15, subject: 'Chemistry', lesson: 'Acids, Bases & Salts', priority: 'Very High',
+        subtopics: ['Indicators: Litmus, Phenolphthalein, Methyl Orange', 'pH scale & everyday pH values', 'Neutralization reactions & Salt families']
+      },
+      {
+        day: 16, subject: 'Chemistry', lesson: 'Important Chemical Compounds & Formulas', priority: 'Very High',
+        subtopics: ['Baking Soda, Washing Soda & Bleaching Powder', 'Plaster of Paris & Gypsum', 'Quicklime, Slaked Lime, Common names & Uses']
+      },
+      {
+        day: 17, subject: 'Chemistry', lesson: 'Metals, Non-Metals & Alloys', priority: 'Very High',
+        subtopics: ['Physical & chemical properties', 'Reactivity series & Metallurgy/Ores', 'Corrosion, Galvanization & Alloys (Brass, Bronze, Solder, Steel)']
+      },
+      {
+        day: 18, subject: 'Chemistry', lesson: 'Carbon & Its Compounds', priority: 'High',
+        subtopics: ['Covalent bonding & Allotropes (Diamond, Graphite, Fullerene)', 'Saturated vs. Unsaturated hydrocarbons', 'Homologous series, Functional groups & Isomerism']
+      },
+      {
+        day: 19, subject: 'Chemistry', lesson: 'Everyday Chemistry & Applications', priority: 'Medium',
+        subtopics: ['Ethanol, Ethanoic acid & Esterification', 'Soaps vs. Detergents (Micelle action)', 'Fuels, Combustion, Glass & Cement basics']
+      },
+      {
+        day: 20, subject: 'Chemistry', lesson: 'Chemistry Mega Revision & Full PYQ Test', priority: 'Very High',
+        subtopics: ['50-question Chemistry PYQ & expected test', 'Formula, pH & Reaction cheat-sheet drill', 'Mistake & trap-option review']
+      },
+
+      {
+        day: 21, subject: 'Physics', lesson: 'Units, Measurements & Motion', priority: 'High',
+        subtopics: ['SI units, Measuring instruments & Scalar vs. Vector', 'Distance, Displacement, Speed, Velocity & Acceleration', 'Equations of motion & Distance-Time/Velocity-Time graphs']
+      },
+      {
+        day: 22, subject: 'Physics', lesson: 'Force, Laws of Motion & Momentum', priority: 'High',
+        subtopics: ['Inertia & Newton’s 1st, 2nd, 3rd Laws', 'F = ma numericals', 'Momentum & Conservation of momentum']
+      },
+      {
+        day: 23, subject: 'Physics', lesson: 'Gravitation, Pressure & Floatation', priority: 'High',
+        subtopics: ['Universal law of gravitation & g vs. G', 'Free fall, Mass vs. Weight', 'Thrust, Pressure, Buoyancy & Archimedes’ principle']
+      },
+      {
+        day: 24, subject: 'Physics', lesson: 'Work, Energy & Power', priority: 'Very High',
+        subtopics: ['Work done (W = Fs cos θ)', 'Kinetic Energy (½mv²) & Potential Energy (mgh) numericals', 'Law of conservation of energy, Power & Commercial unit (kWh)']
+      },
+      {
+        day: 25, subject: 'Physics', lesson: 'Sound & Heat', priority: 'High',
+        subtopics: ['Longitudinal vs. Transverse waves & v = fλ', 'Pitch, Loudness, Echo, SONAR & Ultrasound', 'Heat transfer, Temperature scales & Specific heat basics']
+      },
+      {
+        day: 26, subject: 'Physics', lesson: 'Light I — Reflection & Spherical Mirrors', priority: 'Very High',
+        subtopics: ['Laws of reflection & Plane mirror properties', 'Concave & Convex mirror ray diagrams & uses', 'Mirror formula (1/f = 1/v + 1/u) & Magnification numericals']
+      },
+      {
+        day: 27, subject: 'Physics', lesson: 'Light II — Refraction, Lenses & Human Eye', priority: 'Very High',
+        subtopics: ['Refractive index, Snell’s law & Total Internal Reflection', 'Lens formula (1/f = 1/v - 1/u) & Power of lens (P = 1/f)', 'Eye defects (Myopia, Hypermetropia, Presbyopia), Prism & Scattering']
+      },
+      {
+        day: 28, subject: 'Physics', lesson: 'Electricity & Circuits', priority: 'Very High',
+        subtopics: ['Charge, Current, Potential difference & Ohm’s Law (V = IR)', 'Series & Parallel resistance combinations', 'Heating effect (H = I²Rt) & Electric Power (P = VI) numericals']
+      },
+      {
+        day: 29, subject: 'Physics', lesson: 'Magnetism & Sources of Energy', priority: 'High',
+        subtopics: ['Magnetic field lines & Right-hand thumb rule', 'Solenoid, Electromagnet & Fleming’s Left/Right hand rules', 'Renewable vs. Non-renewable energy & Nuclear energy basics']
+      },
+      {
+        day: 30, subject: 'Physics', lesson: 'Physics Revision & Full 25-Mark GS Mock', priority: 'Very High',
+        subtopics: ['50-question Physics PYQ & numericals test', 'Full 25-mark General Science Mock (Bio + Chem + Phys)', 'Final formula & cheat-sheet review']
+      }
+    ];
+
+    const STORAGE_KEY = 'rrb_group_d_gs_tracker_v2';
+    let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    let currentFilter = 'all';
+
+    function save() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateStats();
+    }
+
+    function toggleDone(day, val) {
+      state[day] = val;
+      save();
+      render();
+    }
+
+    function setFilter(filter, el) {
+      currentFilter = filter;
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+      render();
+    }
+
+    function updateStats() {
+      let doneDays = 0;
+      const subj = { Biology: { total: 0, done: 0 }, Chemistry: { total: 0, done: 0 }, Physics: { total: 0, done: 0 } };
+
+      SYLLABUS.forEach(item => {
+        const isDone = Boolean(state[item.day]);
+        subj[item.subject].total++;
+        if (isDone) {
+          doneDays++;
+          subj[item.subject].done++;
+        }
+      });
+
+      const pct = Math.round((doneDays / SYLLABUS.length) * 100);
+      document.getElementById('overallPct').textContent = pct + '%';
+      document.getElementById('overallCount').textContent = `${doneDays} / ${SYLLABUS.length} Lessons Completed`;
+      document.getElementById('overallBar').style.width = pct + '%';
+
+      const bioPct = Math.round((subj.Biology.done / subj.Biology.total) * 100);
+      document.getElementById('bioPct').textContent = bioPct + '%';
+      document.getElementById('bioBar').style.width = bioPct + '%';
+
+      const chemPct = Math.round((subj.Chemistry.done / subj.Chemistry.total) * 100);
+      document.getElementById('chemPct').textContent = chemPct + '%';
+      document.getElementById('chemBar').style.width = chemPct + '%';
+
+      const physPct = Math.round((subj.Physics.done / subj.Physics.total) * 100);
+      document.getElementById('physPct').textContent = physPct + '%';
+      document.getElementById('physBar').style.width = physPct + '%';
+    }
+
+    function render() {
+      const tbody = document.getElementById('trackerBody');
+      tbody.innerHTML = '';
+
+      SYLLABUS.filter(item => {
+        if (currentFilter === 'all') return true;
+        if (currentFilter === 'Very High') return item.priority === 'Very High';
+        return item.subject === currentFilter;
+      }).forEach(item => {
+        const isDone = Boolean(state[item.day]);
+        const badgeClass = item.subject === 'Biology' ? 'badge-bio' : item.subject === 'Chemistry' ? 'badge-chem' : 'badge-phys';
+        const prioClass = item.priority === 'Very High' ? 'prio-vh' : item.priority === 'High' ? 'prio-h' : 'prio-m';
+        const bullets = item.subtopics.map(s => `<li>${s}</li>`).join('');
+
+        const tr = document.createElement('tr');
+        if (isDone) tr.className = 'row-done';
+
+        tr.innerHTML = `
+          <td><strong>Day ${item.day}</strong></td>
+          <td><span class="badge ${badgeClass}">${item.subject}</span></td>
+          <td class="lesson-name">${item.lesson}</td>
+          <td><ul class="subtopic-list">${bullets}</ul></td>
+          <td class="${prioClass}">${item.priority}</td>
+          <td class="center"><input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleDone(${item.day}, this.checked)" /></td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      updateStats();
+    }
+
+    function exportData() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'gs_progress_backup.json';
+      a.click();
+    }
+
+    function importData(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        try {
+          state = JSON.parse(ev.target.result);
+          save();
+          render();
+        } catch {
+          alert('Invalid JSON backup file.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function resetProgress() {
+      if (confirm('Reset all General Science progress?')) {
+        state = {};
+        save();
+        render();
+      }
+    }
+
+    render();
+  </script>
+</body>
+</html>
