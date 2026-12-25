@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RRB Group D — Reasoning 30/30 Master Plan & Tracker</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-hover: #263349;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --rose: #f43f5e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 24px 16px 60px;
+    }
+    .container { max-width: 1440px; margin: 0 auto; }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 60%, #1e1b4b 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .hero h1 {
+      font-size: 1.85rem;
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+    }
+    .hero p { color: var(--muted); font-size: 0.96rem; max-width: 780px; }
+    .goal-pill {
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.4);
+      color: #4ade80;
+      padding: 12px 20px;
+      border-radius: 12px;
+      text-align: center;
+      min-width: 220px;
+    }
+    .goal-pill .big { font-size: 1.5rem; font-weight: 800; display: block; }
+    .goal-pill .small { font-size: 0.8rem; color: #bbf7d0; }
+
+    /* Grid cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+    }
+    .card h2 {
+      font-size: 1.06rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .routine-list, .workflow-list { list-style: none; }
+    .routine-list li, .workflow-list li {
+      padding: 8px 0;
+      border-bottom: 1px dashed rgba(148, 163, 184, 0.2);
+      font-size: 0.92rem;
+    }
+    .routine-list li:last-child, .workflow-list li:last-child { border-bottom: none; }
+    .time-badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      margin-right: 8px;
+    }
+
+    /* Recent Trend Banner */
+    .trend-banner {
+      background: linear-gradient(90deg, rgba(129, 140, 248, 0.12), rgba(56, 189, 248, 0.08));
+      border: 1px solid rgba(129, 140, 248, 0.35);
+      border-radius: 14px;
+      padding: 16px 22px;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+    }
+    .trend-banner strong.title { color: #c7d2fe; display: block; margin-bottom: 6px; font-size: 0.98rem; }
+    .trend-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+      color: #cbd5e1;
+      font-size: 0.86rem;
+    }
+
+    /* Progress & Controls */
+    .controls {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 22px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .progress-wrap { flex: 1; min-width: 260px; }
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      margin-bottom: 6px;
+      color: var(--muted);
+    }
+    .progress-bar {
+      height: 12px;
+      background: #0f172a;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #38bdf8, #22c55e);
+      transition: width 0.3s ease;
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      background: #0f172a;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: all 0.2s;
+    }
+    .btn:hover, .btn.active {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Table */
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1120px;
+    }
+    thead th {
+      background: #0f172a;
+      color: var(--accent);
+      text-align: left;
+      padding: 14px 16px;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 2px solid var(--border);
+      position: sticky;
+      top: 0;
+    }
+    tbody tr {
+      border-bottom: 1px solid var(--border);
+      transition: background 0.15s;
+    }
+    tbody tr:hover { background: var(--card-hover); }
+    tbody tr.completed-row { opacity: 0.72; background: rgba(34, 197, 94, 0.05); }
+    td { padding: 14px 16px; vertical-align: top; font-size: 0.89rem; }
+
+    .day-col { width: 115px; font-weight: 700; }
+    .topic-col { width: 210px; }
+    .subtopics-col { min-width: 360px; }
+    .depth-col { width: 250px; }
+    .marks-col { width: 145px; text-align: center; }
+
+    .tier-badge {
+      display: inline-block;
+      font-size: 0.71rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-top: 5px;
+      text-transform: uppercase;
+    }
+    .t1 { background: rgba(239, 68, 68, 0.18); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
+    .t2 { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.4); }
+    .t3 { background: rgba(59, 130, 246, 0.18); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.4); }
+    .t4 { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.4); }
+
+    .depth-pill {
+      display: inline-block;
+      font-size: 0.74rem;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+    .d-easy { background: rgba(34, 197, 94, 0.18); color: #86efac; }
+    .d-mod { background: rgba(245, 158, 11, 0.18); color: #fde68a; }
+    .d-high { background: rgba(244, 63, 94, 0.18); color: #fda4af; }
+    .depth-desc { font-size: 0.84rem; color: #cbd5e1; }
+
+    .sub-list { margin-left: 16px; color: #cbd5e1; font-size: 0.86rem; }
+    .sub-list li { margin-bottom: 4px; }
+    .marks-box {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 8px;
+      display: inline-block;
+      font-size: 0.85rem;
+    }
+    .status-check {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .status-check input { width: 16px; height: 16px; accent-color: var(--green); cursor: pointer; }
+    .note-box {
+      margin-top: 22px;
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-size: 0.9rem;
+      color: #fde68a;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <h1>RRB Group D — Reasoning 30-Day Zero-to-Hero Master Plan</h1>
+      <p>Built from <strong>2025–2026 (CEN 08/2024 &amp; 09/2025), 2022 &amp; 2018 PYQ Trends</strong>. Covers every repeated model, exact question depth, and daily 7:00 AM – 9:00 AM execution for a <strong>100% Out-of-Out Score (30/30 Marks)</strong>.</p>
+    </div>
+    <div class="goal-pill">
+      <span class="big">TARGET: 30 / 30</span>
+      <span class="small">100% Accuracy &bull; &lt; 23 Mins in CBT</span>
+    </div>
+  </div>
+
+  <!-- DAILY ROUTINE & WORKFLOW -->
+  <div class="grid-2">
+    <div class="card">
+      <h2>&#9200; Daily 2-Hour Slot (7:00 AM – 9:00 AM)</h2>
+      <ul class="routine-list">
+        <li><span class="time-badge">7:00 – 7:15 AM</span> <strong>Speed Warm-Up:</strong> Alphabet positions (A=1..Z=26), opposite pairs, squares (1–30), cubes (1–15).</li>
+        <li><span class="time-badge">7:15 – 8:15 AM</span> <strong>Concept Learning:</strong> Watch YouTube concept video for today's topic &amp; clear doubts in chat.</li>
+        <li><span class="time-badge">8:15 – 8:45 AM</span> <strong>PYQ + Custom Drill:</strong> Solve 20–25 recent-trend questions (2025–2026 &amp; 2022 models) with timer.</li>
+        <li><span class="time-badge">8:45 – 9:00 AM</span> <strong>Mistake Log &amp; Notes:</strong> Review errors, save notes in folder, mark day Complete.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>&#129309; How We Work Together Every Day</h2>
+      <ul class="workflow-list">
+        <li><strong>Step 1:</strong> Watch today's topic on YouTube (any channel you like). Ask me any doubts anytime.</li>
+        <li><strong>Step 2:</strong> Say <em>"I completed watching the concepts"</em> in our chat.</li>
+        <li><strong>Step 3:</strong> I'll give you the <strong>exact 2025–2026 PYQ trend &amp; depth breakdown</strong> + a set of <strong>PYQ &amp; custom-made model questions</strong>.</li>
+        <li><strong>Step 4:</strong> We solve &amp; discuss mistakes together, save clean <strong>revision notes</strong> in <code>notes/</code>, mark the day <strong>Completed</strong>, and move on!</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 2025-2026 RECENT EXAM SNAPSHOT -->
+  <div class="trend-banner">
+    <strong class="title">&#128202; Verified 2025–2026 RRB Group D Shift Trend Snapshot (30 Questions / 30 Marks)</strong>
+    <div class="trend-grid">
+      <div>&bull; <strong>Overall Level:</strong> Easy to Moderate (Shift 1 direct; Shift 2 &amp; 3 trickier Coding + lengthier Seating).</div>
+      <div>&bull; <strong>Biggest Weightage Jump:</strong> Coding-Decoding (up to <strong>5–7 Qs</strong> in recent shifts) &amp; Series (<strong>3–5 Qs</strong>).</div>
+      <div>&bull; <strong>Time Traps:</strong> Seating Arrangement &amp; Puzzles (<strong>3–4 Qs</strong>) — linear, circular, floor/box.</div>
+      <div>&bull; <strong>Steady Scoring:</strong> Alphabet/Ranking (2–3 Qs), Analogy/Odd-One-Out (2–3 Qs), Blood Rel &amp; Direction (2–4 Qs), Syllogism &amp; Math Ops (2–4 Qs).</div>
+    </div>
+  </div>
+
+  <!-- PROGRESS & FILTERS -->
+  <div class="controls">
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span><strong>Overall Progress:</strong> <span id="doneCount">0</span> / 30 Days Completed</span>
+        <span id="donePct">0%</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+    <div class="filters">
+      <button class="btn active" onclick="filterRows('all', this)">All Days</button>
+      <button class="btn" onclick="filterRows('t1', this)">Tier 1 (Core)</button>
+      <button class="btn" onclick="filterRows('t2', this)">Tier 2 (Analytical)</button>
+      <button class="btn" onclick="filterRows('t3', this)">Tier 3 (Verbal)</button>
+      <button class="btn" onclick="filterRows('t4', this)">Tier 4 (Boosters)</button>
+      <button class="btn" onclick="filterRows('pending', this)">Pending Only</button>
+    </div>
+  </div>
+
+  <!-- MASTER PLAN TABLE -->
+  <div class="table-wrap">
+    <table id="planTable">
+      <thead>
+        <tr>
+          <th>Day &amp; Status</th>
+          <th>Main Topic (PYQ Focus)</th>
+          <th>Sub-Topics &amp; Repeated Models</th>
+          <th>Depth of Questions Asking (2025–2026 Trend)</th>
+          <th>Marks Secured</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- PHASE 1 -->
+        <tr data-tier="t1" data-day="1">
+          <td class="day-col">
+            Day 1
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(1, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Alphabet Basics &amp; Coding-Decoding (Part 1)</strong>
+            <div><span class="tier-badge t1">Tier 1 &bull; Core</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Alphabet Mastery:</strong> Forward positions (A=1..Z=26, EJOTY), Reverse positions (27 − pos), Opposite pairs (A↔Z, B↔Y).</li>
+              <li><strong>Forward / Backward Shift:</strong> Constant (+3), Increasing (+1,+2,+3), Alternating (+2,−2).</li>
+              <li><strong>Cross / Reverse + Opposite Coding:</strong> Splitting word in halves, reversing, then shifting.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Easy → Moderate</span>
+            <div class="depth-desc">2025–26 Shift 2/3 combines <strong>reverse placement + mixed shift</strong> (e.g. +2, −1, +2). Must solve in &lt;25 sec/Q.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">2 – 3 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t1" data-day="2">
+          <td class="day-col">
+            Day 2
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(2, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Coding-Decoding (Part 2 — Advanced)</strong>
+            <div><span class="tier-badge t1">Tier 1 &bull; Core</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Number / Position Coding:</strong> Sum of letter positions, sum × word length, vowel/consonant separate rules.</li>
+              <li><strong>Sentence / Chinese Coding:</strong> Cross-matching common words across 3 coded sentences.</li>
+              <li><strong>Word-to-Word &amp; Symbol Coding:</strong> "If blue is called green..." &amp; symbol-number tables.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Moderate (High Weight)</span>
+            <div class="depth-desc">2025–26 shifts ask <strong>multi-rule number substitution</strong> &amp; 3-line sentence coding. No bank-level 5-line condition coding.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">+2 – 4 Marks<br><small>(Total 5–7 in recent shifts!)</small></span></td>
+        </tr>
+
+        <tr data-tier="t1" data-day="3">
+          <td class="day-col">
+            Day 3
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(3, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Coding PYQ Mastery &amp; Word Arrangement</strong>
+            <div><span class="tier-badge t1">Tier 1 &bull; Core</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li>Mixed timed drill of all 6 Coding-Decoding models.</li>
+              <li><strong>Dictionary Order, Meaningful Word Sequence &amp; Word Formation</strong> (can/cannot be formed, letter-pair counting).</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-easy">Easy (Speed Test)</span>
+            <div class="depth-desc">2025–26 asks 4–5 word dictionary sorting &amp; "how many pairs of letters" questions. Pure accuracy check.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">Secures 5 – 7 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t1" data-day="4">
+          <td class="day-col">
+            Day 4
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(4, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Number Series</strong>
+            <div><span class="tier-badge t1">Tier 1 &bull; Core</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Difference &amp; Double Difference:</strong> Step-by-step subtraction to spot AP/GP.</li>
+              <li><strong>Squares &amp; Cubes:</strong> n²±k, n³±k, n²±n patterns.</li>
+              <li><strong>Multiply + Add/Sub, Prime Numbers, Alternating &amp; Wrong Number Series.</strong></li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Easy → Moderate</span>
+            <div class="depth-desc">Up to <strong>2-level difference</strong>, ×2±k, and square/cube ± n. Rarely goes to 3-level or decimal ×1.5/×2.5 traps.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">2 – 3 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t1" data-day="5">
+          <td class="day-col">
+            Day 5
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(5, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Alphabet &amp; Mixed Alphanumeric Series</strong>
+            <div><span class="tier-badge t1">Tier 1 &bull; Core</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Letter Cluster Series:</strong> 3-letter / 4-letter groups shifting independently.</li>
+              <li><strong>Continuous Pattern (Fill-in-the-Blanks):</strong> e.g. <code>a _ b c _ a b _</code> (block counting).</li>
+              <li><strong>Alphanumeric-Symbol String:</strong> "7th to the left of 15th from right" &amp; condition-based counting.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-easy">Easy (Very Frequent)</span>
+            <div class="depth-desc">2025–26 asks 20–25 character symbol strings with <strong>left/right position combos</strong> &amp; 12–18 char block blanks.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">2 – 3 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t1" data-day="6">
+          <td class="day-col">
+            Day 6
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(6, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Series Mega PYQ Drill</strong>
+            <div><span class="tier-badge t1">Tier 1 &bull; Core</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li>35 mixed Series questions (Missing number + Wrong term + Letter cluster + Alphanumeric string).</li>
+              <li>Identify personal slow-spots and lock in elimination shortcuts.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Full 2025–26 Grip</span>
+            <div class="depth-desc">Target: 35 questions in under 18 minutes with 95%+ accuracy across all 4 series types.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">Secures 3 – 5 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t3" data-day="7">
+          <td class="day-col">
+            Day 7
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(7, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Analogy (Word, Number &amp; Letter)</strong>
+            <div><span class="tier-badge t3">Tier 3 &bull; Verbal</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Number Set Analogy:</strong> <code>(4, 16, 64)</code> or <code>(a, b, c)</code> relation.</li>
+              <li><strong>Letter Analogy:</strong> Shift / opposite / vowel-consonant swaps.</li>
+              <li><strong>GK / Science / Word Analogy:</strong> Country–Capital, Unit–Quantity, Disease–Organ, Instrument–Use.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-easy">Easy → Moderate</span>
+            <div class="depth-desc">2025–26 loves <strong>(a, b, c) triplet number analogies</strong> (e.g., a²+b=c) &amp; direct science/GK word pairs.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t3" data-day="8">
+          <td class="day-col">
+            Day 8
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(8, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Classification (Odd One Out)</strong>
+            <div><span class="tier-badge t3">Tier 3 &bull; Verbal</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Number Odd One Out:</strong> Prime, divisibility, digit-sum, square/cube rules.</li>
+              <li><strong>Letter Group Odd One Out:</strong> Gap difference, vowel count, opposite pairs.</li>
+              <li><strong>Word / Figure Odd One Out:</strong> Meaning-based &amp; visual rotation/element count.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-easy">Easy</span>
+            <div class="depth-desc">4 options given; 3 follow a single clear rule (gap, prime, or meaning). Very direct, 15-second questions.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <!-- PHASE 2 -->
+        <tr data-tier="t2" data-day="9">
+          <td class="day-col">
+            Day 9
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(9, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Mathematical Operations (Part 1)</strong>
+            <div><span class="tier-badge t2">Tier 2 &bull; Analytical</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>BODMAS Rule &amp; Sign Substitution:</strong> "If + means ÷, − means ×..."</li>
+              <li><strong>Sign Interchange:</strong> "Which two signs should be interchanged to balance the equation?"</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-easy">Easy → Moderate</span>
+            <div class="depth-desc">4 to 6 terms per equation. Integer division is almost always exact—use <strong>÷ divisibility check</strong> first!</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 Mark</span></td>
+        </tr>
+
+        <tr data-tier="t2" data-day="10">
+          <td class="day-col">
+            Day 10
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(10, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Mathematical Operations (Part 2 — Traps)</strong>
+            <div><span class="tier-badge t2">Tier 2 &bull; Analytical</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Number + Sign Both Interchange</strong> &amp; <strong>Blank Operator Filling</strong> (<code>12 _ 4 _ 3 = 6</code>).</li>
+              <li><strong>Inequality (Direct &amp; Coded):</strong> <code>A &gt; B = C ≤ D</code> (Either-Or &amp; definite conclusions).</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Moderate (Time-Saver)</span>
+            <div class="depth-desc">2025–26 tests <strong>1-line or 2-statement Inequalities</strong> &amp; dual sign+number swaps. No 4-statement bank inequalities.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">Secures 1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t2" data-day="11">
+          <td class="day-col">
+            Day 11
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(11, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Blood Relations (Part 1 — Family Tree)</strong>
+            <div><span class="tier-badge t2">Tier 2 &bull; Analytical</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Standard Tree Notation:</strong> Generation levels, Male (+), Female (−), Spouse (=), Siblings (—).</li>
+              <li><strong>Pointing / Photograph Questions:</strong> "Pointing to a man, Rita said..."</li>
+              <li><strong>Paragraph Family Tree:</strong> 5–7 family members across 3 generations.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-easy">Easy</span>
+            <div class="depth-desc">2025–26 keeps family trees to <strong>3 generations &amp; 5–7 members</strong>. Watch out for "only son/daughter" &amp; gender traps.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 Mark</span></td>
+        </tr>
+
+        <tr data-tier="t2" data-day="12">
+          <td class="day-col">
+            Day 12
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(12, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Blood Relations (Part 2 — Coded)</strong>
+            <div><span class="tier-badge t2">Tier 2 &bull; Analytical</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Coded Blood Relations:</strong> <code>A + B means A is father of B</code> (forward &amp; backward reading traps!).</li>
+              <li>Reverse-option checking using gender &amp; generation gap elimination.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Moderate</span>
+            <div class="depth-desc">4–5 symbol expressions (e.g. <code>P × Q − R + S ÷ T</code>). Reverse-order clues ("B is father of A") are common traps.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">Secures 1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t2" data-day="13">
+          <td class="day-col">
+            Day 13
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(13, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Direction Sense Test (Part 1)</strong>
+            <div><span class="tier-badge t2">Tier 2 &bull; Analytical</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>8 Directions (N, NE, E, SE, S, SW, W, NW)</strong> &amp; Left/Right turns.</li>
+              <li><strong>Final Direction, Total Distance &amp; Shortest Distance</strong> (Pythagoras triplets: 3-4-5, 5-12-13, 8-15-17).</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-easy">Easy</span>
+            <div class="depth-desc">4–6 turns max; shortest distance almost always forms a clean <strong>Pythagorean triplet</strong>.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 Mark</span></td>
+        </tr>
+
+        <tr data-tier="t2" data-day="14">
+          <td class="day-col">
+            Day 14
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(14, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Direction Sense (Part 2 — Angles &amp; Shadows)</strong>
+            <div><span class="tier-badge t2">Tier 2 &bull; Analytical</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Degree / Clockwise–Anticlockwise Turns:</strong> Net angle cancellation shortcut.</li>
+              <li><strong>Shadow Questions:</strong> Morning (Sun East → Shadow West) &amp; Evening (Sun West → Shadow East).</li>
+              <li><strong>Starting-Point Unknown &amp; Coded Directions.</strong></li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Easy → Moderate</span>
+            <div class="depth-desc">45°/90°/135°/180° rotation combos &amp; 2-person shadow facing each other. Very scorable in &lt;30 sec.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">Secures 1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t1" data-day="15">
+          <td class="day-col">
+            Day 15
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(15, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Syllogism (Part 1 — Venn Foundations)</strong>
+            <div><span class="tier-badge t1">Tier 1 &bull; Core</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>4 Basic Statements:</strong> All A are B, Some A are B, No A is B, Some A are not B.</li>
+              <li><strong>2-Statement &amp; 3-Statement Definite Conclusions:</strong> Venn Diagram + Minimum Overlapping rule.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Easy → Moderate</span>
+            <div class="depth-desc">2025–26 asks <strong>2 to 3 statements with 2 or 3 conclusions</strong>. Watch out for "Some A are not B" vs "No A is B".</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 Mark</span></td>
+        </tr>
+
+        <tr data-tier="t1" data-day="16">
+          <td class="day-col">
+            Day 16
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(16, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Syllogism (Part 2 — Either-Or &amp; Possibility)</strong>
+            <div><span class="tier-badge t1">Tier 1 &bull; Core</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Either-Or Complementary Pairs:</strong> Some + No, All + Some Not (same subject &amp; predicate).</li>
+              <li><strong>Possibility Cases ("can be / is a possibility"):</strong> True whenever no direct contradiction exists.</li>
+              <li><strong>"Only a few" &amp; "Only" Statements.</strong></li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Moderate</span>
+            <div class="depth-desc">RRB tests <strong>Either-Or</strong> and basic <strong>Possibility</strong> regularly. "Only a few" appears occasionally—we'll cover it cleanly.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t1" data-day="17">
+          <td class="day-col">
+            Day 17
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(17, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Syllogism PYQ Mastery Drill</strong>
+            <div><span class="tier-badge t1">Tier 1 &bull; Core</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li>25–30 mixed 2018–2026 Syllogism questions (Definite + Either-Or + Possibility).</li>
+              <li>Lock in 100% accuracy—zero negative marks!</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Full 2025–26 Grip</span>
+            <div class="depth-desc">Target: 25 questions in under 15 minutes with 100% accuracy.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">Secures 1 – 3 Marks</span></td>
+        </tr>
+
+        <!-- PHASE 3 -->
+        <tr data-tier="t2" data-day="18">
+          <td class="day-col">
+            Day 18
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(18, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Seating Arrangement (Part 1 — Linear Row)</strong>
+            <div><span class="tier-badge t2">Tier 2 &bull; Rank-Decider</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Single Row Facing North / South:</strong> 6–8 people, fixed-end clues vs relative clues.</li>
+              <li><strong>Double / Parallel Row:</strong> 4+4 or 5+5 people facing each other.</li>
+              <li><strong>"Who / And" Pronoun Rule:</strong> Master which person a clause refers to!</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-high">Moderate (Lengthy)</span>
+            <div class="depth-desc">2025–26 Shift 2/3 asks <strong>6–8 persons single/parallel rows</strong> (single variable—no multi-attribute bank puzzles).</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t2" data-day="19">
+          <td class="day-col">
+            Day 19
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(19, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Seating Arrangement (Part 2 — Circular &amp; Square)</strong>
+            <div><span class="tier-badge t2">Tier 2 &bull; Rank-Decider</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Circular Table:</strong> 6 or 8 people facing Center vs Outside vs Mixed facing.</li>
+              <li><strong>Square / Rectangular Table:</strong> Corner facing inside, middle facing outside.</li>
+              <li><strong>2-Possibility Parallel Diagram Method</strong> so you never get stuck!</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-high">Moderate (Time-Test)</span>
+            <div class="depth-desc">6 or 8 persons around circle/square. Usually <strong>1 question per puzzle</strong> in Group D (occasionally 2), so speed &lt;75 sec is key!</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t2" data-day="20">
+          <td class="day-col">
+            Day 20
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(20, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Puzzles (Floor, Box &amp; Comparison)</strong>
+            <div><span class="tier-badge t2">Tier 2 &bull; Rank-Decider</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Floor / Building Puzzles:</strong> 6–8 floors (Ground = 1, Top = 8).</li>
+              <li><strong>Box / Stack &amp; Day/Month Scheduling Puzzles.</strong></li>
+              <li><strong>Comparison / Order Puzzles:</strong> Height, weight, marks.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-high">Moderate</span>
+            <div class="depth-desc">6–7 floors/boxes/days with <strong>1 variable</strong> (rarely 2 simple variables). Definite-clue anchoring solves them fast.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t2" data-day="21">
+          <td class="day-col">
+            Day 21
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(21, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Seating &amp; Puzzles Timed Mastery</strong>
+            <div><span class="tier-badge t2">Tier 2 &bull; Rank-Decider</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li>Timed drill on 10–12 actual 2022–2026 Group D Seating &amp; Floor puzzles.</li>
+              <li>"Skip vs Solve" judgment so one long puzzle never eats your exam time.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-high">Full 2025–26 Grip</span>
+            <div class="depth-desc">Target: Solve any Group D seating/floor puzzle in 60–90 seconds without re-reading clues.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">Secures 3 – 4 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t3" data-day="22">
+          <td class="day-col">
+            Day 22
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(22, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Statement &amp; Conclusions / Course of Action</strong>
+            <div><span class="tier-badge t3">Tier 3 &bull; Verbal</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Statement &amp; Conclusions:</strong> Only what is 100% directly implied (avoid extreme words "only/always/never").</li>
+              <li><strong>Statement &amp; Course of Action:</strong> Practical, balanced, legal, non-harsh remedies.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Moderate</span>
+            <div class="depth-desc">1 short paragraph statement + 2 conclusions/actions. Tests strict literal logic vs real-world bias.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t3" data-day="23">
+          <td class="day-col">
+            Day 23
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(23, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Statement &amp; Assumptions / Arguments</strong>
+            <div><span class="tier-badge t3">Tier 3 &bull; Verbal</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Assumptions (Implicit vs Explicit):</strong> What the speaker took for granted <em>before</em> speaking.</li>
+              <li><strong>Strong vs Weak Arguments &amp; Cause/Effect.</strong></li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Moderate</span>
+            <div class="depth-desc">Standard 2-assumption / 2-argument format. Very common trap where candidates confuse "Conclusion" with "Assumption".</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">Secures 1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t3" data-day="24">
+          <td class="day-col">
+            Day 24
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(24, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Venn Diagrams (Logical &amp; Data-Based)</strong>
+            <div><span class="tier-badge t3">Tier 3 &bull; Verbal</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>3-Word Relation Diagram:</strong> e.g., Doctor, Teacher, Woman (All / Some / No overlap).</li>
+              <li><strong>Geometrical Venn Diagram:</strong> Circle = Singers, Triangle = Dancers, Square = Actors.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-easy">Easy (Free Marks!)</span>
+            <div class="depth-desc">3–4 overlapping shapes max; watch out for "only" vs "and" wording in counting questions.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t3" data-day="25">
+          <td class="day-col">
+            Day 25
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(25, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Data Sufficiency &amp; Ranking / Order</strong>
+            <div><span class="tier-badge t3">Tier 3 &bull; Analytical</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Data Sufficiency:</strong> Statement I alone / II alone / Both / Neither.</li>
+              <li><strong>Ranking &amp; Order:</strong> Total = Left + Right − 1, Interchange positions, Max/Min overlapping cases.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Easy → Moderate</span>
+            <div class="depth-desc">2025–26 asks <strong>2-statement Data Sufficiency</strong> (based on Blood Rel/Direction/Ranking) &amp; direct row-ranking.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">Secures 2 – 3 Marks</span></td>
+        </tr>
+
+        <!-- PHASE 4 -->
+        <tr data-tier="t4" data-day="26">
+          <td class="day-col">
+            Day 26
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(26, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Non-Verbal (Mirror, Water, Paper Folding)</strong>
+            <div><span class="tier-badge t4">Tier 4 &bull; Booster</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Mirror Image:</strong> Left ↔ Right flip (Vertical mirror) vs Horizontal mirror.</li>
+              <li><strong>Water Image:</strong> Top ↔ Bottom flip (Letters, Numbers, Clocks).</li>
+              <li><strong>Paper Folding &amp; Cutting:</strong> Unfolding symmetry step-by-step.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-easy">Easy (10–15 Sec/Q)</span>
+            <div class="depth-desc">Alphanumeric strings (6–8 chars) or simple geometric figures. Option elimination solves in 10 seconds.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t4" data-day="27">
+          <td class="day-col">
+            Day 27
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(27, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Non-Verbal (Counting Figures &amp; Dice)</strong>
+            <div><span class="tier-badge t4">Tier 4 &bull; Booster</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Counting Figures:</strong> Triangles, Squares, Rectangles, Straight Lines (grid &amp; star formulas).</li>
+              <li><strong>Embedded Figures, Figure Completion &amp; Figure Series.</strong></li>
+              <li><strong>Cube &amp; Dice:</strong> 1-common / 2-common face trick, Open Dice.</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-easy">Easy → Moderate</span>
+            <div class="depth-desc">Standard partitioned triangles/squares (not ultra-complex 40+ triangle traps) &amp; 2/3-position dice questions.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t4" data-day="28">
+          <td class="day-col">
+            Day 28
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(28, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Clock &amp; Calendar</strong>
+            <div><span class="tier-badge t4">Tier 4 &bull; Booster</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Clock:</strong> Angle <code>|30H − 11/2 M|</code>, Coincide (0°), Opposite (180°), Right Angle (90°), Mirror time.</li>
+              <li><strong>Calendar:</strong> Odd days, Leap year (÷400), Day on a date, Calendar repetition (+6/+11/+28).</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Moderate (Formula)</span>
+            <div class="depth-desc">Direct angle/mirror clock &amp; single-date day finding. Rarely asks faulty-clock gain/loss puzzles.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 Mark</span></td>
+        </tr>
+
+        <tr data-tier="t4" data-day="29">
+          <td class="day-col">
+            Day 29
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(29, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Missing Number Matrix &amp; Age Puzzles</strong>
+            <div><span class="tier-badge t4">Tier 4 &bull; Booster</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li><strong>Missing Number in Grid / Circle / Triangle:</strong> Row/Column operations, squares/cubes.</li>
+              <li><strong>Reasoning-Based Age &amp; Ratio Word Problems.</strong></li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-mod">Easy → Moderate</span>
+            <div class="depth-desc">3×3 number matrices or 3-circle patterns using basic arithmetic + squares/cubes.</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">1 – 2 Marks</span></td>
+        </tr>
+
+        <tr data-tier="t1" data-day="30">
+          <td class="day-col">
+            Day 30
+            <label class="status-check"><input type="checkbox" onchange="toggleDay(30, this)"> Completed</label>
+          </td>
+          <td class="topic-col">
+            <strong>Full 30-Question PYQ Mock &amp; Error Audit</strong>
+            <div><span class="tier-badge t1">Final Check</span></div>
+          </td>
+          <td class="subtopics-col">
+            <ul class="sub-list">
+              <li>Full 30-question mixed paper modeled on 2025–2026 RRB Group D shifts.</li>
+              <li>Complete Mistake Log review &amp; transition to Daily Full Sectional Mocks until exam day!</li>
+            </ul>
+          </td>
+          <td class="depth-col">
+            <span class="depth-pill d-high">Real CBT Simulation</span>
+            <div class="depth-desc">Exact 2025–26 Shift 2/3 difficulty mix. Target: <strong>&lt; 23 mins</strong> &amp; <strong>28–30/30 marks</strong>!</div>
+          </td>
+          <td class="marks-col"><span class="marks-box">FULL 30 / 30</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note-box">
+    <strong>Note on Marks:</strong> RRB Group D CBT has <strong>30 Reasoning questions for 30 Marks</strong> (1 mark each, -1/3 negative marking). Completing all 30 days above covers <strong>100% of the 2025–2026 syllabus, models, and exact depth</strong> so you can target full <strong>30/30</strong>!
+  </div>
+
+</div>
+
+<script>
+  const STORAGE_KEY = 'rrb_group_d_reasoning_done_v1';
+
+  function loadProgress() {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    document.querySelectorAll('#planTable tbody tr').forEach(row => {
+      const day = row.getAttribute('data-day');
+      const cb = row.querySelector('input[type="checkbox"]');
+      if (saved[day]) {
+        cb.checked = true;
+        row.classList.add('completed-row');
+      }
+    });
+    updateBar();
+  }
+
+  function toggleDay(day, cb) {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    const row = cb.closest('tr');
+    if (cb.checked) {
+      saved[day] = true;
+      row.classList.add('completed-row');
+    } else {
+      delete saved[day];
+      row.classList.remove('completed-row');
+    }
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+    updateBar();
+  }
+
+  function updateBar() {
+    const total = document.querySelectorAll('#planTable tbody tr').length;
+    const done = document.querySelectorAll('#planTable tbody tr.completed-row').length;
+    const pct = Math.round((done / total) * 100);
+    document.getElementById('doneCount').textContent = done;
+    document.getElementById('donePct').textContent = pct + '%';
+    document.getElementById('progressFill').style.width = pct + '%';
+  }
+
+  function filterRows(filter, btn) {
+    document.querySelectorAll('.filters .btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('#planTable tbody tr').forEach(row => {
+      const tier = row.getAttribute('data-tier');
+      const isDone = row.classList.contains('completed-row');
+      if (filter === 'all') {
+        row.style.display = '';
+      } else if (filter === 'pending') {
+        row.style.display = isDone ? 'none' : '';
+      } else {
+        row.style.display = tier === filter ? '' : 'none';
+      }
+    });
+  }
+
+  loadProgress();
+</script>
+</body>
+</html>
