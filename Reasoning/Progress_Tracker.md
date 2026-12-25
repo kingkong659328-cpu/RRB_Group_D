@@ -7,8 +7,8 @@
 
 | Day | Topic | Status | PYQ & Custom Drill Score | Key Mistakes / Notes File |
 | :--- | :--- | :---: | :---: | :--- |
-| Day 1 | Alphabet Basics & Coding-Decoding (Part 1) | 🔄 Concepts In Progress (Finish Tomorrow) | - | [Coding_Decoding_Notes.pdf](notes/coding_decoding/Coding_Decoding_Notes.pdf) |
-| Day 2 | Coding-Decoding (Part 2 — Advanced) | 🔄 Combined Practice Day After Tomorrow | - | [Coding_Decoding_Notes.pdf](notes/coding_decoding/Coding_Decoding_Notes.pdf) |
+| Day 1 | Alphabet Basics & Coding-Decoding (Part 1) | 🔄 Concepts In Progress (Finish Tomorrow) | - | [Coding_Decoding_Notes.md](notes/coding_decoding/Coding_Decoding_Notes.md) |
+| Day 2 | Coding-Decoding (Part 2 — Advanced) | 🔄 Combined Practice Day After Tomorrow | - | [Coding_Decoding_Notes.md](notes/coding_decoding/Coding_Decoding_Notes.md) |
 | Day 3 | Coding-Decoding PYQ Mastery & Speed Test | ⏳ Scheduled Day After Tomorrow | - | - |
 | Day 4 | Number Series | ⏳ Pending | - | - |
 | Day 5 | Alphabet & Mixed Alphanumeric Series | ⏳ Pending | - | - |
@@ -17,8 +17,8 @@
 | Day 8 | Classification (Odd One Out) | ⏳ Pending | - | - |
 | Day 9 | Mathematical Operations (Part 1) | ⏳ Pending | - | - |
 | Day 10 | Mathematical Operations (Part 2 — Traps) | ⏳ Pending | - | - |
-| Day 11 | Blood Relations (Part 1 — Family Tree) | 📘 Concepts Done (Practice Day After Tomorrow) | - | [Blood_Relations_Notes.pdf](notes/blood_relations/Blood_Relations_Notes.pdf) |
-| Day 12 | Blood Relations (Part 2 — Coded) | 📘 Concepts Done (Practice Day After Tomorrow) | - | [Blood_Relations_Notes.pdf](notes/blood_relations/Blood_Relations_Notes.pdf) |
+| Day 11 | Blood Relations (Part 1 — Family Tree) | 📘 Concepts Done (Practice Day After Tomorrow) | - | [Blood_Relations_Notes.md](notes/blood_relations/Blood_Relations_Notes.md) |
+| Day 12 | Blood Relations (Part 2 — Coded) | 📘 Concepts Done (Practice Day After Tomorrow) | - | [Blood_Relations_Notes.md](notes/blood_relations/Blood_Relations_Notes.md) |
 | Day 13 | Direction Sense Test (Part 1) | ⏳ Pending | - | - |
 | Day 14 | Direction Sense (Part 2 — Angles & Shadows) | ⏳ Pending | - | - |
 | Day 15 | Syllogism (Part 1 — Venn Foundations) | ⏳ Pending | - | - |
