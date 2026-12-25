@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 1–2: Speed Maths &amp; Roots — Colorful Cheat Sheet</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      padding: 26px 18px;
+      line-height: 1.5;
+    }
+    .container { max-width: 1150px; margin: 0 auto; }
+    .header {
+      background: linear-gradient(135deg, #0284c7, #2563eb, #7c3aed);
+      color: #fff;
+      padding: 24px 28px;
+      border-radius: 16px;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.2);
+    }
+    .header h1 { margin: 0 0 6px; font-size: 25px; }
+    .header p { margin: 0; color: #e0f2fe; font-size: 14px; }
+
+    .note-banner {
+      background: #fef3c7;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+      padding: 12px 18px;
+      border-radius: 10px;
+      margin-bottom: 22px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      margin-bottom: 22px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+    }
+    .card-head {
+      padding: 13px 20px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .c-blue { background: linear-gradient(90deg, #0284c7, #0369a1); }
+    .c-green { background: linear-gradient(90deg, #059669, #047857); }
+    .c-amber { background: linear-gradient(90deg, #d97706, #b45309); }
+    .c-purple { background: linear-gradient(90deg, #7c3aed, #6d28d9); }
+    .c-rose { background: linear-gradient(90deg, #e11d48, #be123c); }
+
+    table { width: 100%; border-collapse: collapse; }
+    th {
+      background: #f1f5f9;
+      color: #334155;
+      padding: 11px 14px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid #e2e8f0;
+      text-align: left;
+    }
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 14px;
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #f8fafc; }
+    .center { text-align: center; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .p-blue { background: #e0f2fe; color: #0369a1; }
+    .p-green { background: #dcfce7; color: #15803d; }
+    .p-amber { background: #fef3c7; color: #b45309; }
+    .p-purple { background: #ede9fe; color: #6d28d9; }
+    .p-red { background: #fee2e2; color: #b91c1c; }
+
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-family: Consolas, monospace;
+      font-size: 13px;
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Day 1–2: Speed Maths &amp; Square / Cube Roots</h1>
+      <p>Clean, Colorful Reference Sheet &bull; Learn these first, then tell Mama "I completed" for Models &amp; Practice!</p>
+    </div>
+
+    <div class="note-banner">
+      Realistic Rule: Tables 1 to 20 (+ 25) are more than enough! Don't waste time memorizing 21–24 tables.
+    </div>
+
+    <!-- SQUARES & CUBES SIDE BY SIDE -->
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-head c-blue">1. Squares (1 to 30)</div>
+        <table>
+          <thead><tr><th class="center">1–10</th><th class="center">11–20</th><th class="center">21–30</th></tr></thead>
+          <tbody>
+            <tr><td class="center"><strong>1&sup2;</strong> = 1</td><td class="center"><strong>11&sup2;</strong> = 121</td><td class="center"><strong>21&sup2;</strong> = 441</td></tr>
+            <tr><td class="center"><strong>2&sup2;</strong> = 4</td><td class="center"><strong>12&sup2;</strong> = 144</td><td class="center"><strong>22&sup2;</strong> = 484</td></tr>
+            <tr><td class="center"><strong>3&sup2;</strong> = 9</td><td class="center"><strong>13&sup2;</strong> = 169</td><td class="center"><strong>23&sup2;</strong> = 529</td></tr>
+            <tr><td class="center"><strong>4&sup2;</strong> = 16</td><td class="center"><strong>14&sup2;</strong> = 196</td><td class="center"><strong>24&sup2;</strong> = 576</td></tr>
+            <tr><td class="center"><strong>5&sup2;</strong> = 25</td><td class="center"><strong>15&sup2;</strong> = 225</td><td class="center"><strong>25&sup2;</strong> = 625</td></tr>
+            <tr><td class="center"><strong>6&sup2;</strong> = 36</td><td class="center"><strong>16&sup2;</strong> = 256</td><td class="center"><strong>26&sup2;</strong> = 676</td></tr>
+            <tr><td class="center"><strong>7&sup2;</strong> = 49</td><td class="center"><strong>17&sup2;</strong> = 289</td><td class="center"><strong>27&sup2;</strong> = 729</td></tr>
+            <tr><td class="center"><strong>8&sup2;</strong> = 64</td><td class="center"><strong>18&sup2;</strong> = 324</td><td class="center"><strong>28&sup2;</strong> = 784</td></tr>
+            <tr><td class="center"><strong>9&sup2;</strong> = 81</td><td class="center"><strong>19&sup2;</strong> = 361</td><td class="center"><strong>29&sup2;</strong> = 841</td></tr>
+            <tr><td class="center"><strong>10&sup2;</strong> = 100</td><td class="center"><strong>20&sup2;</strong> = 400</td><td class="center"><strong>30&sup2;</strong> = 900</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <div class="card-head c-purple">2. Cubes (1 to 15) + Table 25</div>
+        <table>
+          <thead><tr><th class="center">1–5</th><th class="center">6–10</th><th class="center">11–15</th></tr></thead>
+          <tbody>
+            <tr><td class="center"><strong>1&sup3;</strong> = 1</td><td class="center"><strong>6&sup3;</strong> = 216</td><td class="center"><strong>11&sup3;</strong> = 1331</td></tr>
+            <tr><td class="center"><strong>2&sup3;</strong> = 8</td><td class="center"><strong>7&sup3;</strong> = 343</td><td class="center"><strong>12&sup3;</strong> = 1728</td></tr>
+            <tr><td class="center"><strong>3&sup3;</strong> = 27</td><td class="center"><strong>8&sup3;</strong> = 512</td><td class="center"><strong>13&sup3;</strong> = 2197</td></tr>
+            <tr><td class="center"><strong>4&sup3;</strong> = 64</td><td class="center"><strong>9&sup3;</strong> = 729</td><td class="center"><strong>14&sup3;</strong> = 2744</td></tr>
+            <tr><td class="center"><strong>5&sup3;</strong> = 125</td><td class="center"><strong>10&sup3;</strong> = 1000</td><td class="center"><strong>15&sup3;</strong> = 3375</td></tr>
+          </tbody>
+        </table>
+        <div style="padding: 16px; background: #faf5ff; border-top: 1px solid #e9d5ff; font-size: 14px;">
+          <strong>Tables Rule:</strong><br>
+          &bull; Master <strong>1 to 20</strong> completely.<br>
+          &bull; Plus <strong>25</strong>: <code>25, 50, 75, 100, 125, 150, 175, 200, 225, 250</code>.
+        </div>
+      </div>
+    </div>
+
+    <!-- FRACTION TO PERCENTAGE -->
+    <div class="card">
+      <div class="card-head c-green">3. Fraction-to-Percentage Table (Learn in 4 Easy Families)</div>
+      <table>
+        <thead>
+          <tr><th>Family</th><th class="center">Fraction</th><th class="center">Percentage</th><th>How to Remember Easily</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="pill p-blue">Halving</span></td><td class="center"><strong>1/2</strong></td><td class="center"><strong>50%</strong></td><td>Base half</td></tr>
+          <tr><td><span class="pill p-blue">Halving</span></td><td class="center"><strong>1/4</strong></td><td class="center"><strong>25%</strong></td><td>Half of 50%</td></tr>
+          <tr><td><span class="pill p-blue">Halving</span></td><td class="center"><strong>1/8</strong></td><td class="center"><strong>12.5%</strong></td><td>Half of 25%</td></tr>
+          <tr><td><span class="pill p-blue">Halving</span></td><td class="center"><strong>1/16</strong></td><td class="center"><strong>6.25%</strong></td><td>Half of 12.5%</td></tr>
+          <tr><td><span class="pill p-green">Thirds</span></td><td class="center"><strong>1/3</strong></td><td class="center"><strong>33.33%</strong></td><td>Base third</td></tr>
+          <tr><td><span class="pill p-green">Thirds</span></td><td class="center"><strong>1/6</strong></td><td class="center"><strong>16.66%</strong></td><td>Half of 33.33%</td></tr>
+          <tr><td><span class="pill p-green">Thirds</span></td><td class="center"><strong>1/12</strong></td><td class="center"><strong>8.33%</strong></td><td>Half of 16.66%</td></tr>
+          <tr><td><span class="pill p-amber">Fifths</span></td><td class="center"><strong>1/5</strong></td><td class="center"><strong>20%</strong></td><td>Base fifth</td></tr>
+          <tr><td><span class="pill p-amber">Fifths</span></td><td class="center"><strong>1/10</strong></td><td class="center"><strong>10%</strong></td><td>Half of 20%</td></tr>
+          <tr><td><span class="pill p-amber">Fifths</span></td><td class="center"><strong>1/20</strong></td><td class="center"><strong>5%</strong></td><td>Half of 10%</td></tr>
+          <tr><td><span class="pill p-purple">Special 4</span></td><td class="center"><strong>1/7</strong></td><td class="center"><strong>14.28%</strong></td><td><code>7&times;2=14</code>, <code>14&times;2=28</code></td></tr>
+          <tr><td><span class="pill p-purple">Special 4</span></td><td class="center"><strong>1/9</strong></td><td class="center"><strong>11.11%</strong></td><td>9 repeats <code>11.11%</code></td></tr>
+          <tr><td><span class="pill p-purple">Special 4</span></td><td class="center"><strong>1/11</strong></td><td class="center"><strong>9.09%</strong></td><td>11 repeats <code>09.09%</code></td></tr>
+          <tr><td><span class="pill p-purple">Special 4</span></td><td class="center"><strong>1/15</strong></td><td class="center"><strong>6.66%</strong></td><td><code>100 &divide; 15 = 6.66%</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- MULTIPLICATION TRICKS -->
+    <div class="card">
+      <div class="card-head c-amber">4. Fast Multiplication &amp; Squaring Tricks</div>
+      <table>
+        <thead><tr><th>Trick</th><th>Rule</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Multiply by 5, 25, 125</strong></td><td><code>&times;5 = &times;10 &divide; 2</code> &bull; <code>&times;25 = &times;100 &divide; 4</code> &bull; <code>&times;125 = &times;1000 &divide; 8</code></td><td><code>48 &times; 25 = 4800 &divide; 4 = <strong>1200</strong></code></td></tr>
+          <tr><td><strong>Multiply by 11</strong></td><td>Keep first &amp; last digit, add neighbors in between</td><td><code>34 &times; 11 = 3 (3+4) 4 = <strong>374</strong></code></td></tr>
+          <tr><td><strong>2-Digit &times; 2-Digit</strong></td><td>Straight (right) &rarr; Cross-add &rarr; Straight (left)</td><td><code>23 &times; 14</code> &rarr; <strong>322</strong></td></tr>
+          <tr><td><strong>Square Ending in 5</strong></td><td><code>N5&sup2; = N &times; (N+1) | 25</code></td><td><code>75&sup2;</code> &rarr; <code>7&times;8 = 56</code> &rarr; <strong>5625</strong></td></tr>
+          <tr><td><strong>Squares Near 50</strong></td><td>Base 25: <code>(25 &plusmn; diff) | diff&sup2;</code></td><td><code>47&sup2;</code> (50&minus;3) &rarr; <code>(25&minus;3)|09</code> = <strong>2209</strong></td></tr>
+          <tr><td><strong>Squares Near 100</strong></td><td><code>(Num &plusmn; diff) | diff&sup2;</code></td><td><code>96&sup2;</code> (100&minus;4) &rarr; <code>(96&minus;4)|16</code> = <strong>9216</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ROOT CONCEPTS -->
+    <div class="card">
+      <div class="card-head c-rose">5. Square Root &amp; Cube Root Concepts (All RRB Models)</div>
+      <table>
+        <thead><tr><th>Concept</th><th>Rule / Formula</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>A. Perfect Square Root</strong></td>
+            <td>Never ends in <code>2, 3, 7, 8</code>. Unit pairs: <code>1&harr;1,9</code> | <code>4&harr;2,8</code> | <code>5&harr;5</code> | <code>6&harr;4,6</code> | <code>9&harr;3,7</code>. Split last 2 digits, find tens digit, compare <code>tens &times; (tens+1)</code>.</td>
+            <td><code>&radic;5776</code> &rarr; <code>57 | 76</code> &rarr; <code>4</code> or <code>6</code>. <code>7&sup2;=49</code>. <code>7&times;8=56 &lt; 57</code> &rarr; pick larger <code>6</code> &rarr; <strong>76</strong></td>
+          </tr>
+          <tr>
+            <td><strong>B. Non-Perfect Square Root</strong></td>
+            <td><code>&radic;(x &plusmn; y) &approx; &radic;x &plusmn; y / (2&radic;x)</code></td>
+            <td><code>&radic;29 = &radic;(25+4) &approx; 5 + 4/(2&times;5) = <strong>5.4</strong></code></td>
+          </tr>
+          <tr>
+            <td><span class="pill p-red">TRAP</span><br><strong>C. Decimal Square Root</strong></td>
+            <td><strong>Even</strong> decimal places &rarr; halve them.<br><strong>Odd</strong> decimal places &rarr; add a <code>0</code> first, then approximate!</td>
+            <td><code>&radic;0.0009 = 0.03</code> (4&rarr;2 places).<br><strong>Trap:</strong> <code>&radic;0.9 &ne; 0.3</code>! <code>&radic;0.90 &approx; 0.948</code></td>
+          </tr>
+          <tr>
+            <td><strong>D. Perfect Cube Root</strong></td>
+            <td>Split last 3 digits. Unit digit: <code>1,4,5,6,9,0</code> stay same; swaps: <code>2&harr;8</code>, <code>3&harr;7</code>.</td>
+            <td><code>&#8731;19683</code> &rarr; <code>19 | 683</code> &rarr; ends in <code>3</code> &rarr; <code>7</code>. <code>2&sup3;=8 &le; 19</code> &rarr; <strong>27</strong></td>
+          </tr>
+          <tr>
+            <td><strong>E. Nested Roots</strong></td>
+            <td>Solve step-by-step from the <strong>innermost</strong> root to the outside.</td>
+            <td><code>&radic;(10 + &radic;(25 + &radic;121)) = &radic;(10 + &radic;36) = &radic;16 = <strong>4</strong></code></td>
+          </tr>
+          <tr>
+            <td><strong>F. Make Perfect Square/Cube</strong></td>
+            <td>Do <strong>prime factorization</strong> and pair factors (2s for square, 3s for cube). Leftover = answer!</td>
+            <td><code>180 = 2&times;2 &times; 3&times;3 &times; 5</code> &rarr; multiply by <strong>5</strong> (<code>900 = 30&sup2;</code>)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

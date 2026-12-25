@@ -1,73 +1,85 @@
 # Day 1–2 Learning Guide: Speed Maths & Square / Cube Roots
 
 > **Realistic Rule:** Tables **1 to 20** (plus 25) are more than enough—don't waste time memorizing 21–24! Calculation speed comes naturally from daily 15-minute practice.
+>
+> **Colorful Browser Version:** Open [01_Speed_Maths_and_Roots.html](file:///c:/Users/Siripurapu%20Chaitanya/Desktop/RRB_Group_D/Aptitude/Notes/01_Speed_Maths_and_Roots.html) for colorful visual tables!
 
 ---
 
 ## 1. Memorize & Practice Daily (15 mins/day)
-- **Tables:** **1 to 20** (plus 25: `25, 50, 75, 100, 125, 150...`)
-- **Squares:** **1 to 30**
-  - $11^2=121, 12^2=144, 13^2=169, 14^2=196, 15^2=225$
-  - $16^2=256, 17^2=289, 18^2=324, 19^2=361, 20^2=400$
-  - $21^2=441, 22^2=484, 23^2=529, 24^2=576, 25^2=625$
-  - $26^2=676, 27^2=729, 28^2=784, 29^2=841, 30^2=900$
-- **Cubes:** **1 to 15**
-  - $1^3=1, 2^3=8, 3^3=27, 4^3=64, 5^3=125$
-  - $6^3=216, 7^3=343, 8^3=512, 9^3=729, 10^3=1000$
-  - $11^3=1331, 12^3=1728, 13^3=2197, 14^3=2744, 15^3=3375$
+
+- **Tables:** **1 to 20** (plus **25**: `25, 50, 75, 100, 125, 150, 175, 200, 225, 250`)
+
+### Squares (1 to 30)
+
+| Number | Square | Number | Square | Number | Square |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **1²** | 1 | **11²** | 121 | **21²** | 441 |
+| **2²** | 4 | **12²** | 144 | **22²** | 484 |
+| **3²** | 9 | **13²** | 169 | **23²** | 529 |
+| **4²** | 16 | **14²** | 196 | **24²** | 576 |
+| **5²** | 25 | **15²** | 225 | **25²** | 625 |
+| **6²** | 36 | **16²** | 256 | **26²** | 676 |
+| **7²** | 49 | **17²** | 289 | **27²** | 729 |
+| **8²** | 64 | **18²** | 324 | **28²** | 784 |
+| **9²** | 81 | **19²** | 361 | **29²** | 841 |
+| **10²** | 100 | **20²** | 400 | **30²** | 900 |
+
+### Cubes (1 to 15)
+
+| Number | Cube | Number | Cube | Number | Cube |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **1³** | 1 | **6³** | 216 | **11³** | 1331 |
+| **2³** | 8 | **7³** | 343 | **12³** | 1728 |
+| **3³** | 27 | **8³** | 512 | **13³** | 2197 |
+| **4³** | 64 | **9³** | 729 | **14³** | 2744 |
+| **5³** | 125 | **10³** | 1000 | **15³** | 3375 |
 
 ---
 
-## 2. Fraction-to-Percentage Table (Learn by Families — Super Easy!)
-Why learn this? Later in **Percentage, Profit/Loss, and CI**, converting `%` into a fraction saves 70% of your calculation time. Just learn them in 4 small families:
+## 2. Fraction-to-Percentage Table (Learn by 4 Easy Families)
 
-- **Halving Family (just keep dividing by 2):**
-  - $\frac{1}{2} = 50\%$ $\rightarrow$ $\frac{1}{4} = 25\%$ $\rightarrow$ $\frac{1}{8} = 12.5\%$ $\rightarrow$ $\frac{1}{16} = 6.25\%$
-- **Thirds Family (divide by 2):**
-  - $\frac{1}{3} = 33.33\%$ $\rightarrow$ $\frac{1}{6} = 16.66\%$ $\rightarrow$ $\frac{1}{12} = 8.33\%$
-- **Fifths Family:**
-  - $\frac{1}{5} = 20\%$ $\rightarrow$ $\frac{1}{10} = 10\%$ $\rightarrow$ $\frac{1}{20} = 5\%$
-- **Special 3 (Very Useful):**
-  - $\frac{1}{7} = 14.28\%$ | $\frac{1}{9} = 11.11\%$ | $\frac{1}{11} = 9.09\%$ | $\frac{1}{15} = 6.66\%$
+Why learn this? Later in **Percentage, Profit/Loss, and CI**, converting `%` into a fraction saves 70% of your calculation time.
+
+| Family | Fraction | Percentage | Shortcut Tip |
+| :--- | :---: | :---: | :--- |
+| **Halving Family** | **1/2** | **50%** | Keep dividing by 2! |
+| **Halving Family** | **1/4** | **25%** | Half of 50% |
+| **Halving Family** | **1/8** | **12.5%** | Half of 25% |
+| **Halving Family** | **1/16** | **6.25%** | Half of 12.5% |
+| **Thirds Family** | **1/3** | **33.33%** | Base third |
+| **Thirds Family** | **1/6** | **16.66%** | Half of 33.33% |
+| **Thirds Family** | **1/12** | **8.33%** | Half of 16.66% |
+| **Fifths Family** | **1/5** | **20%** | Base fifth |
+| **Fifths Family** | **1/10** | **10%** | Half of 20% |
+| **Fifths Family** | **1/20** | **5%** | Half of 10% |
+| **Special 4** | **1/7** | **14.28%** | Remember `7 × 2 = 14`, `14 × 2 = 28` |
+| **Special 4** | **1/9** | **11.11%** | 9 repeats `11.11%` |
+| **Special 4** | **1/11** | **9.09%** | 11 repeats `09.09%` |
+| **Special 4** | **1/15** | **6.66%** | `100 ÷ 15 = 6.66%` |
 
 ---
 
 ## 3. Fast Multiplication & Squaring Tricks (To Learn Today)
-1. **Multiply by 5, 25, 125:**
-   - $\times 5 = \times 10 \div 2$ | $\times 25 = \times 100 \div 4$ | $\times 125 = \times 1000 \div 8$
-   - *Example:* $48 \times 25 = 4800 \div 4 = \mathbf{1200}$.
-2. **Multiply by 11:**
-   - Keep first & last digit, add neighbors in between.
-   - *Example:* $34 \times 11 = 3\,(3+4)\,4 = \mathbf{374}$.
-3. **2-Digit $\times$ 2-Digit (Crisscross):**
-   - Straight $\rightarrow$ Cross-add $\rightarrow$ Straight.
-4. **Square Ending in 5:**
-   - $75^2 \rightarrow 7 \times (7+1) = 56 \rightarrow \mathbf{5625}$.
-5. **Squares Near 50 & Near 100:**
-   - *Near 50 (base 25):* $47^2 \rightarrow 50-3 \rightarrow (25-3) \mid 3^2 = \mathbf{2209}$.
-   - *Near 100:* $96^2 \rightarrow 100-4 \rightarrow (96-4) \mid 4^2 = \mathbf{9216}$.
+
+| Trick Name | Rule | Example |
+| :--- | :--- | :--- |
+| **Multiply by 5, 25, 125** | `×5 = ×10 ÷ 2` \| `×25 = ×100 ÷ 4` \| `×125 = ×1000 ÷ 8` | `48 × 25 = 4800 ÷ 4 = 1200` |
+| **Multiply by 11** | Keep first & last digit, add neighbors in between | `34 × 11 = 3 (3+4) 4 = 374` |
+| **2-Digit × 2-Digit** | Straight (right) → Cross-add → Straight (left) | `23 × 14`: `3×4=12`, `(8+3+1)=12`, `2+1=3` → `322` |
+| **Square Ending in 5** | `N5² = N × (N+1) | 25` | `75²` → `7 × 8 = 56` → `5625` |
+| **Squares Near 50** | Base `25`: `(25 ± diff) | diff²` | `47²` (`50 - 3`) → `(25 - 3) | 09 = 2209` |
+| **Squares Near 100** | `(Num ± diff) | diff²` | `96²` (`100 - 4`) → `(96 - 4) | 16 = 9216` |
 
 ---
 
-## 4. Square Root & Cube Root Concepts (To Learn Today)
+## 4. Square Root & Cube Root Concepts (All RRB Models)
 
-### A. Perfect Square Root (Last-2-Digits Trick)
-- A perfect square **never** ends in `2, 3, 7, 8`.
-- **Unit-digit pairs:** $1 \leftrightarrow 1,9$ | $4 \leftrightarrow 2,8$ | $5 \leftrightarrow 5$ | $6 \leftrightarrow 4,6$ | $9 \leftrightarrow 3,7$.
-- *Example ($\sqrt{5776}$):* Split `57 | 76`. Ends in `6` $\rightarrow$ `4` or `6`. Nearest square $\le 57$ is $7^2=49$ (tens digit `7`). Check $7 \times 8 = 56$. Since $57 > 56$, pick the **larger** digit (`6`) $\rightarrow$ **76**.
-
-### B. Non-Perfect Square Root (Approximation)
-- Formula: $\sqrt{x \pm y} \approx \sqrt{x} \pm \frac{y}{2\sqrt{x}}$ (where $x$ is the nearest perfect square).
-- *Example:* $\sqrt{29} = \sqrt{25 + 4} \approx 5 + \frac{4}{2 \times 5} = 5 + 0.4 = \mathbf{5.4}$.
-
-### C. Decimal Square Root Trap (Very Frequent in RRB!)
-- **Even decimal places:** Divide decimal places by 2. ($\sqrt{0.0009} = 0.03$, $\sqrt{0.09} = 0.3$).
-- **Odd decimal places:** Cannot just halve! Add a zero to make it even, then approximate ($\sqrt{0.9} = \sqrt{0.90} \approx 0.948$, **NOT** $0.3$!).
-
-### D. Perfect Cube Root (3-Second Trick)
-- Unit-digit mapping: $1\to1, 4\to4, 5\to5, 6\to6, 9\to9, 0\to0$, and **swaps:** $2 \leftrightarrow 8$, $3 \leftrightarrow 7$.
-- *Example ($\sqrt[3]{19683}$):* Split `19 | 683`. Ends in `3` $\rightarrow$ unit digit `7`. Nearest cube $\le 19$ is $2^3=8$ $\rightarrow$ tens digit `2`. Answer = **27**.
-
-### E. Nested Square Roots & Making a Perfect Square/Cube
-- **Nested roots** (solve from inside out): e.g., $\sqrt{10 + \sqrt{25 + \sqrt{108 + \sqrt{154 + \sqrt{225}}}}}$.
-- **Smallest number to multiply/divide** to make a perfect square/cube: Do **prime factorization** and pair up factors (pairs of 2 for square, groups of 3 for cube)—whatever is left unpaired is your answer!
+| Concept | Rule / Formula | Quick Example |
+| :--- | :--- | :--- |
+| **A. Perfect Square Root** | Never ends in `2, 3, 7, 8`. Unit-digit pairs: `1↔1,9` \| `4↔2,8` \| `5↔5` \| `6↔4,6` \| `9↔3,7`. Split last 2 digits, find tens digit, compare `tens × (tens+1)`. | `√5776` → `57 \| 76` → ends in `4` or `6`. `7²=49 ≤ 57`. `7×8=56 < 57` → pick larger `6` → **76**. |
+| **B. Non-Perfect Square Root** | `√(x ± y) ≈ √x ± y / (2√x)` (where `x` is nearest perfect square) | `√29 = √(25+4) ≈ 5 + 4/(2×5) = 5.4` |
+| **C. Decimal Square Root Trap** | **Even** decimal places → halve them. **Odd** decimal places → add a `0` first, then approximate! | `√0.0009 = 0.03` (4→2 places). **Trap:** `√0.9 ≠ 0.3`! `√0.90 ≈ 0.948` |
+| **D. Perfect Cube Root** | Split last 3 digits. Unit digit: `1→1, 4→4, 5→5, 6→6, 9→9, 0→0`, and swaps `2↔8`, `3↔7`. | `∛19683` → `19 \| 683` → ends in `3` → `7`. `2³=8 ≤ 19` → **27**. |
+| **E. Nested Roots** | Always solve step-by-step from the **innermost** root to the outside. | `√(10 + √(25 + √121)) = √(10 + √36) = √16 = 4` |
+| **F. Make a Perfect Square/Cube** | Do **prime factorization** and pair factors (groups of 2 for square, 3 for cube). Unpaired factor = smallest multiplier/divisor. | `180 = 2×2 × 3×3 × 5` → `5` is unpaired → multiply by **5** (`900 = 30²`). |
