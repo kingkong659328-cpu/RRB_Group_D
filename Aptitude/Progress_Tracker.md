@@ -1,7 +1,7 @@
 # RRB Group D — Aptitude Progress Tracker & Error Log
 
-- **Start Date:** December 24, 2026
-- **Current Status:** Ready for **Day 1** (Phase 1: Speed Maths & Square/Cube Roots)
+- **Start Date:** December 25, 2026
+- **Current Status:** 🔄 **Day 1 In Progress** (Phase 1: Speed Maths & Square/Cube Roots)
 - **Target:** 25 / 25 Marks in Mathematics
 
 ---
@@ -18,7 +18,7 @@
 
 | Day | Date | Topic | Models Covered | Practice Score | Status |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| **1–2** | Dec 24–25, 2026 | Speed Maths & Square/Cube Roots | — | — | ⏳ Up Next |
+| **1–2** | Dec 25–26, 2026 | Speed Maths & Square/Cube Roots | In Progress | — | 🔄 In Progress |
 | **3–5** | — | Number System | — | — | ⬜ Pending |
 | **6** | — | Decimals & Fractions | — | — | ⬜ Pending |
 | **7** | — | BODMAS & Simplification | — | — | ⬜ Pending |
