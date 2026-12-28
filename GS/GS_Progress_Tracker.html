@@ -184,7 +184,7 @@
     </header>
 
     <div class="slot-banner">
-      <strong>Daily Flow (2:00 PM – 5:00 PM):</strong> Concept Class → Confirm Clear → Topic Test (All 6 RRB Models) → Discuss Traps → Tick Done &amp; Revise
+      <strong>Daily Flow (2:00 PM – 5:00 PM):</strong> Concept Class → Confirm Clear → 3-Level Topic Test (All 7 RRB Models incl. Assertion–Reason) → Discuss Traps → Tick Done &amp; Revise
     </div>
 
     <div class="stats-grid">
@@ -243,14 +243,14 @@
     const SYLLABUS = [
       {
         day: 1, subject: 'Biology', lesson: 'Cell — The Fundamental Unit of Life', priority: 'Very High',
-        subtopics: ['Cell theory & discovery', 'Prokaryotic vs. Eukaryotic cells', 'Organelles: Mitochondria, Lysosomes, Ribosomes, Plastids', 'Mitosis vs. Meiosis basics']
+        subtopics: ['Cell theory & discovery', 'Prokaryotic vs. Eukaryotic cells', 'Organelles: Mitochondria, Lysosomes, Ribosomes, Plastids, ER, Golgi, Vacuole', 'Mitosis vs. Meiosis basics']
       },
       {
-        day: 2, subject: 'Biology', lesson: 'Tissues (Plant & Animal)', priority: 'High',
-        subtopics: ['Meristematic vs. Permanent plant tissues', 'Xylem & Phloem functions', 'Animal tissues: Epithelial, Connective (Blood/Bone), Muscular, Nervous']
+        day: 2, subject: 'Biology', lesson: 'Tissues & Skeletal System', priority: 'Very High',
+        subtopics: ['Meristematic vs. Permanent (Xylem & Phloem)', 'Animal tissues: Epithelial, Connective, Muscular, Nervous', 'Human bones, joints, cartilage, tendons vs. ligaments']
       },
       {
-        day: 3, subject: 'Biology', lesson: 'Diversity in Living Organisms', priority: 'High',
+        day: 3, subject: 'Biology', lesson: 'Diversity in Living Organisms (Old NCERT)', priority: 'High',
         subtopics: ['5-Kingdom classification (Whittaker)', 'Plantae divisions (Thallophyta to Angiosperms)', 'Animalia phyla & Vertebrate classes']
       },
       {
@@ -259,11 +259,11 @@
       },
       {
         day: 5, subject: 'Biology', lesson: 'Life Processes II — Respiration & Transportation', priority: 'Very High',
-        subtopics: ['Aerobic vs. Anaerobic respiration', 'Human lungs, alveoli & breathing', 'Heart chambers, double circulation, RBC/WBC/Platelets & Blood groups']
+        subtopics: ['Aerobic vs. Anaerobic respiration', 'Human lungs, alveoli & breathing', 'Heart chambers, double circulation, RBC/WBC/Platelets, Blood clotting & Blood groups']
       },
       {
         day: 6, subject: 'Biology', lesson: 'Life Processes III — Excretion & Control/Coordination', priority: 'Very High',
-        subtopics: ['Nephron structure & urine formation', 'Brain parts (Cerebrum, Cerebellum, Medulla) & Reflex arc', 'Endocrine glands, hormones & Plant hormones (Auxin, Gibberellin, ABA)']
+        subtopics: ['Nephron structure & urine formation', 'Brain parts (Cerebrum, Cerebellum, Medulla) & Reflex arc', 'Endocrine glands, hormones, Plant hormones (Auxin, Gibberellin, Cytokinin, ABA) & Tropisms']
       },
       {
         day: 7, subject: 'Biology', lesson: 'How Do Organisms Reproduce?', priority: 'High',
@@ -274,29 +274,29 @@
         subtopics: ['Mendel’s laws & monohybrid/dihybrid ratios', 'Sex determination in humans', 'Homologous vs. Analogous organs & Fossils']
       },
       {
-        day: 9, subject: 'Biology', lesson: 'Health, Diseases & Our Environment', priority: 'Very High',
-        subtopics: ['Vitamins & deficiency diseases', 'Bacterial, Viral, Protozoan diseases & Vaccines', 'Food chains, trophic levels, 10% law & Ozone']
+        day: 9, subject: 'Biology', lesson: 'Health, Diseases, Ecology & Food Resources', priority: 'Very High',
+        subtopics: ['Vitamins, deficiency diseases & Bacterial/Viral/Protozoan diseases', 'Food chains, 10% law, Ozone, Greenhouse & Biogeochemical cycles (N/C/O/Water)', 'Natural Resources (Chipko, 5 R’s) & Food Resources (Rabi/Kharif, Pisciculture, Apiculture)']
       },
       {
         day: 10, subject: 'Biology', lesson: 'Biology Mega Revision & Full PYQ Test', priority: 'Very High',
-        subtopics: ['50-question Biology PYQ & expected test', 'All 6 RRB question models review', 'Weak-topic & diagram revision']
+        subtopics: ['50-question Biology test (all 7 RRB models)', 'Branches of Science, Scientific Names & Fathers of Science', 'Weak-topic & diagram revision']
       },
 
       {
         day: 11, subject: 'Chemistry', lesson: 'Matter & Separation Techniques', priority: 'Medium',
-        subtopics: ['States of matter & Latent heat', 'Sublimation, Evaporation & Boiling', 'Solutions, Colloids, Suspensions & Separation (Chromatography, Distillation)']
+        subtopics: ['States of matter & Latent heat', 'Sublimation, Evaporation & Boiling', 'Solutions, Colloids, Suspensions & Separation (Chromatography, Distillation, Centrifugation)']
       },
       {
-        day: 12, subject: 'Chemistry', lesson: 'Atoms, Molecules & Atomic Structure', priority: 'High',
-        subtopics: ['Laws of chemical combination & Mole concept', 'Electron, Proton, Neutron & Atomic models', 'Valency, Atomic number/mass, Isotopes & Isobars']
+        day: 12, subject: 'Chemistry', lesson: 'Atoms, Molecules, Bonding & Mole Concept', priority: 'Very High',
+        subtopics: ['Laws of combination, Mole concept & Mass % numericals', 'Electron, Proton, Neutron & Atomic models', 'Valency, Atomic number/mass, Isotopes, Isobars & Ionic vs. Covalent bonding']
       },
       {
-        day: 13, subject: 'Chemistry', lesson: 'Periodic Classification of Elements', priority: 'Very High',
-        subtopics: ['Dobereiner’s Triads, Newlands’ Octaves & Mendeleev', 'Modern Periodic Table (Groups & Periods)', 'Trends: Atomic size, Valency, Metallic & Non-metallic character']
+        day: 13, subject: 'Chemistry', lesson: 'Periodic Classification of Elements (Old NCERT)', priority: 'Very High',
+        subtopics: ['Dobereiner’s Triads, Newlands’ Octaves & Mendeleev', 'Modern Periodic Table (Groups, Periods, Alkali/Halogen/Noble)', 'Trends: Atomic size, Valency, Electronegativity, Metallic & Non-metallic character']
       },
       {
         day: 14, subject: 'Chemistry', lesson: 'Chemical Reactions & Equations', priority: 'Very High',
-        subtopics: ['Balancing chemical equations', 'Combination, Decomposition, Displacement & Double Displacement', 'Oxidation, Reduction (Redox), Rancidity & Exothermic/Endothermic']
+        subtopics: ['Balancing chemical equations', 'Combination, Decomposition, Displacement, Double Displacement & Precipitation', 'Oxidation, Reduction (Redox), Rancidity & Exothermic/Endothermic']
       },
       {
         day: 15, subject: 'Chemistry', lesson: 'Acids, Bases & Salts', priority: 'Very High',
@@ -308,60 +308,60 @@
       },
       {
         day: 17, subject: 'Chemistry', lesson: 'Metals, Non-Metals & Alloys', priority: 'Very High',
-        subtopics: ['Physical & chemical properties', 'Reactivity series & Metallurgy/Ores', 'Corrosion, Galvanization & Alloys (Brass, Bronze, Solder, Steel)']
+        subtopics: ['Reactivity series & Displacement reactions', 'Metallurgy steps: Roasting, Calcination, Refining & Ores', 'Corrosion, Galvanization & Alloys (Brass, Bronze, Solder, Steel)']
       },
       {
         day: 18, subject: 'Chemistry', lesson: 'Carbon & Its Compounds', priority: 'High',
-        subtopics: ['Covalent bonding & Allotropes (Diamond, Graphite, Fullerene)', 'Saturated vs. Unsaturated hydrocarbons', 'Homologous series, Functional groups & Isomerism']
+        subtopics: ['Catenation, Tetravalency & Allotropes (Diamond, Graphite, Fullerene)', 'Saturated vs. Unsaturated hydrocarbons', 'Homologous series, Functional groups & Isomerism']
       },
       {
-        day: 19, subject: 'Chemistry', lesson: 'Everyday Chemistry & Applications', priority: 'Medium',
-        subtopics: ['Ethanol, Ethanoic acid & Esterification', 'Soaps vs. Detergents (Micelle action)', 'Fuels, Combustion, Glass & Cement basics']
+        day: 19, subject: 'Chemistry', lesson: 'Everyday Chemistry & Organic Reactions', priority: 'High',
+        subtopics: ['Ethanol (+ Na → H₂), Ethanoic acid (+ Na₂CO₃ → CO₂) & Esterification', 'Combustion flames & Soaps vs. Detergents (Micelles)', 'Fuels, Glass & Cement basics']
       },
       {
         day: 20, subject: 'Chemistry', lesson: 'Chemistry Mega Revision & Full PYQ Test', priority: 'Very High',
-        subtopics: ['50-question Chemistry PYQ & expected test', 'Formula, pH & Reaction cheat-sheet drill', 'Mistake & trap-option review']
+        subtopics: ['50-question Chemistry test (all 7 RRB models)', 'Formula, pH, Ore & Reaction cheat-sheet drill', 'Mistake & trap-option review']
       },
 
       {
-        day: 21, subject: 'Physics', lesson: 'Units, Measurements & Motion', priority: 'High',
-        subtopics: ['SI units, Measuring instruments & Scalar vs. Vector', 'Distance, Displacement, Speed, Velocity & Acceleration', 'Equations of motion & Distance-Time/Velocity-Time graphs']
+        day: 21, subject: 'Physics', lesson: 'Units, Instruments & Motion', priority: 'High',
+        subtopics: ['SI units, Scientific instruments & Scalar vs. Vector', 'Distance, Displacement, Speed, Velocity & Acceleration', 'Equations of motion (+ numericals) & Motion graphs']
       },
       {
         day: 22, subject: 'Physics', lesson: 'Force, Laws of Motion & Momentum', priority: 'High',
-        subtopics: ['Inertia & Newton’s 1st, 2nd, 3rd Laws', 'F = ma numericals', 'Momentum & Conservation of momentum']
+        subtopics: ['Inertia & Newton’s 1st, 2nd, 3rd Laws', 'F = ma numericals & Impulse', 'Momentum & Conservation of momentum']
       },
       {
         day: 23, subject: 'Physics', lesson: 'Gravitation, Pressure & Floatation', priority: 'High',
-        subtopics: ['Universal law of gravitation & g vs. G', 'Free fall, Mass vs. Weight', 'Thrust, Pressure, Buoyancy & Archimedes’ principle']
+        subtopics: ['Universal law of gravitation & g vs. G', 'Free fall, Mass vs. Weight', 'Thrust, Pressure, Buoyancy, Archimedes’ principle & Relative density']
       },
       {
         day: 24, subject: 'Physics', lesson: 'Work, Energy & Power', priority: 'Very High',
         subtopics: ['Work done (W = Fs cos θ)', 'Kinetic Energy (½mv²) & Potential Energy (mgh) numericals', 'Law of conservation of energy, Power & Commercial unit (kWh)']
       },
       {
-        day: 25, subject: 'Physics', lesson: 'Sound & Heat', priority: 'High',
-        subtopics: ['Longitudinal vs. Transverse waves & v = fλ', 'Pitch, Loudness, Echo, SONAR & Ultrasound', 'Heat transfer, Temperature scales & Specific heat basics']
+        day: 25, subject: 'Physics', lesson: 'Sound, Human Ear & Heat', priority: 'High',
+        subtopics: ['Longitudinal vs. Transverse waves, v = fλ & Audible range (20 Hz–20 kHz)', 'Pitch, Loudness, Echo, SONAR, Ultrasound & Human Ear basics', 'Heat (Q = mcΔT), Heat transfer & °C/°F/K conversion']
       },
       {
         day: 26, subject: 'Physics', lesson: 'Light I — Reflection & Spherical Mirrors', priority: 'Very High',
-        subtopics: ['Laws of reflection & Plane mirror properties', 'Concave & Convex mirror ray diagrams & uses', 'Mirror formula (1/f = 1/v + 1/u) & Magnification numericals']
+        subtopics: ['Laws of reflection & Plane mirror properties', 'Concave & Convex mirror ray diagrams, uses & sign convention', 'Mirror formula (1/f = 1/v + 1/u) & Magnification numericals']
       },
       {
         day: 27, subject: 'Physics', lesson: 'Light II — Refraction, Lenses & Human Eye', priority: 'Very High',
-        subtopics: ['Refractive index, Snell’s law & Total Internal Reflection', 'Lens formula (1/f = 1/v - 1/u) & Power of lens (P = 1/f)', 'Eye defects (Myopia, Hypermetropia, Presbyopia), Prism & Scattering']
+        subtopics: ['Refractive index (n = c/v), Snell’s law & Total Internal Reflection', 'Lens formula (1/f = 1/v - 1/u) & Power of lens (P = 1/f)', 'All 4 Eye defects (Myopia, Hypermetropia, Presbyopia, Astigmatism), Prism & Scattering']
       },
       {
         day: 28, subject: 'Physics', lesson: 'Electricity & Circuits', priority: 'Very High',
-        subtopics: ['Charge, Current, Potential difference & Ohm’s Law (V = IR)', 'Series & Parallel resistance combinations', 'Heating effect (H = I²Rt) & Electric Power (P = VI) numericals']
+        subtopics: ['Charge, Current, Potential difference & Ohm’s Law (V = IR)', 'Resistivity (R = ρL/A) & Series/Parallel resistance combinations', 'Heating effect (H = I²Rt) & Electric Power (P = VI) numericals']
       },
       {
-        day: 29, subject: 'Physics', lesson: 'Magnetism & Sources of Energy', priority: 'High',
-        subtopics: ['Magnetic field lines & Right-hand thumb rule', 'Solenoid, Electromagnet & Fleming’s Left/Right hand rules', 'Renewable vs. Non-renewable energy & Nuclear energy basics']
+        day: 29, subject: 'Physics', lesson: 'Magnetism & Sources of Energy (Old NCERT)', priority: 'High',
+        subtopics: ['Magnetic field lines, Solenoid, Electromagnet & Right-hand thumb rule', 'Fleming’s Left/Right hand rules', 'Renewable vs. Non-renewable & Nuclear fission/fusion basics']
       },
       {
         day: 30, subject: 'Physics', lesson: 'Physics Revision & Full 25-Mark GS Mock', priority: 'Very High',
-        subtopics: ['50-question Physics PYQ & numericals test', 'Full 25-mark General Science Mock (Bio + Chem + Phys)', 'Final formula & cheat-sheet review']
+        subtopics: ['50-question Physics test (all 7 RRB models)', 'Full 25-mark General Science CBT Mock (Bio + Chem + Phys)', 'Final SI units, Instruments & Formula review']
       }
     ];
 
