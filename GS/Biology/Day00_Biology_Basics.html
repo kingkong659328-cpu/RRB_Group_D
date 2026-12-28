@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 0 — Biology Basics (Easy Tenglish Visual Notes)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 24px 16px 60px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+
+    .hero {
+      background: linear-gradient(135deg, #10b981, #059669);
+      border-radius: 20px;
+      padding: 28px 24px;
+      text-align: center;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 30px rgba(16, 185, 129, 0.25);
+    }
+    .hero h1 { font-size: 2rem; margin-bottom: 6px; }
+    .hero p { font-size: 1.05rem; opacity: 0.95; }
+    .pill {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: #1e293b;
+      border-radius: 16px;
+      padding: 18px;
+      border: 2px solid #334155;
+      transition: transform 0.15s ease;
+    }
+    .card:hover { transform: translateY(-2px); }
+    .c-green { border-color: #10b981; background: linear-gradient(160deg, #1e293b, rgba(16,185,129,0.12)); }
+    .c-blue { border-color: #38bdf8; background: linear-gradient(160deg, #1e293b, rgba(56,189,248,0.12)); }
+    .c-amber { border-color: #f59e0b; background: linear-gradient(160deg, #1e293b, rgba(245,158,11,0.12)); }
+    .c-pink { border-color: #ec4899; background: linear-gradient(160deg, #1e293b, rgba(236,72,153,0.12)); }
+    .c-purple { border-color: #a855f7; background: linear-gradient(160deg, #1e293b, rgba(168,85,247,0.12)); }
+
+    .word-split {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+    .tag {
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    .t-green { background: #10b981; color: #052e16; }
+    .t-blue { background: #38bdf8; color: #082f49; }
+    .t-amber { background: #f59e0b; color: #451a03; }
+    .t-pink { background: #ec4899; color: #500724; }
+    .t-purple { background: #a855f7; color: #fff; }
+    .meaning { color: #cbd5e1; font-size: 0.95rem; }
+    .example {
+      margin-top: 8px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.7);
+      font-size: 0.88rem;
+      color: #fde68a;
+    }
+
+    /* Ladder of Life */
+    .ladder {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      font-size: 0.98rem;
+      border-left: 6px solid;
+      background: #1e293b;
+    }
+    .step-emoji { font-size: 1.8rem; min-width: 40px; text-align: center; }
+    .step strong { font-size: 1.1rem; }
+    .step-sub { color: #cbd5e1; font-size: 0.92rem; }
+    .s1 { border-color: #38bdf8; }
+    .s2 { border-color: #10b981; }
+    .s3 { border-color: #f59e0b; }
+    .s4 { border-color: #ec4899; }
+    .s5 { border-color: #a855f7; }
+    .arrow { text-align: center; font-size: 1.2rem; color: #94a3b8; margin: -4px 0; }
+
+    /* Fathers Box */
+    .trick-box {
+      margin-top: 8px;
+      padding: 8px 12px;
+      background: rgba(250, 204, 21, 0.14);
+      border-left: 4px solid #facc15;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      color: #fef08a;
+    }
+
+    /* Quiz */
+    .quiz-card {
+      background: #1e293b;
+      border: 2px solid #475569;
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+    .quiz-q { font-weight: 700; margin-bottom: 10px; font-size: 1rem; }
+    .quiz-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+    .opt-btn {
+      background: #0f172a;
+      color: #e2e8f0;
+      border: 1px solid #475569;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: 0.15s;
+    }
+    .opt-btn:hover { border-color: #38bdf8; }
+    .opt-btn.correct { background: #10b981; color: #052e16; border-color: #10b981; }
+    .opt-btn.wrong { background: #ef4444; color: #fff; border-color: #ef4444; }
+    .quiz-msg { font-size: 0.9rem; margin-top: 6px; min-height: 20px; }
+
+    .note-box {
+      background: rgba(56, 189, 248, 0.12);
+      border: 2px dashed #38bdf8;
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.98rem;
+      color: #e0f2fe;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="pill">🌱 DAY 0 — BEGINNER WARM-UP</div>
+      <h1>Biology Basics (Super Easy!)</h1>
+      <p>Scary English words em levu ra! Prati word ni <strong>2 chinna pieces</strong> ga split chesthe Telugu lo comedy antha easy!</p>
+    </div>
+
+    <!-- SECTION 1: WORD SPLITS -->
+    <h2 class="section-title">🧩 Secret #1: Pedda Words = 2 Chinna Pieces!</h2>
+    <div class="grid-2">
+      <div class="card c-green">
+        <div class="word-split">
+          <span class="tag t-green">BIO = Jeevam</span> + <span class="tag t-blue">LOGY = Study</span>
+        </div>
+        <p class="meaning"><strong>Biology</strong> = Jeevulani (pranam unnavatini) gurinchi chaduvukovadam.</p>
+        <div class="example">💡 Simple: "Logy" ani ekkada kanipinchina, adi <strong>"Study"</strong> ani artham!</div>
+      </div>
+
+      <div class="card c-blue">
+        <div class="word-split">
+          <span class="tag t-blue">UNI = 1 (Okati)</span> + <span class="tag t-green">CELLULAR = Cell</span>
+        </div>
+        <p class="meaning"><strong>Unicellular</strong> = <strong>Okate cell</strong> tho brathike jeevi (Example: <em>Uni</em>form = okate dress!)</p>
+        <div class="example">🦠 Ex: <strong>Amoeba</strong> (water lo unde chinna germ — okate cell tho tintundi, nadustundi!)</div>
+      </div>
+
+      <div class="card c-amber">
+        <div class="word-split">
+          <span class="tag t-amber">MULTI = Chala</span> + <span class="tag t-green">CELLULAR = Cells</span>
+        </div>
+        <p class="meaning"><strong>Multicellular</strong> = <strong>Chala (kotla) cells</strong> unna jeevi (Example: <em>Multi</em>plex = chala screens!)</p>
+        <div class="example">🧍 Ex: Manushulu, Kukka, Mango chettu!</div>
+      </div>
+
+      <div class="card c-pink">
+        <div class="word-split">
+          <span class="tag t-pink">AUTO = Sontam</span> + <span class="tag t-amber">TROPH = Food</span>
+        </div>
+        <p class="meaning"><strong>Autotroph</strong> = Tana food <strong>tane sontam ga</strong> tayaru chesukune jeevi (<em>Auto</em>matic lagane!)</p>
+        <div class="example">🌳 Ex: <strong>Green Plants</strong> (sunlight &amp; water tho vanta chesukuntayi!)</div>
+      </div>
+
+      <div class="card c-purple">
+        <div class="word-split">
+          <span class="tag t-purple">HETERO = Vere</span> + <span class="tag t-amber">TROPH = Food</span>
+        </div>
+        <p class="meaning"><strong>Heterotroph</strong> = <strong>Vere vari food</strong> paina depend ayyi brathike jeevi.</p>
+        <div class="example">🦁 Ex: Manam, Lions, Dogs, Cats (chettlu leda jantuvulani tintam!)</div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: ONLY 4 BRANCHES -->
+    <h2 class="section-title">🌿 Secret #2: Eeroju Just 4 Study Names Matrame!</h2>
+    <div class="grid-4">
+      <div class="card c-green">
+        <div style="font-size:2rem">🌱</div>
+        <h3>Botany</h3>
+        <p class="meaning"><strong>Plants (Chettlu)</strong> gurinchi study.</p>
+        <div class="example">Trick: B = <strong>B</strong>ush / Trees</div>
+      </div>
+      <div class="card c-amber">
+        <div style="font-size:2rem">🦁</div>
+        <h3>Zoology</h3>
+        <p class="meaning"><strong>Animals (Jantuvulu)</strong> gurinchi study.</p>
+        <div class="example">Trick: <strong>Zoo</strong> lo animals untayi!</div>
+      </div>
+      <div class="card c-blue">
+        <div style="font-size:2rem">🔵</div>
+        <h3>Cytology</h3>
+        <p class="meaning"><strong>Cell</strong> gurinchi study.</p>
+        <div class="example">Trick: <strong>C</strong>yto = <strong>C</strong>ell!</div>
+      </div>
+      <div class="card c-pink">
+        <div style="font-size:2rem">🧱</div>
+        <h3>Histology</h3>
+        <p class="meaning"><strong>Tissue</strong> gurinchi study.</p>
+        <div class="example">Trick: Bricks wall study!</div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: HOUSE STORY -->
+    <h2 class="section-title">🏠 Secret #3: Mana Body = Oka Illu (Easy Story!)</h2>
+    <div class="ladder">
+      <div class="step s1">
+        <div class="step-emoji">🧱</div>
+        <div>
+          <strong>1. Cell</strong> (Day 1 lo nerchukuntam)<br />
+          <span class="step-sub">Illu lo <strong>oka single ituka (brick)</strong> lagane, mana body lo chinna unit!</span>
+        </div>
+      </div>
+      <div class="arrow">⬇️ chala bricks kalipithe...</div>
+      <div class="step s2">
+        <div class="step-emoji">🧱🧱🧱</div>
+        <div>
+          <strong>2. Tissue</strong> (Day 2 lo nerchukuntam)<br />
+          <span class="step-sub">Okela unna cells kalipithe oka <strong>Goda (Wall)</strong> — Ex: Muscle, Blood!</span>
+        </div>
+      </div>
+      <div class="arrow">⬇️ godalu kalipithe...</div>
+      <div class="step s3">
+        <div class="step-emoji">❤️</div>
+        <div>
+          <strong>3. Organ</strong><br />
+          <span class="step-sub">Oka <strong>Room</strong> lagane, oka specific pani chestundi — Ex: Heart, Stomach, Leaf!</span>
+        </div>
+      </div>
+      <div class="arrow">⬇️ konni rooms kalipithe...</div>
+      <div class="step s4">
+        <div class="step-emoji">🍽️</div>
+        <div>
+          <strong>4. Organ System</strong> (Days 4–6 lo nerchukuntam)<br />
+          <span class="step-sub">Konni organs kalisi pedda pani chestayi — Ex: Digestive System (tindi ariginchadam)!</span>
+        </div>
+      </div>
+      <div class="arrow">⬇️ anni systems kalipithe...</div>
+      <div class="step s5">
+        <div class="step-emoji">🧍</div>
+        <div>
+          <strong>5. Organism</strong><br />
+          <span class="step-sub">Poorthi <strong>Illu</strong> ready! — Ex: Nuvvu, Nenu, Kukka, Chettu!</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 4: ONLY 2 FATHERS -->
+    <h2 class="section-title">👴 Secret #4: Eeroju Just 2 "Fathers" ⭐ IMPORTANT</h2>
+    <div class="grid-2">
+      <div class="card c-amber">
+        <h3>1. Aristotle</h3>
+        <p class="meaning">Father of <strong>Biology &amp; Zoology (Animals)</strong></p>
+        <div class="trick-box">🧠 Trick: <strong>A</strong>ristotle = <strong>A</strong>nimals! (Zoology &amp; motham Biology ki father!)</div>
+      </div>
+      <div class="card c-green">
+        <h3>2. Theophrastus</h3>
+        <p class="meaning">Father of <strong>Botany (Plants / Trees)</strong></p>
+        <div class="trick-box">🧠 Trick: <strong>T</strong>heophrastus = <strong>T</strong>rees (Chettlu)!</div>
+      </div>
+    </div>
+
+    <!-- SECTION 5: FUN CLICK QUIZ -->
+    <h2 class="section-title">🎮 Mini Game — Click Chesi Check Chey!</h2>
+
+    <div class="quiz-card">
+      <div class="quiz-q">1. "Uni" ante okati! Mari oka cell tho bathike Amoeba ni em antaru?</div>
+      <div class="quiz-opts">
+        <button class="opt-btn" onclick="check(this, true, 'q1', 'Super ra! Uni = 1, Cellular = Cell! ✅')">Unicellular</button>
+        <button class="opt-btn" onclick="check(this, false, 'q1', 'Multi ante chala! Amoeba ki okate cell untadi, so Unicellular.')">Multicellular</button>
+      </div>
+      <div class="quiz-msg" id="q1"></div>
+    </div>
+
+    <div class="quiz-card">
+      <div class="quiz-q">2. "Zoo" ki vellinappudu em chustav? Animals! So Animals study ni em antaru?</div>
+      <div class="quiz-opts">
+        <button class="opt-btn" onclick="check(this, false, 'q2', 'Botany ante Plants/Trees! Animals ki Zoo-logy!')">Botany</button>
+        <button class="opt-btn" onclick="check(this, true, 'q2', 'Correct! Zoo = Animals → Zoology! ✅')">Zoology</button>
+        <button class="opt-btn" onclick="check(this, false, 'q2', 'Cytology ante Cell study (C for C)!')">Cytology</button>
+      </div>
+      <div class="quiz-msg" id="q2"></div>
+    </div>
+
+    <div class="quiz-card">
+      <div class="quiz-q">3. Green plants tana food tane tayaru chesukuntayi. Vatini em antaru?</div>
+      <div class="quiz-opts">
+        <button class="opt-btn" onclick="check(this, true, 'q3', 'Awesome! Auto = Sontam, Troph = Food! ✅')">Autotrophs</button>
+        <button class="opt-btn" onclick="check(this, false, 'q3', 'Hetero ante Vere! Manam Heterotrophs, plants Autotrophs!')">Heterotrophs</button>
+      </div>
+      <div class="quiz-msg" id="q3"></div>
+    </div>
+
+    <div class="quiz-card">
+      <div class="quiz-q">4. T-for-Trees! Botany (Plants) Father evaru?</div>
+      <div class="quiz-opts">
+        <button class="opt-btn" onclick="check(this, false, 'q4', 'A for Animals = Aristotle! Trees ki T for Theophrastus!')">Aristotle</button>
+        <button class="opt-btn" onclick="check(this, true, 'q4', 'Nailed it! T = Theophrastus = Trees! ✅')">Theophrastus</button>
+      </div>
+      <div class="quiz-msg" id="q4"></div>
+    </div>
+
+    <div class="note-box">
+      😌 <strong>Chusava? Okka line kuda kashtam ledu!</strong><br />
+      Genetics, Taxonomy, Mendel, Linnaeus — ivanni eeroju vaddu! Aa chapters vachinappudu story tho chala easy ga cheptha.<br />
+      <strong>Ee HTML file ni Chrome lo open chesi eppudaina oka 2 minutes chudu — lifetime gurthuntadi!</strong>
+    </div>
+  </div>
+
+  <script>
+    function check(btn, isRight, msgId, text) {
+      const parent = btn.parentElement;
+      parent.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('correct', 'wrong'));
+      btn.classList.add(isRight ? 'correct' : 'wrong');
+      const msg = document.getElementById(msgId);
+      msg.textContent = text;
+      msg.style.color = isRight ? '#34d399' : '#fca5a5';
+    }
+  </script>
+</body>
+</html>
