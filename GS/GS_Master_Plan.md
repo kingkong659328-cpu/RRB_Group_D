@@ -15,7 +15,7 @@
 GS/
 ├── GS_Master_Plan.md          # This final locked 30-day roadmap
 ├── GS_Progress_Tracker.html   # Interactive tracker (1 Done checkbox per lesson)
-├── Biology/                   # Day 00 Basics + Day 01–10 notes & tests
+├── Biology/                   # Day 01–10 .md notes & tests (created only when asked)
 ├── Chemistry/                 # Day 11–20 notes & tests
 └── Physics/                   # Day 21–30 notes & tests
 ```
@@ -45,11 +45,11 @@ General Science carries **25 questions (25 marks)** with **1/3rd negative markin
 
 ## 3. Our Daily 5-Step Mastery Loop (2:00 PM – 5:00 PM)
 
-1. **Step 1 — Simple Concept Teaching (2:00 – 3:15 PM):** Plain, easy explanation with real-life examples, memory tricks, and clean notes saved in `Biology/`, `Chemistry/`, or `Physics/`.
-2. **Step 2 — You Confirm:** You ask any doubt until you say *"Concept clear."*
-3. **Step 3 — 3-Level Topic Test (3:15 – 4:00 PM):** Easy (Direct Fact) → Moderate (Statement/Application) → Hard (Assertion–Reason / Numericals / 2025–2026 Shift Level).
-4. **Step 4 — Discussion & Trap Review (4:00 – 4:30 PM):** Review why wrong options are traps so we protect against `-1/3` negative marking.
-5. **Step 5 — Tick Done & Revise (4:30 – 5:00 PM):** Tick the single checkbox in `GS_Progress_Tracker.html`, revise yesterday's short notes, and move forward.
+1. **Step 1 — Trend Check & Today's Topic Chart:** Check 2024–2026 Railway/RRB trends and show the exact chart of topics/subtopics from this locked plan.
+2. **Step 2 — Simple Story-Style Teaching (Tenglish):** Easy explanation with proper real-life examples, clean ASCII diagrams/tables, `⭐ IMPORTANT` tags, and memory tricks until you confirm clear.
+3. **Step 3 — Make `.md` Notes + Git Push (Only When You Say):** Once you say *"okay make the notes"*, save ONLY a colorful `.md` file inside `Biology/`, `Chemistry/`, or `Physics/` mirroring our chat, and commit & push to GitHub.
+4. **Step 4 — All-Model Questions & Verification:** Give PYQ-style & expected questions covering all 7 RRB models, then verify and explain every answer & trap option.
+5. **Step 5 — Tick Done & Next Topic:** Tick the single checkbox in `GS_Progress_Tracker.html`, revise, and move to the next day.
 
 ---
 
@@ -59,8 +59,7 @@ General Science carries **25 questions (25 marks)** with **1/3rd negative markin
 
 | Day | Lesson Name | Subtopics Covered | Priority |
 | :---: | :--- | :--- | :---: |
-| **Day 0** | *Warm-Up: Biology Basics* | Meaning of Biology, Branches (Botany/Zoology/Microbiology), Living vs. Non-living, Cell→Tissue→Organ→System hierarchy, Fathers of Biology | Foundation |
-| **Day 1** | Cell — The Fundamental Unit of Life | Cell theory, Prokaryotic vs. Eukaryotic, Organelles (Mitochondria, Lysosomes, Ribosomes, Plastids, ER, Golgi, Vacuole), Mitosis vs. Meiosis | Very High |
+| **Day 1** | Cell — The Fundamental Unit of Life | Discovery & Cell Theory (Robert Hooke 1665, Leeuwenhoek, Robert Brown, Purkinje, Schleiden & Schwann, Rudolf Virchow); Outer Boundary (Plasma membrane, Fluid Mosaic Model, Cell wall: Cellulose/Chitin/Peptidoglycan, Diffusion, Osmosis, Hypotonic/Hypertonic/Isotonic, Plasmolysis, Endocytosis); Cell Types (Unicellular vs. Multicellular, Prokaryotic vs. Eukaryotic, Nucleoid, Plant vs. Animal cell); Organelles (Cytoplasm/Protoplasm, Nucleus/Chromatin/Chromosomes/DNA/Genes/Nucleolus, Rough vs. Smooth ER, Ribosomes 70S/80S, Golgi/Cisternae, Lysosomes, Mitochondria/ATP/Cristae, Plastids: Chloroplast/Thylakoid/Stroma/Chromoplast/Leucoplast, Vacuoles, Centrosome); Cell Division (Mitosis vs. Meiosis & chromosome count) | Very High |
 | **Day 2** | Tissues & Skeletal System | Meristematic vs. Permanent (Xylem/Phloem), Epithelial/Connective/Muscular/Nervous, Human bones, joints, cartilage, tendons vs. ligaments | Very High |
 | **Day 3** | Diversity in Living Organisms *(Old NCERT)* | 5-Kingdom classification (Whittaker), Plantae divisions (Thallophyta to Angiosperms), Animalia phyla & Vertebrate classes | High |
 | **Day 4** | Life Processes I — Nutrition & Digestion | Photosynthesis equation & steps, Human digestive tract & glands, Enzymes (Amylase, Pepsin, Trypsin, Lipase), Bile juice | Very High |
