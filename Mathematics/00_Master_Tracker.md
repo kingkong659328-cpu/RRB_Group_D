@@ -1,92 +1,68 @@
-# RRB Group D (CEN 10/2026) — Mathematics Master Tracker
+# RRB Group D (CEN 10/2026) — FINAL LOCKED Mathematics Master Plan & Tracker
 
-## 1. Profile & Goal
+> **PLAN STATUS: FINAL LOCKED** (Order fixed — **NO rigid dates!** Comfortable pace lo complete chestham; topic finish ainappudu actual completion date log chestham.)
+> **Smart Work Rule:** Mindless ga batti kottakkarledu — smart tricks + conceptual understanding + PYQs + multiple revisions!
+
+---
+
+## 1. Goal & Rules
 - **Category:** OC (UR) Male (No EWS)
-- **Target Score:** **22–24 / 25** (90%+ accuracy, because −1/3 negative marking!)
-- **Background:** ~6 years gap after 10th (June 2021 batch) → Start from zero basics, super simple explanations
-- **Language Style:** Easy Romanized Telugu (Tenglish — chatting style!) + standard English Maths terms
-- **Daily Maths Slot:** **10:00 AM – 12:00 PM (2 Hours)**
+- **Target Score:** **22–24 / 25** (90%+ accuracy — −1/3 negative marking!)
+- **Daily Maths Slot:** **10:00 AM – 12:00 PM (2 Hours)** — first 10 min quick drill + 1 hr 50 min learning/practice
+- **Language:** Easy Romanized Telugu (Tenglish, chatting style!) + standard English Maths terms
+- **Every Chapter Workflow:**
+  1. Start mundhu → Nenu **exact sub-topics + expected Qs + exam paper depth** (RRB Group D exam lo aa chapter nundi entha level/depth lo questions adugutharu, em skip cheyyochu!) isthanu.
+  2. YouTube complete → Nuvvu **"completed"** ani cheppu (doubts unte madhyalo eppudaina adagochu!).
+  3. Notes & Practice → Nenu recent PYQs/trends/models analyze chesi **`NN_Topic_Name.md`** create chestha (Easy Tenglish quick notes + **50 Qs** + **Answer Key** + **Detailed multi-method side-by-side column solutions**).
+  4. Practice finish → `[x] Completed` mark + actual date log → Next chapter!
+- **Every Sunday:** Aa week lo complete aina chapters anni kalipi **Revision + 100 Mixed Questions** (`Week_NN_Sunday_100Q.md`).
+- **After All Chapters:** Multiple notes revisions + PYQ shift papers + Grand Tests + recent trend models!
 
 ---
 
-## 2. Daily Timetable Snapshot (Mon–Sun)
-- **10:00 AM – 12:00 PM: Aptitude / Maths (2 hrs)** *(First 10–15 min speed drill + 1 hr 45 min topic/practice)*
-- Rest of day: Reasoning (2h), GS (2h + 1h rev), GA (1.5h), CA (30m), Health/Breaks, English/Hindi & Tech Skills (light/optional when tired)
-- **Sunday Rule:** New topic vaddu → **Full Week Revision + 100 Mixed Questions Test!**
+## 2. FINAL LOCKED Master Order Table (Flexible Pace — Zero Rigid Dates!)
+
+| # | Block | Chapter / Topic | Expected Qs / Shift | Difficulty | Exam Depth (Entha Varaku Chadavali?) | Status | Notes File |
+| :-: | :--- | :--- | :-: | :-: | :--- | :-: | :--- |
+| **0** | Foundation | **Day 0: Smart Basics & ALL Tricks** (Sign rules, Fractions/Cutting, Decimals, Fraction↔%, LHS↔RHS, Simple BODMAS, Divisibility, Prime Test Trick, Mult/Sq/Cube & SqRoot/CubeRoot Tricks) | Base for all 25 | Easy | **Smart Survival Level** (fast tricks, minimal memorization!) | `[~]` Active | `00_Basics_Reference_Sheet.md` |
+| **1** | Core Arith | **Ratio & Proportion (+ Partnership)** | 1–2 | Easy | **Moderate:** Combine ratios, mean/3rd/4th prop., income-exp., coins, basic capital×time partnership | `[ ]` | `01_Ratio_Proportion.md` |
+| **2** | Core Arith | **Age Calculations** | 0–1 | Easy | **Basic–Mod:** Present/past/future ratio difference method, sum/product age sums | `[ ]` | `02_Age_Calculations.md` |
+| **3** | Core Arith | **Percentages** *(+ Jan 4 CEN 10/2026 PDF check!)* | 1–2 | Easy | **Strong Moderate:** Fraction↔%, % change, successive %, exp-cons., pass/fail, pop., 2-cand. election | `[ ]` | `03_Percentages.md` |
+| **4** | Core Arith | **Profit, Loss & Discount** | 1–2 | Easy–Mod | **Moderate:** CP/SP/MP, `CP of x = SP of y`, successive/equiv. disc., dishonest dealer, markup % | `[ ]` | `04_Profit_Loss_Discount.md` |
+| **5** | Core Arith | **Simple & Compound Interest (SI & CI)** | 1–2 | Moderate | **Moderate:** SI, doubling sums, CI 2/3-yr (ratio/tree), half/quarterly, `CI−SI` (2 & 3 yr), basic inst. | `[ ]` | `05_SI_CI.md` |
+| **6** | Core Arith | **Average** | 0–1 | Easy | **Basic–Mod:** Group/weighted avg, add/remove/replace, wrong entry correction, batting/age avg | `[ ]` | `06_Average.md` |
+| **7** | Core Arith | **Mixture & Alligation** | 0–1 | Easy–Mod | **Basic–Mod:** Cross rule, mixing 2, add water/milk, 1–2 step replacement | `[ ]` | `07_Mixture_Alligation.md` |
+| **8** | Core Arith | **LCM and HCF** | 1 | Easy | **Moderate:** Prime factor method, fractions/decimals, `LCM×HCF = ab`, bells, remainder cases | `[ ]` | `08_LCM_HCF.md` |
+| **9** | Core Arith | **Time and Work** | 1–2 | Easy–Mod | **Strong Moderate:** LCM efficiency, leave/join, alternate days, OR/AND, `MDH/W`, wages | `[ ]` | `09_Time_and_Work.md` |
+| **10** | Core Arith | **Pipes and Cistern** | 1 | Easy–Mod | **Moderate:** Negative work, leak sums, alternate pipes, tank capacity | `[ ]` | `10_Pipes_and_Cistern.md` |
+| **11** | Core Arith | **Time, Speed & Distance (+ Trains, Boats & Streams)** | 2–3 | Moderate | **Strong Moderate:** `km/h↔m/s`, avg/relative speed, early/late, police-thief, trains, upstream/downstream | `[ ]` | `11_Time_Speed_Distance.md` |
+| **12** | Number Base | **Number System (+ AP/GP Basics)** | 1–2 | Easy–Mod | **Moderate:** Types, divisibility (2–11, 72/88/99), unit digit, remainder, factors, zeros, AP/GP basics | `[ ]` | `12_Number_System.md` |
+| **13** | Number Base | **BODMAS & Simplification** | 1–2 | Easy | **Moderate:** Nested brackets, vinculum, signs, fractional & identity simplifications | `[ ]` | `13_BODMAS_Simplification.md` |
+| **14** | Number Base | **Decimals & Fractions (Deep)** | 1 | Easy | **Basic–Mod:** Recurring → fraction, add recurring, compare fractions, ladder/continued fractions | `[ ]` | `14_Decimals_Fractions.md` |
+| **15** | Number Base | **Square/Cube Roots, Surds & Indices** | 1 | Easy–Mod | **Moderate:** Power laws, `5^(n+2)=3125`, decimal roots, rationalization, comparing surds, nested roots | `[ ]` | `15_Roots_Surds_Indices.md` |
+| **16** | Advanced | **Algebra (Identities, Linear & Quadratic Eq)** | 1–2 | Moderate | **Moderate:** Basic identities, `x+1/x`, linear eq solutions, quadratic roots & discriminant | `[ ]` | `16_Algebra.md` |
+| **17** | Advanced | **Geometry (+ Basic Coordinate Geometry)** | 1–2 | Moderate | **Formula/Property:** Angles, triangles/Pythagoras/similarity, quads, circles, polygons, distance/midpoint/section | `[ ]` | `17_Geometry.md` |
+| **18** | Advanced | **Mensuration 2D** | 1–2 | Formula | **Strong Formula:** Triangles, square/rect/rhombus/trap/parallelogram, circle/sector/arc, paths, % change | `[ ]` | `18_Mensuration_2D.md` |
+| **19** | Advanced | **Mensuration 3D** | 1–2 | Formula | **Strong Formula:** Cube/cuboid/cylinder/hollow/cone/sphere/hemisphere — CSA/TSA/Vol/diagonal, melting | `[ ]` | `19_Mensuration_3D.md` |
+| **20** | Advanced | **Trigonometry (+ Heights & Distances)** | 1–2 | Easy–Mod | **Basic–Mod (10th std):** 6 ratios, 0°–90° table, 3 identities, comp. angles, H&D 30°/45°/60° tricks | `[ ]` | `20_Trigonometry.md` |
+| **21** | Finishing | **Elementary Statistics (+ Basic Probability)** | 1 | Easy | **Moderate (High ROI!):** Mean, Median, Mode, Range, Var, SD, CV, `Mode=3Med−2Mean`, coin/dice/card basics | `[ ]` | `21_Statistics.md` |
+| **22** | Finishing | **Basic Data Interpretation (Bar, Pie, Table)** | 0–1 | Easy | **Basic–Mod:** Bar/Pie (`100%=360°`)/Table/Line using %, Ratio, Avg | `[ ]` | `22_Data_Interpretation.md` |
+| **23** | Finishing | **Calendar and Clock** *(Bonus Reasoning!)* | 0–1 | Easy | **Moderate:** Odd days, leap/century yr, date→day, `|30H−5.5M|`, coincide/right angle, mirror time | `[ ]` | `23_Calendar_Clock.md` |
+| **24** | Final | **Multiple Notes Revisions + Weak Topic Patch** | All 25 | Exam Mix | Error Notebook + Formula Sheet + weak chapters re-practice | `[ ]` | `Mocks/` |
+| **25** | Final | **PYQ Shift Papers + Grand Tests (25 Qs in 20–22 min)** | All 25 | Exam Mix | Speed + 90%+ accuracy + recent trend models till Exam! | `[ ]` | `Mocks/` |
+
+*(Per shift total ≈ **25 Qs**: Arithmetic ~11–13 | Number Base ~4–5 | Advanced ~6–7 | Finishing ~1–2!)*
 
 ---
 
-## 3. Mana Chapter Workflow (Every Topic!)
-1. **Before Starting:** Nenu **Exact Topic Name + Complete Sub-topics Checklist + Importance (Expected Qs) + Exact Depth Level** isthanu.
-2. **YouTube Learning:** Nuvvu aa sub-topics YouTube lo chusi nerchukuni, ikkada **"completed"** ani cheppu. Doubt vaste direct ga nannu adagochu!
-3. **Analysis + Practice Notes File (`NN_Topic_Name.md`):** Nenu recent RRB Group D PYQs, trends, models & tricky types analyze chesi, ee folder lo complete `.md` notes create chesthanu:
-   - Quick Revision Notes & Formulas (easy chatting-style Tenglish lo)
-   - **50 Practice Questions** (PYQs + all models + tricky types)
-   - **Answer Key** (last lo separate ga)
-   - **Detailed Simple Solutions** (multiple ways unte **side-by-side column/block format** lo!)
-4. **Mark Completed:** Practice ayyaka `[x] Completed` mark → next topic!
-5. **Sunday Revision:** Weekly completed chapters anni kalipi **100 Mixed Questions** file (`Week_NN_Sunday_100Q.md`).
+## 3. Sunday Revision Tracker
+| Week | Sunday Date | Chapters Revised | File | Status | Score (/100) |
+| :---: | :---: | :--- | :--- | :---: | :---: |
+| W1 | — | Pending | `Week_01_Sunday_100Q.md` | `[ ]` | — |
 
 ---
 
-## 4. Day-by-Day & Week-by-Week Hybrid Master Schedule
-*(Interest-based boost! Week 1 lo Ratio & Ages taruvatha Week 2 lone nee favourite formula-based **Mensuration 2D, 3D & Trigonometry** pettaam. Heavy calculation chapters Weeks 7–8 lo. Zero official topics missed!)*
-
-| Week | Dates | Day-by-Day Plan | Chapter / Topic | Status | Expected Qs | Notes File |
-| :---: | :--- | :--- | :--- | :---: | :---: | :--- |
-| **W0** | Dec 30 (Wed) | Wed: Step-by-step Basics in Chat | **Ch 0: Survival Calculation Basics** (6 Steps) | `[~]` In Progress | Base | `00_Basics_Reference_Sheet.md` |
-| **W1** | Dec 31 – Jan 3 | Thu–Fri (2d): Ratio + Partnership + 50Q | **Ch 1: Ratio & Proportion (+ Partnership)** | `[ ]` | 1–2 | `01_Ratio_Proportion.md` |
-| **W1** | Dec 31 – Jan 3 | Sat (1d): Ages + 50Q | **Ch 2: Age Calculations** | `[ ]` | 0–1 | `02_Age_Calculations.md` |
-| **W1** | Jan 3 (Sun) | Sun: Rev + 100 Mixed Qs | **Week 1 Revision & 100Q Test** | `[ ]` | — | `Week_01_Sunday_100Q.md` |
-| **W2** | Jan 4 – Jan 10 | Mon–Tue (2d): 2D + 50Q *(+ CEN 10/2026 PDF check on Jan 4!)* | **Ch 3: Mensuration 2D** | `[ ]` | 1–2 | `03_Mensuration_2D.md` |
-| **W2** | Jan 4 – Jan 10 | Wed–Thu (2d): 3D + 50Q | **Ch 4: Mensuration 3D** | `[ ]` | 1–2 | `04_Mensuration_3D.md` |
-| **W2** | Jan 4 – Jan 10 | Fri–Sat (2d): Trig + H&D + 50Q | **Ch 5: Trigonometry (+ Heights & Distances)** | `[ ]` | 1–2 | `05_Trigonometry.md` |
-| **W2** | Jan 10 (Sun) | Sun: Rev + 100 Mixed Qs | **Week 2 Revision & 100Q Test** | `[ ]` | — | `Week_02_Sunday_100Q.md` |
-| **W3** | Jan 11 – Jan 17 | Mon–Wed (3d): % + 50Q | **Ch 6: Percentages** | `[ ]` | 1–2 | `06_Percentages.md` |
-| **W3** | Jan 11 – Jan 17 | Thu–Sat (3d): P&L + Discount + 50Q | **Ch 7: Profit, Loss & Discount** | `[ ]` | 1–2 | `07_Profit_Loss_Discount.md` |
-| **W3** | Jan 17 (Sun) | Sun: Rev + 100 Mixed Qs | **Week 3 Revision & 100Q Test** | `[ ]` | — | `Week_03_Sunday_100Q.md` |
-| **W4** | Jan 18 – Jan 24 | Mon–Thu (4d): SI & CI + 50Q | **Ch 8: Simple & Compound Interest** | `[ ]` | 1–2 | `08_SI_CI.md` |
-| **W4** | Jan 18 – Jan 24 | Fri–Sat (2d): Average + 50Q | **Ch 9: Average** | `[ ]` | 0–1 | `09_Average.md` |
-| **W4** | Jan 24 (Sun) | Sun: Rev + 100 Mixed Qs | **Week 4 Revision & 100Q Test** | `[ ]` | — | `Week_04_Sunday_100Q.md` |
-| **W5** | Jan 25 – Jan 31 | Mon–Tue (2d): Mix/Allig + 50Q | **Ch 10: Mixture & Alligation** | `[ ]` | 0–1 | `10_Mixture_Alligation.md` |
-| **W5** | Jan 25 – Jan 31 | Wed–Thu (2d): LCM & HCF + 50Q | **Ch 11: LCM and HCF** | `[ ]` | 1 | `11_LCM_HCF.md` |
-| **W5** | Jan 25 – Jan 31 | Fri–Sat (2d): T&W Part 1 | **Ch 12: Time and Work** *(cont. Mon)* | `[ ]` | 1–2 | `12_Time_and_Work.md` |
-| **W5** | Jan 31 (Sun) | Sun: Rev + 100 Mixed Qs | **Week 5 Revision & 100Q Test** | `[ ]` | — | `Week_05_Sunday_100Q.md` |
-| **W6** | Feb 1 – Feb 7 | Mon (1d): T&W finish + 50Q | **Ch 12 finish** | `[ ]` | — | `12_Time_and_Work.md` |
-| **W6** | Feb 1 – Feb 7 | Tue–Wed (2d): Pipes + 50Q | **Ch 13: Pipes and Cistern** | `[ ]` | 1 | `13_Pipes_and_Cistern.md` |
-| **W6** | Feb 1 – Feb 7 | Thu–Sat (3d): TSD + Trains/Boats Pt 1 | **Ch 14: Time, Speed & Distance (+ Trains, Boats)** | `[ ]` | 2–3 | `14_Time_Speed_Distance.md` |
-| **W6** | Feb 7 (Sun) | Sun: Rev + 100 Mixed Qs | **Week 6 Revision & 100Q Test** | `[ ]` | — | `Week_06_Sunday_100Q.md` |
-| **W7** | Feb 8 – Feb 14 | Mon (1d): TSD finish + 50Q | **Ch 14 finish** | `[ ]` | — | `14_Time_Speed_Distance.md` |
-| **W7** | Feb 8 – Feb 14 | Tue–Fri (4d): Number System + 50Q | **Ch 15: Number System (+ AP/GP basics)** | `[ ]` | 1–2 | `15_Number_System.md` |
-| **W7** | Feb 8 – Feb 14 | Sat (1d): BODMAS Pt 1 | **Ch 16: BODMAS & Simplification** | `[ ]` | 1–2 | `16_BODMAS_Simplification.md` |
-| **W7** | Feb 14 (Sun) | Sun: Rev + 100 Mixed Qs | **Week 7 Revision & 100Q Test** | `[ ]` | — | `Week_07_Sunday_100Q.md` |
-| **W8** | Feb 15 – Feb 21 | Mon (1d): BODMAS finish + 50Q | **Ch 16 finish** | `[ ]` | — | `16_BODMAS_Simplification.md` |
-| **W8** | Feb 15 – Feb 21 | Tue–Wed (2d): Dec/Frac deep + 50Q | **Ch 17: Decimals & Fractions (Recurring, Continued)** | `[ ]` | 1 | `17_Decimals_Fractions.md` |
-| **W8** | Feb 15 – Feb 21 | Thu–Sat (3d): Roots/Surds/Indices + 50Q | **Ch 18: Square/Cube Roots, Surds & Indices** | `[ ]` | 1 | `18_Roots_Surds_Indices.md` |
-| **W8** | Feb 21 (Sun) | Sun: Rev + 100 Mixed Qs | **Week 8 Revision & 100Q Test** | `[ ]` | — | `Week_08_Sunday_100Q.md` |
-| **W9** | Feb 22 – Feb 28 | Mon–Thu (4d): Algebra + 50Q | **Ch 19: Algebra (Identities, Linear & Quadratic Eq)** | `[ ]` | 1–2 | `19_Algebra.md` |
-| **W9** | Feb 22 – Feb 28 | Fri–Sat (2d): Geometry Pt 1 | **Ch 20: Geometry (+ Basic Coord. Geo)** | `[ ]` | 1–2 | `20_Geometry.md` |
-| **W9** | Feb 28 (Sun) | Sun: Rev + 100 Mixed Qs | **Week 9 Revision & 100Q Test** | `[ ]` | — | `Week_09_Sunday_100Q.md` |
-| **W10** | Mar 1 – Mar 7 | Mon–Tue (2d): Geometry finish + 50Q | **Ch 20 finish** | `[ ]` | — | `20_Geometry.md` |
-| **W10** | Mar 1 – Mar 7 | Wed–Thu (2d): Stats + tiny Prob + 50Q | **Ch 21: Elementary Statistics (+ Basic Probability)** | `[ ]` | 1 | `21_Statistics.md` |
-| **W10** | Mar 1 – Mar 7 | Fri–Sat (2d): Basic DI + 50Q | **Ch 22: Basic Data Interpretation (Bar, Pie, Table)** | `[ ]` | 0–1 | `22_Data_Interpretation.md` |
-| **W10** | Mar 7 (Sun) | Sun: Rev + 100 Mixed Qs | **Week 10 Revision & 100Q Test** | `[ ]` | — | `Week_10_Sunday_100Q.md` |
-| **W11** | Mar 8 – Mar 14 | Mon–Tue (2d): Clock/Cal + 50Q | **Ch 23: Calendar and Clock** *(Bonus Reasoning!)* | `[ ]` | 0–1 | `23_Calendar_Clock.md` |
-| **W11** | Mar 8 – Mar 14 | Wed–Sat (4d): Full Formula Rev + Weak Fix | **Phase 6: Full Revision & PYQ Mocks Start** | `[ ]` | All 25 | `Mocks/` |
-| **W11** | Mar 14 (Sun) | Sun: Full Grand Test | **Grand 100Q Full Syllabus Test** | `[ ]` | — | `Grand_Test_01.md` |
-| **W12+** | Mar 15 onwards | Daily 25Q in 20–22 min | **PYQ Shift Papers & Speed Mocks until Exam** | `[ ]` | All 25 | `Mocks/` |
-
----
-
-## 5. Official Syllabus + Hidden + Rare Bonus Check (100% Covered!)
-- **Official 19 Topics:** Number System (#15), BODMAS (#16), Decimals (#17), Fractions (#17), LCM & HCF (#11), Ratio & Proportion (#1), Percentages (#6), Mensuration (#3–4), Time & Work (#12), Time & Distance (#14), SI & CI (#8), Profit & Loss (#7), Algebra (#19), Geometry & Trigonometry (#20, #5), Elementary Statistics (#21), Square Root (#18), Age Calculations (#2), Calendar & Clock (#23), Pipes & Cistern (#13).
-- **Hidden Exam Topics:** Partnership (#1), Discount (#7), Average (#9), Mixture & Alligation (#10), Trains/Boats (#14), Cube Roots & Surds/Indices (#18), Linear/Quadratic Eq (#19), Coord. Geo (#20), Heights & Distances (#5), Basic DI (#22).
-- **Rare Bonus Topics (covered briefly so zero surprises!):** AP/GP basics (#15), Basic Probability / Coin-Dice-Card (#21).
-- **Reminder:** **Jan 4, 2027** na CEN 10/2026 official full PDF vachaka syllabus oka sari re-check chestham!
-
----
-
-## 6. Daily Progress Log
-| Date | Day | Step / Chapter | Status | Notes |
-| :---: | :---: | :--- | :---: | :--- |
-| 2026-12-30 | Wed | Day 0 Basics — Step 1/6 (Sign Rules + Memory Targets) | `[~]` Active | Teaching step-by-step in chat |
+## 4. Progress Log (Actual Dates Logged When Completed!)
+| Date | Chapter / Step | Status | Notes |
+| :---: | :--- | :---: | :--- |
+| 2026-12-30 | Ch 0: Day 0 Smart Basics | `[~]` Active | Flexible plan locked; smart work approach |
