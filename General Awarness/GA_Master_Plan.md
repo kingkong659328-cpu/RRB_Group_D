@@ -33,14 +33,22 @@ General Awarness/
 
 ---
 
-## 3. Manam Follow Ayye Teaching Rule (Every Single Topic)
+## 3. Manam Follow Ayye Teaching Rule (Daily Session & Every Topic)
 
+**Every Day Session Start Briefing (Mandatory!):**
+Prathi roju class start chesetappudu mundhe ee 3 points clear ga istha:
+1. **Today's Exact Topics** — Ee roju em cover chesthunnam (exact sub-topics).
+2. **Expected Weightage** — Ee topic nundi exam lo enni marks / Qs expect cheyochu.
+3. **Required Depth** — Entha deep ga chadavali (high-yield focus vs skip cheyalsina extra theory).
+
+**Step-by-Step Topic Rules:**
 1. **Zero-to-Hero Teaching:** Prathi topic simple stories, everyday examples, mariyu tables tho start chestham.
 2. **Hard Words Dictionary First:** Prathi lesson lo kottha/hard English exam terms ki mundhe simple Telugu-English meaning istham (and `00_Beginner_Word_Dictionary.md` lo add chestham).
-3. **Exam Trend Filter:** Useless huge theory vadilesi, RRB Group D (`CEN 01/2019`, `CEN 08/2024` 2025–2026 shifts) & RRB NTPC trends lo repeatedly adige high-yield points matrame cover chestham.
-4. **Notes + 50 Questions Pack:** Prathi topic complete avvagane **1 Quick-Revision Notes file** create chestham — daantlo ne **50 Questions (PYQ-based + Expected Recent-Trend Models)** with **Answer Key + Simple Explanations** untayi!
-5. **Mark Complete:** Topic + 50 Qs practice ayyaka ee tracker lo `[ ]` → `[x]` update chestham.
-6. **Every Sunday 100-Q Mock Test:** Week lo cover chesina anni topics nundi **100 Questions Mock Test** (`-1/3` negative marking practice tho), weak areas find chesi repair chestham!
+3. **Same-Day Practice Rule:** Aa roju chadivina topics meeda **matrame** ventane PYQ-style questions practice chestham (uncovered topics nundi questions adugamu!).
+4. **Exam Trend Filter:** Useless huge theory vadilesi, RRB Group D (`CEN 01/2019`, `CEN 08/2024` 2025–2026 shifts) & RRB NTPC trends lo repeatedly adige high-yield points matrame cover chestham.
+5. **Notes + 50 Questions Pack:** Prathi topic complete avvagane **1 Quick-Revision Notes file** create chestham — daantlo ne **50 Questions (PYQ-based + Expected Recent-Trend Models)** with **Answer Key + Simple Explanations** untayi!
+6. **Mark Complete:** Topic + 50 Qs practice ayyaka ee tracker lo `[ ]` → `[x]` update chestham.
+7. **Every Sunday 100-Q Mock Test:** Week lo cover chesina anni topics nundi **100 Questions Mock Test** (`-1/3` negative marking practice tho), weak areas find chesi repair chestham!
 
 ---
 
