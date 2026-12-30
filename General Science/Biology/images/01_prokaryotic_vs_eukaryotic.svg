@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1000" height="540" fill="#FFFFFF"/>
+  <text x="500" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">Prokaryotic Cell vs Eukaryotic Cell</text>
+  <line x1="250" y1="48" x2="750" y2="48" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- LEFT CARD: PROKARYOTIC CELL -->
+  <rect x="28" y="66" width="456" height="450" rx="16" fill="#F0FDF4" stroke="#86EFAC" stroke-width="2"/>
+  <text x="256" y="98" text-anchor="middle" font-size="19" font-weight="700" fill="#15803D">PROKARYOTIC CELL</text>
+  <text x="256" y="118" text-anchor="middle" font-size="12.5" fill="#475569">(e.g., Bacterium — Old / Simple Type)</text>
+
+  <!-- Flagellum -->
+  <path d="M 326 268 C 358 242, 378 296, 412 268 C 430 253, 444 260, 456 270" fill="none" stroke="#15803D" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Pili (short outer hairs) -->
+  <g stroke="#16A34A" stroke-width="2" stroke-linecap="round">
+    <line x1="158" y1="204" x2="152" y2="190"/>
+    <line x1="196" y1="202" x2="196" y2="188"/>
+    <line x1="242" y1="202" x2="244" y2="188"/>
+    <line x1="286" y1="205" x2="294" y2="192"/>
+    <line x1="118" y1="240" x2="104" y2="234"/>
+    <line x1="118" y1="296" x2="104" y2="302"/>
+    <line x1="162" y1="332" x2="156" y2="346"/>
+    <line x1="210" y1="334" x2="210" y2="348"/>
+    <line x1="262" y1="334" x2="264" y2="348"/>
+    <line x1="302" y1="328" x2="310" y2="340"/>
+  </g>
+
+  <!-- Cell Wall (outer capsule) -->
+  <rect x="118" y="202" width="212" height="132" rx="66" fill="#BBF7D0" stroke="#16A34A" stroke-width="5"/>
+  <!-- Plasma Membrane (inner capsule) -->
+  <rect x="129" y="213" width="190" height="110" rx="55" fill="#FEF9C3" stroke="#CA8A04" stroke-width="3"/>
+
+  <!-- Nucleoid (tangled DNA without nuclear membrane) -->
+  <path d="M 182 262 C 190 238, 214 238, 218 256 C 222 272, 238 238, 254 252 C 270 264, 250 288, 234 278 C 222 270, 218 302, 200 294 C 184 286, 206 266, 186 276 C 174 280, 176 270, 182 262 Z" fill="none" stroke="#7C3AED" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 196 250 C 218 262, 238 258, 246 274 C 254 290, 224 296, 212 280" fill="none" stroke="#9333EA" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Ribosomes (70S - small dots) -->
+  <g fill="#0F766E">
+    <circle cx="158" cy="252" r="3.8"/>
+    <circle cx="166" cy="284" r="3.8"/>
+    <circle cx="176" cy="236" r="3.8"/>
+    <circle cx="272" cy="240" r="3.8"/>
+    <circle cx="288" cy="258" r="3.8"/>
+    <circle cx="280" cy="288" r="3.8"/>
+    <circle cx="296" cy="276" r="3.8"/>
+    <circle cx="264" cy="302" r="3.8"/>
+    <circle cx="154" cy="269" r="3.8"/>
+    <circle cx="188" cy="305" r="3.8"/>
+  </g>
+
+  <!-- Pointer Lines & Labels (Left) -->
+  <g stroke="#334155" stroke-width="1.5">
+    <!-- Cell Wall -->
+    <line x1="115" y1="158" x2="174" y2="202"/>
+    <circle cx="174" cy="202" r="3" fill="#334155"/>
+    <!-- Plasma Membrane -->
+    <line x1="340" y1="158" x2="278" y2="215"/>
+    <circle cx="278" cy="215" r="3" fill="#334155"/>
+    <!-- Flagellum -->
+    <line x1="418" y1="210" x2="404" y2="266"/>
+    <circle cx="404" cy="266" r="3" fill="#334155"/>
+    <!-- Cytoplasm -->
+    <line x1="95" y1="382" x2="150" y2="294"/>
+    <circle cx="150" cy="294" r="3" fill="#334155"/>
+    <!-- Nucleoid -->
+    <line x1="232" y1="382" x2="222" y2="288"/>
+    <circle cx="222" cy="288" r="3" fill="#334155"/>
+    <!-- Ribosomes 70S -->
+    <line x1="395" y1="382" x2="286" y2="292"/>
+    <circle cx="286" cy="292" r="3" fill="#334155"/>
+  </g>
+  <text x="115" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14532D">Cell Wall</text>
+  <text x="340" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#854D0E">Plasma Membrane</text>
+  <text x="418" y="201" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803D">Flagellum</text>
+  <text x="95" y="399" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">Cytoplasm</text>
+  <text x="232" y="399" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6D28D9">Nucleoid</text>
+  <text x="232" y="415" text-anchor="middle" font-size="11" fill="#475569">(No Nuclear Membrane)</text>
+  <text x="395" y="399" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F766E">Ribosomes (70S)</text>
+
+  <!-- Summary Footer (Left) -->
+  <rect x="52" y="438" width="408" height="58" rx="10" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1"/>
+  <text x="256" y="460" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14532D">Size: 1–10 µm  |  1 Chromosome  |  Organelles: Absent</text>
+  <text x="256" y="481" text-anchor="middle" font-size="12" fill="#166534">Ex: Bacteria, Blue-green algae (Cyanobacteria), Mycoplasma</text>
+
+  <!-- RIGHT CARD: EUKARYOTIC CELL -->
+  <rect x="516" y="66" width="456" height="450" rx="16" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+  <text x="744" y="98" text-anchor="middle" font-size="19" font-weight="700" fill="#1D4ED8">EUKARYOTIC CELL</text>
+  <text x="744" y="118" text-anchor="middle" font-size="12.5" fill="#475569">(e.g., Animal Cell — Proper / True Nucleus)</text>
+
+  <!-- Animal Cell Outer Membrane -->
+  <path d="M 650 250 C 652 198, 706 172, 756 178 C 814 184, 850 220, 848 274 C 846 328, 796 364, 738 360 C 682 356, 648 310, 650 250 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="4"/>
+
+  <!-- Endoplasmic Reticulum (ER folds near nucleus) -->
+  <g fill="none" stroke="#2563EB" stroke-width="5" stroke-linecap="round">
+    <path d="M 692 228 C 674 238, 672 260, 682 280"/>
+    <path d="M 680 232 C 662 246, 662 272, 676 292"/>
+    <path d="M 702 220 C 688 212, 674 218, 670 226"/>
+  </g>
+
+  <!-- True Nucleus with Nuclear Membrane -->
+  <circle cx="738" cy="256" r="38" fill="#DDD6FE" stroke="#6D28D9" stroke-width="3.5"/>
+  <circle cx="738" cy="256" r="38" fill="none" stroke="#F5F3FF" stroke-width="1.5" stroke-dasharray="4 7"/>
+  <!-- Chromatin inside nucleus -->
+  <path d="M 716 244 C 724 236, 732 274, 752 240 M 722 270 C 736 278, 752 264, 762 254" fill="none" stroke="#7C3AED" stroke-width="1.8"/>
+  <!-- Nucleolus -->
+  <circle cx="738" cy="256" r="12" fill="#5B21B6"/>
+
+  <!-- Mitochondria 1 (top right) -->
+  <g transform="translate(804, 232) rotate(32)">
+    <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FB923C" stroke="#C2410C" stroke-width="2.5"/>
+    <path d="M -16 0 L -10 -6 L -4 6 L 2 -6 L 8 6 L 14 -4 L 17 0" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Mitochondria 2 (bottom right) -->
+  <g transform="translate(790, 314) rotate(-25)">
+    <ellipse cx="0" cy="0" rx="20" ry="10" fill="#FB923C" stroke="#C2410C" stroke-width="2.5"/>
+    <path d="M -14 0 L -8 -5 L -2 5 L 4 -5 L 10 5 L 15 0" fill="none" stroke="#7C2D12" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Golgi Apparatus -->
+  <g fill="none" stroke="#16A34A" stroke-width="4.5" stroke-linecap="round">
+    <path d="M 684 316 C 700 308, 718 308, 730 318"/>
+    <path d="M 688 326 C 702 318, 718 318, 728 328"/>
+    <path d="M 694 336 C 706 330, 716 330, 724 338"/>
+  </g>
+
+  <!-- Ribosomes (80S - slightly bigger dots) -->
+  <g fill="#1E3A8A">
+    <circle cx="670" cy="240" r="4.6"/>
+    <circle cx="668" cy="264" r="4.6"/>
+    <circle cx="776" cy="202" r="4.6"/>
+    <circle cx="792" cy="272" r="4.6"/>
+    <circle cx="822" cy="280" r="4.6"/>
+    <circle cx="816" cy="262" r="4.6"/>
+    <circle cx="764" cy="336" r="4.6"/>
+    <circle cx="748" cy="204" r="4.6"/>
+  </g>
+
+  <!-- Pointer Lines & Labels (Right) -->
+  <g stroke="#334155" stroke-width="1.5">
+    <!-- Endoplasmic Reticulum -->
+    <line x1="612" y1="160" x2="676" y2="226"/>
+    <circle cx="676" cy="226" r="3" fill="#334155"/>
+    <!-- Plasma Membrane -->
+    <line x1="872" y1="160" x2="814" y2="196"/>
+    <circle cx="814" cy="196" r="3" fill="#334155"/>
+    <!-- Mitochondria -->
+    <line x1="908" y1="226" x2="824" y2="230"/>
+    <circle cx="824" cy="230" r="3" fill="#334155"/>
+    <!-- Cytoplasm -->
+    <line x1="582" y1="286" x2="660" y2="286"/>
+    <circle cx="660" cy="286" r="3" fill="#334155"/>
+    <!-- Golgi Apparatus -->
+    <line x1="608" y1="384" x2="698" y2="332"/>
+    <circle cx="698" cy="332" r="3" fill="#334155"/>
+    <!-- True Nucleus -->
+    <line x1="744" y1="382" x2="738" y2="294"/>
+    <circle cx="738" cy="294" r="3" fill="#334155"/>
+    <!-- Ribosomes 80S -->
+    <line x1="888" y1="382" x2="820" y2="282"/>
+    <circle cx="820" cy="282" r="3" fill="#334155"/>
+  </g>
+  <text x="612" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#1D4ED8">Endoplasmic</text>
+  <text x="612" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#1D4ED8">Reticulum</text>
+  <text x="872" y="152" text-anchor="middle" font-size="13" font-weight="700" fill="#B45309">Plasma Membrane</text>
+  <text x="908" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">Mitochondria</text>
+  <text x="582" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Cytoplasm</text>
+  <text x="608" y="400" text-anchor="middle" font-size="13" font-weight="700" fill="#15803D">Golgi Apparatus</text>
+  <text x="744" y="399" text-anchor="middle" font-size="13" font-weight="700" fill="#6D28D9">True Nucleus</text>
+  <text x="744" y="415" text-anchor="middle" font-size="11" fill="#475569">(With Nuclear Membrane)</text>
+  <text x="888" y="399" text-anchor="middle" font-size="13" font-weight="700" fill="#1E3A8A">Ribosomes (80S)</text>
+
+  <!-- Summary Footer (Right) -->
+  <rect x="540" y="438" width="408" height="58" rx="10" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+  <text x="744" y="460" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E3A8A">Size: 5–100 µm  |  &gt;1 Chromosome  |  Organelles: Present</text>
+  <text x="744" y="481" text-anchor="middle" font-size="12" fill="#1D4ED8">Ex: Plants, Animals, Fungi, Protists (Amoeba)</text>
+</svg>

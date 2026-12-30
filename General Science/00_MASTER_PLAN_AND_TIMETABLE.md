@@ -41,15 +41,16 @@
 ## 3. Beginner-Friendly Teaching Rules (Naa Promise!)
 
 1. **Zero Assumed Knowledge:** 6 years gap undi kaabatti pratidhi *base level* nundi explain chesta.
-2. **Simple Everyday Tenglish (No Old Telugu / No Pronunciation):**
+2. **Simple Everyday Tenglish (Zero Assumed English Vocabulary!):**
    - Heavy/old Telugu vadakunda normal, easy everyday Tenglish + English exam terms tho explain chesta.
-   - Pronunciation guides avasaram ledu — tough Biology/Science words ki matram **simple meaning + word breakdown** (e.g., *Photosynthesis* = `Photo` [light] + `Synthesis` [making]) istanu.
+   - Pronunciation guides avasaram ledu.
+   - **Ultra-Simple Word Rule:** Biology terms eh kaadu, **normal English words** kuda (e.g., `cork`, `bark`, `honeycomb`, `membrane`, `fluid`, `spindle`, `sac`, `pore`, `pre-existing`, `biconcave`, etc.) first time vachinappudu ventane **plain everyday meaning + daily life example** tho clear cheyyali. Short cryptic tables kakunda, easy story/example style lo teach cheyyali!
 3. **Diagrams & Visuals First (Especially Biology!):**
    - Cell, Plant vs Animal Cell, Organelles, Tissues, Digestive System, Lungs, Heart, Nephron, Brain, Neuron, Reflex Arc, Flower, Reproductive System, Stomata, plus Chemistry setups & Physics ray diagrams/circuits — annitiki **clear labeled diagrams / images & visual flowcharts** save chestam (`Biology/images/`, `Chemistry/images/`, `Physics/images/`) so everything easy ga mind lo fix avtundi!
 4. **Chapter Finish Pack (Saved Inside `Biology/` / `Chemistry/` / `Physics/`):**
    - Clean **Short Revision Notes** (Tenglish + exact English exam terms) + **Diagrams**
    - All **Formulas, Tables, NCERT Activity Box observations & Exam Traps**
-   - **50–100 Practice Questions** per chapter (PYQ-pattern, statement-based, Assertion-Reason, numericals, match-the-following) with **separate Answer Key & Detailed Explanations**!
+   - **50–100 Practice Questions** per chapter — **Questions & Options STRICTLY IN ENGLISH ONLY** (exact CBT exam feel!), with PYQ-pattern, statement-based, Assertion-Reason, numericals, match-the-following & **separate Answer Key + Detailed Tenglish Explanations**!
 5. **Zero Skipping (Including Deleted NCERT Chapters + Hidden Micro-Topics for 22+/25!):**
    - Periodic Classification (Old Ch 5), Diversity (Old Ch 7), Health & Diseases (Old Ch 13), Sources of Energy (Old Ch 14), Natural Resources (Old Ch 16), Evolution, Electric Motor/Generator/EMI, plus all extra micro-topics (Levers, Fluids, Water hardness, Skeletal system, Dental formula, Plant diseases, `-logy` branches, etc.).
 6. **Stick to the Plan:** Manam ee order ni change cheyyakunda follow avtam (emergency/exam date announcement thappa).

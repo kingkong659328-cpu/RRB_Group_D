@@ -11,7 +11,7 @@
 ### A. Biology (`Biology/` folder)
 | # | Chapter | Notes Saved | 50–100 Qs Done | First Score | R1 | R2 | R3 | Status |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 0 | Orientation (`-logy`, Fathers, Reading Science Words) | [ ] | [ ] | — | [ ] | [ ] | [ ] | Pending |
+| 0 | Orientation (`-logy`, Fathers, Reading Science Words) | [x] | [ ] (10 Qs ready) | — | [ ] | [ ] | [ ] | Done |
 | 1 | Cell & Cell Division | [ ] | [ ] | — | [ ] | [ ] | [ ] | Pending |
 | 2 | Plant & Animal Tissues | [ ] | [ ] | — | [ ] | [ ] | [ ] | Pending |
 | 3 | Life Processes 1 — Nutrition & Digestion + Dental Formula | [ ] | [ ] | — | [ ] | [ ] | [ ] | Pending |
@@ -59,7 +59,8 @@
 
 | Day | Date | Subject & Topic | Learn (2h) | Revise (1h) | MCQs (Correct/Total) | Tough Words Added | Weak Areas / Doubts | Status |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Day 1 | 2026-12-30 (Wed) | Biology: Orientation + Ch 1 Cell (Part 1) | [ ] | [ ] | — | — | — | Next |
+| Day 1 | 2026-12-30 (Wed) | Biology: Orientation (Root words, `-logy` branches, Fathers) | [x] | [x] | Pending (English Qs next) | Cyto, Histo, Karyon, Myco, Phyco, Auto/Hetero, Pro/Eu | Ch 1 Cell (Part 1) shifted to Day 2 | Done (Orientation) |
+| Day 2 | 2026-12-31 (Thu) | Biology: Ch 1 Cell — Part 1 (History, Shapes, Sizes, Prokaryote vs Eukaryote) + 10–20 English MCQs | [ ] | [ ] | — | — | — | Next |
 
 ---
 
