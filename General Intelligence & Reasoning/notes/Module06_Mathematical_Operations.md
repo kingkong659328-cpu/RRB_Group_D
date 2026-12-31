@@ -34,131 +34,469 @@
 ## Part B: 50 PYQ-Model Practice Questions (English)
 
 ### Type 1: Direct Sign Substitution — BODMAS Drills (Q1–Q12)
-1. If `'+'` means `'−'`, `'−'` means `'×'`, `'×'` means `'÷'`, and `'÷'` means `'+'`, then:
+
+**Q1.** If `'+'` means `'−'`, `'−'` means `'×'`, `'×'` means `'÷'`, and `'÷'` means `'+'`, then:
    `18 ÷ 24 × 6 − 3 + 5 = ?`
-   (a) 27 &nbsp; (b) 25 &nbsp; (c) 29 &nbsp; (d) 23
-2. If `'+'` means `'÷'`, `'−'` means `'+'`, `'×'` means `'−'`, and `'÷'` means `'×'`, then:
+
+- (a) 27
+- (b) 25
+- (c) 29
+- (d) 23
+
+---
+
+**Q2.** If `'+'` means `'÷'`, `'−'` means `'+'`, `'×'` means `'−'`, and `'÷'` means `'×'`, then:
    `45 + 9 − 12 ÷ 2 × 7 = ?`
-   (a) 28 &nbsp; (b) 24 &nbsp; (c) 22 &nbsp; (d) 20
-3. If `'+'` means `'×'`, `'−'` means `'÷'`, `'×'` means `'+'`, and `'÷'` means `'−'`, then:
+
+- (a) 28
+- (b) 24
+- (c) 22
+- (d) 20
+
+---
+
+**Q3.** If `'+'` means `'×'`, `'−'` means `'÷'`, `'×'` means `'+'`, and `'÷'` means `'−'`, then:
    `36 − 4 + 5 × 8 ÷ 11 = ?`
-   (a) 42 &nbsp; (b) 44 &nbsp; (c) 46 &nbsp; (d) 40
-4. If `'+'` means `'−'`, `'−'` means `'+'`, `'×'` means `'÷'`, and `'÷'` means `'×'`, then:
+
+- (a) 42
+- (b) 44
+- (c) 46
+- (d) 40
+
+---
+
+**Q4.** If `'+'` means `'−'`, `'−'` means `'+'`, `'×'` means `'÷'`, and `'÷'` means `'×'`, then:
    `64 × 8 ÷ 4 + 9 − 15 = ?`
-   (a) 42 &nbsp; (b) 38 &nbsp; (c) 40 &nbsp; (d) 36
-5. If `'+'` means `'÷'`, `'−'` means `'×'`, `'×'` means `'−'`, and `'÷'` means `'+'`, then:
+
+- (a) 42
+- (b) 38
+- (c) 40
+- (d) 36
+
+---
+
+**Q5.** If `'+'` means `'÷'`, `'−'` means `'×'`, `'×'` means `'−'`, and `'÷'` means `'+'`, then:
    `20 − 3 ÷ 48 + 6 × 14 = ?`
-   (a) 56 &nbsp; (b) 52 &nbsp; (c) 54 &nbsp; (d) 58
-6. If `'+'` means `'×'`, `'−'` means `'+'`, `'×'` means `'−'`, and `'÷'` means `'÷'`, then:
+
+- (a) 56
+- (b) 52
+- (c) 54
+- (d) 58
+
+---
+
+**Q6.** If `'+'` means `'×'`, `'−'` means `'+'`, `'×'` means `'−'`, and `'÷'` means `'÷'`, then:
    `100 ÷ 20 − 7 + 6 × 18 = ?`
-   (a) 31 &nbsp; (b) 29 &nbsp; (c) 27 &nbsp; (d) 33
-7. If `'+'` means `'−'`, `'−'` means `'+'`, `'×'` means `'÷'`, and `'÷'` means `'×'`, then:
+
+- (a) 31
+- (b) 29
+- (c) 27
+- (d) 33
+
+---
+
+**Q7.** If `'+'` means `'−'`, `'−'` means `'+'`, `'×'` means `'÷'`, and `'÷'` means `'×'`, then:
    `15 − 40 × 8 ÷ 7 + 20 = ?`
-   (a) 30 &nbsp; (b) 35 &nbsp; (c) 28 &nbsp; (d) 32
-8. If `'+'` means `'×'`, `'−'` means `'+'`, `'×'` means `'÷'`, and `'÷'` means `'−'`, then:
+
+- (a) 30
+- (b) 35
+- (c) 28
+- (d) 32
+
+---
+
+**Q8.** If `'+'` means `'×'`, `'−'` means `'+'`, `'×'` means `'÷'`, and `'÷'` means `'−'`, then:
    `(28 − 14) × 7 + 5 ÷ 6 = ?`
-   (a) 28 &nbsp; (b) 24 &nbsp; (c) 22 &nbsp; (d) 26
-9. If `'+'` means `'÷'`, `'−'` means `'×'`, `'×'` means `'+'`, and `'÷'` means `'−'`, then:
+
+- (a) 28
+- (b) 24
+- (c) 22
+- (d) 26
+
+---
+
+**Q9.** If `'+'` means `'÷'`, `'−'` means `'×'`, `'×'` means `'+'`, and `'÷'` means `'−'`, then:
    `72 + 9 × 16 − 3 ÷ 25 = ?`
-   (a) 33 &nbsp; (b) 29 &nbsp; (c) 35 &nbsp; (d) 31
-10. If `'+'` means `'−'`, `'−'` means `'×'`, `'×'` means `'+'`, and `'÷'` means `'÷'`, then:
+
+- (a) 33
+- (b) 29
+- (c) 35
+- (d) 31
+
+---
+
+**Q10.** If `'+'` means `'−'`, `'−'` means `'×'`, `'×'` means `'+'`, and `'÷'` means `'÷'`, then:
     `14 − 4 + 36 ÷ 6 × 9 = ?`
-    (a) 63 &nbsp; (b) 57 &nbsp; (c) 59 &nbsp; (d) 61
-11. If `'+'` means `'÷'`, `'−'` means `'+'`, `'×'` means `'−'`, and `'÷'` means `'×'`, then:
+
+- (a) 63
+- (b) 57
+- (c) 59
+- (d) 61
+
+---
+
+**Q11.** If `'+'` means `'÷'`, `'−'` means `'+'`, `'×'` means `'−'`, and `'÷'` means `'×'`, then:
     `81 + 9 ÷ 6 × 17 − 12 = ?`
-    (a) 49 &nbsp; (b) 53 &nbsp; (c) 51 &nbsp; (d) 47
-12. If `'+'` means `'×'`, `'−'` means `'÷'`, `'×'` means `'−'`, and `'÷'` means `'+'`, then:
+
+- (a) 49
+- (b) 53
+- (c) 51
+- (d) 47
+
+---
+
+**Q12.** If `'+'` means `'×'`, `'−'` means `'÷'`, `'×'` means `'−'`, and `'÷'` means `'+'`, then:
     `54 − 6 ÷ 11 + 4 × 19 = ?`
-    (a) 38 &nbsp; (b) 32 &nbsp; (c) 36 &nbsp; (d) 34
+
+- (a) 38
+- (b) 32
+- (c) 36
+- (d) 34
 
 ### Type 2: Letter & Symbol Substitution (Q13–Q22)
 *(For Q13–Q17: **`A`** = `+`, **`B`** = `−`, **`C`** = `×`, **`D`** = `÷`)*
-13. `32 D 8 C 6 A 14 B 9 = ?`
-    (a) 31 &nbsp; (b) 29 &nbsp; (c) 27 &nbsp; (d) 33
-14. `18 C 4 B 42 D 7 A 16 = ?`
-    (a) 86 &nbsp; (b) 84 &nbsp; (c) 80 &nbsp; (d) 82
-15. `90 D 15 C 7 A 22 B 11 = ?`
-    (a) 53 &nbsp; (b) 55 &nbsp; (c) 51 &nbsp; (d) 57
-16. `25 A 63 D 9 C 4 B 13 = ?`
-    (a) 42 &nbsp; (b) 40 &nbsp; (c) 44 &nbsp; (d) 38
-17. `48 D 6 A 15 C 3 B 28 = ?`
-    (a) 23 &nbsp; (b) 27 &nbsp; (c) 25 &nbsp; (d) 29
+
+**Q13.** `32 D 8 C 6 A 14 B 9 = ?`
+
+- (a) 31
+- (b) 29
+- (c) 27
+- (d) 33
+
+---
+
+**Q14.** `18 C 4 B 42 D 7 A 16 = ?`
+
+- (a) 86
+- (b) 84
+- (c) 80
+- (d) 82
+
+---
+
+**Q15.** `90 D 15 C 7 A 22 B 11 = ?`
+
+- (a) 53
+- (b) 55
+- (c) 51
+- (d) 57
+
+---
+
+**Q16.** `25 A 63 D 9 C 4 B 13 = ?`
+
+- (a) 42
+- (b) 40
+- (c) 44
+- (d) 38
+
+---
+
+**Q17.** `48 D 6 A 15 C 3 B 28 = ?`
+
+- (a) 23
+- (b) 27
+- (c) 25
+- (d) 29
+
+---
 
 *(For Q18–Q22: **`@`** = `+`, **`#`** = `−`, **`$`** = `×`, **`%`** = `÷`)*
-18. `(35 # 11) % 4 $ 9 @ 7 = ?`
-    (a) 63 &nbsp; (b) 65 &nbsp; (c) 59 &nbsp; (d) 61
-19. `12 $ 5 @ 56 % 8 # 19 = ?`
-    (a) 46 &nbsp; (b) 52 &nbsp; (c) 50 &nbsp; (d) 48
-20. `84 % 12 $ 5 # 8 @ 14 = ?`
-    (a) 45 &nbsp; (b) 39 &nbsp; (c) 43 &nbsp; (d) 41
-21. `16 $ 3 # 45 % 5 @ 21 = ?`
-    (a) 62 &nbsp; (b) 58 &nbsp; (c) 64 &nbsp; (d) 60
-22. `108 % 9 @ 8 $ 4 # 15 = ?`
-    (a) 33 &nbsp; (b) 27 &nbsp; (c) 31 &nbsp; (d) 29
+
+**Q18.** `(35 # 11) % 4 $ 9 @ 7 = ?`
+
+- (a) 63
+- (b) 65
+- (c) 59
+- (d) 61
+
+---
+
+**Q19.** `12 $ 5 @ 56 % 8 # 19 = ?`
+
+- (a) 46
+- (b) 52
+- (c) 50
+- (d) 48
+
+---
+
+**Q20.** `84 % 12 $ 5 # 8 @ 14 = ?`
+
+- (a) 45
+- (b) 39
+- (c) 43
+- (d) 41
+
+---
+
+**Q21.** `16 $ 3 # 45 % 5 @ 21 = ?`
+
+- (a) 62
+- (b) 58
+- (c) 64
+- (d) 60
+
+---
+
+**Q22.** `108 % 9 @ 8 $ 4 # 15 = ?`
+
+- (a) 33
+- (b) 27
+- (c) 31
+- (d) 29
 
 ### Type 3: Interchange Two Signs to Balance Equation (Q23–Q30)
-23. Which two signs should be interchanged to make `15 − 8 × 2 + 12 ÷ 4 = 28` correct?
-    (a) `+` and `÷` &nbsp; (b) `×` and `÷` &nbsp; (c) `+` and `−` &nbsp; (d) `−` and `×`
-24. Which two signs should be interchanged to make `24 × 6 ÷ 3 + 5 − 4 = 13` correct?
-    (a) `×` and `−` &nbsp; (b) `+` and `−` &nbsp; (c) `÷` and `+` &nbsp; (d) `×` and `÷`
-25. Which two signs should be interchanged to make `12 + 4 × 3 − 6 ÷ 2 = 5` correct?
-    (a) `−` and `×` &nbsp; (b) `+` and `÷` &nbsp; (c) `+` and `−` &nbsp; (d) `×` and `÷`
-26. Which two signs should be interchanged to make `20 − 5 + 4 × 3 ÷ 7 = 9` correct?
-    (a) `−` and `÷` &nbsp; (b) `+` and `×` &nbsp; (c) `+` and `−` &nbsp; (d) `×` and `÷`
-27. Which two signs should be interchanged to make `16 + 2 − 10 ÷ 5 × 8 = 38` correct?
-    (a) `+` and `−` &nbsp; (b) `+` and `×` &nbsp; (c) `−` and `÷` &nbsp; (d) `×` and `÷`
-28. Which two signs should be interchanged to make `30 ÷ 5 − 4 + 6 × 12 = 18` correct?
-    (a) `+` and `−` &nbsp; (b) `+` and `×` &nbsp; (c) `−` and `×` &nbsp; (d) `÷` and `×`
-29. Which two signs should be interchanged to make `8 + 6 − 18 ÷ 3 × 4 = 46` correct?
-    (a) `×` and `+` &nbsp; (b) `+` and `−` &nbsp; (c) `÷` and `−` &nbsp; (d) `×` and `−`
-30. Which two signs should be interchanged to make `42 + 7 × 2 − 9 ÷ 15 = 18` correct?
-    (a) `÷` and `+` &nbsp; (b) `×` and `−` &nbsp; (c) `+` and `−` &nbsp; (d) `×` and `÷`
+
+**Q23.** Which two signs should be interchanged to make `15 − 8 × 2 + 12 ÷ 4 = 28` correct?
+
+- (a) `+` and `÷`
+- (b) `×` and `÷`
+- (c) `+` and `−`
+- (d) `−` and `×`
+
+---
+
+**Q24.** Which two signs should be interchanged to make `24 × 6 ÷ 3 + 5 − 4 = 13` correct?
+
+- (a) `×` and `−`
+- (b) `+` and `−`
+- (c) `÷` and `+`
+- (d) `×` and `÷`
+
+---
+
+**Q25.** Which two signs should be interchanged to make `12 + 4 × 3 − 6 ÷ 2 = 5` correct?
+
+- (a) `−` and `×`
+- (b) `+` and `÷`
+- (c) `+` and `−`
+- (d) `×` and `÷`
+
+---
+
+**Q26.** Which two signs should be interchanged to make `20 − 5 + 4 × 3 ÷ 7 = 9` correct?
+
+- (a) `−` and `÷`
+- (b) `+` and `×`
+- (c) `+` and `−`
+- (d) `×` and `÷`
+
+---
+
+**Q27.** Which two signs should be interchanged to make `16 + 2 − 10 ÷ 5 × 8 = 38` correct?
+
+- (a) `+` and `−`
+- (b) `+` and `×`
+- (c) `−` and `÷`
+- (d) `×` and `÷`
+
+---
+
+**Q28.** Which two signs should be interchanged to make `30 ÷ 5 − 4 + 6 × 12 = 18` correct?
+
+- (a) `+` and `−`
+- (b) `+` and `×`
+- (c) `−` and `×`
+- (d) `÷` and `×`
+
+---
+
+**Q29.** Which two signs should be interchanged to make `8 + 6 − 18 ÷ 3 × 4 = 46` correct?
+
+- (a) `×` and `+`
+- (b) `+` and `−`
+- (c) `÷` and `−`
+- (d) `×` and `−`
+
+---
+
+**Q30.** Which two signs should be interchanged to make `42 + 7 × 2 − 9 ÷ 15 = 18` correct?
+
+- (a) `÷` and `+`
+- (b) `×` and `−`
+- (c) `+` and `−`
+- (d) `×` and `÷`
 
 ### Type 4: Interchange Two Numbers / Combined Sign + Number (Q31–Q38)
-31. Which two numbers should be interchanged to make `16 ÷ 8 + 4 × 3 − 5 = 23` correct?
-    (a) `8` and `5` &nbsp; (b) `3` and `5` &nbsp; (c) `4` and `8` &nbsp; (d) `4` and `3`
-32. Which two numbers should be interchanged to make `18 ÷ 6 × 3 + 7 − 5 = 38` correct?
-    (a) `6` and `3` &nbsp; (b) `6` and `7` &nbsp; (c) `7` and `5` &nbsp; (d) `3` and `5`
-33. Which two numbers should be interchanged to make `40 ÷ 5 + 10 × 2 − 6 = 8` correct?
-    (a) `5` and `6` &nbsp; (b) `5` and `10` &nbsp; (c) `2` and `6` &nbsp; (d) `10` and `2`
-34. Which two numbers should be interchanged to make `27 ÷ 9 × 3 + 4 − 1 = 84` correct?
-    (a) `4` and `1` &nbsp; (b) `9` and `4` &nbsp; (c) `3` and `9` &nbsp; (d) `3` and `4`
-35. Which two numbers should be interchanged to make `24 ÷ 12 + 6 × 3 − 4 = 36` correct?
-    (a) `12` and `6` &nbsp; (b) `3` and `4` &nbsp; (c) `6` and `3` &nbsp; (d) `12` and `4`
-36. Which two numbers should be interchanged to make `28 ÷ 14 + 7 × 3 − 8 = 38` correct?
-    (a) `7` and `14` &nbsp; (b) `3` and `8` &nbsp; (c) `7` and `3` &nbsp; (d) `14` and `8`
-37. If signs **`+` and `−`** AND numbers **`3` and `6`** are interchanged, what is the value of `18 ÷ 3 − 6 × 2 + 5`?
-    (a) 8 &nbsp; (b) 6 &nbsp; (c) 2 &nbsp; (d) 4
-38. If signs **`+` and `÷`** AND numbers **`6` and `4`** are interchanged, what is the value of `24 × 6 + 12 ÷ 4 − 8`?
-    (a) 12 &nbsp; (b) 4 &nbsp; (c) 6 &nbsp; (d) 8
+
+**Q31.** Which two numbers should be interchanged to make `16 ÷ 8 + 4 × 3 − 5 = 23` correct?
+
+- (a) `8` and `5`
+- (b) `3` and `5`
+- (c) `4` and `8`
+- (d) `4` and `3`
+
+---
+
+**Q32.** Which two numbers should be interchanged to make `18 ÷ 6 × 3 + 7 − 5 = 38` correct?
+
+- (a) `6` and `3`
+- (b) `6` and `7`
+- (c) `7` and `5`
+- (d) `3` and `5`
+
+---
+
+**Q33.** Which two numbers should be interchanged to make `40 ÷ 5 + 10 × 2 − 6 = 8` correct?
+
+- (a) `5` and `6`
+- (b) `5` and `10`
+- (c) `2` and `6`
+- (d) `10` and `2`
+
+---
+
+**Q34.** Which two numbers should be interchanged to make `27 ÷ 9 × 3 + 4 − 1 = 84` correct?
+
+- (a) `4` and `1`
+- (b) `9` and `4`
+- (c) `3` and `9`
+- (d) `3` and `4`
+
+---
+
+**Q35.** Which two numbers should be interchanged to make `24 ÷ 12 + 6 × 3 − 4 = 36` correct?
+
+- (a) `12` and `6`
+- (b) `3` and `4`
+- (c) `6` and `3`
+- (d) `12` and `4`
+
+---
+
+**Q36.** Which two numbers should be interchanged to make `28 ÷ 14 + 7 × 3 − 8 = 38` correct?
+
+- (a) `7` and `14`
+- (b) `3` and `8`
+- (c) `7` and `3`
+- (d) `14` and `8`
+
+---
+
+**Q37.** If signs **`+` and `−`** AND numbers **`3` and `6`** are interchanged, what is the value of `18 ÷ 3 − 6 × 2 + 5`?
+
+- (a) 8
+- (b) 6
+- (c) 2
+- (d) 4
+
+---
+
+**Q38.** If signs **`+` and `÷`** AND numbers **`6` and `4`** are interchanged, what is the value of `24 × 6 + 12 ÷ 4 − 8`?
+
+- (a) 12
+- (b) 4
+- (c) 6
+- (d) 8
 
 ### Type 5: Choose the Correct Operator Sequence (`*` Replacement) (Q39–Q44)
-39. Select the correct combination of signs to replace `*` signs: `24 * 6 * 4 * 7 * 5 = 18`
-    (a) `×, ÷, −, +` &nbsp; (b) `÷, ×, +, −` &nbsp; (c) `+, ×, −, ÷` &nbsp; (d) `−, +, ×, ÷`
-40. Replace `*` signs: `36 * 9 * 8 * 3 * 4 = 24`
-    (a) `+, ÷, ×, −` &nbsp; (b) `÷, −, ×, +` &nbsp; (c) `÷, +, ×, −` &nbsp; (d) `×, ÷, +, −`
-41. Replace `*` signs: `45 * 5 * 2 * 6 * 11 = 23`
-    (a) `−, ÷, ×, +` &nbsp; (b) `÷, ×, −, +` &nbsp; (c) `+, ×, −, ÷` &nbsp; (d) `÷, +, ×, −`
-42. Replace `*` signs: `56 * 8 * 3 * 10 * 9 = 22`
-    (a) `−, ÷, ×, +` &nbsp; (b) `÷, ×, +, −` &nbsp; (c) `×, ÷, +, −` &nbsp; (d) `÷, +, ×, −`
-43. Replace `*` signs: `18 * 3 * 24 * 6 * 5 = 55`
-    (a) `÷, ×, +, −` &nbsp; (b) `×, +, ÷, −` &nbsp; (c) `×, −, ÷, +` &nbsp; (d) `+, −, ×, ÷`
-44. Replace `*` signs: `64 * 8 * 12 * 2 * 11 = 21`
-    (a) `÷, ×, +, −` &nbsp; (b) `−, ÷, +, ×` &nbsp; (c) `+, ÷, ×, −` &nbsp; (d) `÷, +, ×, −`
+
+**Q39.** Select the correct combination of signs to replace `*` signs: `24 * 6 * 4 * 7 * 5 = 18`
+
+- (a) `×, ÷, −, +`
+- (b) `÷, ×, +, −`
+- (c) `+, ×, −, ÷`
+- (d) `−, +, ×, ÷`
+
+---
+
+**Q40.** Replace `*` signs: `36 * 9 * 8 * 3 * 4 = 24`
+
+- (a) `+, ÷, ×, −`
+- (b) `÷, −, ×, +`
+- (c) `÷, +, ×, −`
+- (d) `×, ÷, +, −`
+
+---
+
+**Q41.** Replace `*` signs: `45 * 5 * 2 * 6 * 11 = 23`
+
+- (a) `−, ÷, ×, +`
+- (b) `÷, ×, −, +`
+- (c) `+, ×, −, ÷`
+- (d) `÷, +, ×, −`
+
+---
+
+**Q42.** Replace `*` signs: `56 * 8 * 3 * 10 * 9 = 22`
+
+- (a) `−, ÷, ×, +`
+- (b) `÷, ×, +, −`
+- (c) `×, ÷, +, −`
+- (d) `÷, +, ×, −`
+
+---
+
+**Q43.** Replace `*` signs: `18 * 3 * 24 * 6 * 5 = 55`
+
+- (a) `÷, ×, +, −`
+- (b) `×, +, ÷, −`
+- (c) `×, −, ÷, +`
+- (d) `+, −, ×, ÷`
+
+---
+
+**Q44.** Replace `*` signs: `64 * 8 * 12 * 2 * 11 = 21`
+
+- (a) `÷, ×, +, −`
+- (b) `−, ÷, +, ×`
+- (c) `+, ÷, ×, −`
+- (d) `÷, +, ×, −`
 
 ### Type 6: Custom Operators & Mini Arithmetical Reasoning (Q45–Q50)
-45. If `a # b = a² − b`, and `6 # 4 = 32`, then `8 # 5 = ?`
-    (a) 69 &nbsp; (b) 59 &nbsp; (c) 61 &nbsp; (d) 57
-46. If `a ★ b = 2a + 3b`, and `5 ★ 4 = 22`, then `7 ★ 6 = ?`
-    (a) 34 &nbsp; (b) 30 &nbsp; (c) 36 &nbsp; (d) 32
-47. In a farm, there are some **cows and hens**. If total **heads = 35** and total **legs = 94**, how many **cows** are there?
-    (a) 12 &nbsp; (b) 23 &nbsp; (c) 10 &nbsp; (d) 14
-48. In a meeting of **12 people**, every person shakes hands with every other person **exactly once**. How many total handshakes take place?
-    (a) 66 &nbsp; (b) 60 &nbsp; (c) 72 &nbsp; (d) 132
-49. A monkey climbs a **60 ft** pole. Every day it climbs **5 ft** and slips back **3 ft** at night. On which day will it first reach the top?
-    (a) Day 28 &nbsp; (b) Day 30 &nbsp; (c) Day 29 &nbsp; (d) Day 31
-50. A **40 m** wooden log is cut into **4 m** pieces. If each cut takes **3 minutes**, what is the total time required?
-    (a) 27 min &nbsp; (b) 24 min &nbsp; (c) 33 min &nbsp; (d) 30 min
+
+**Q45.** If `a # b = a² − b`, and `6 # 4 = 32`, then `8 # 5 = ?`
+
+- (a) 69
+- (b) 59
+- (c) 61
+- (d) 57
+
+---
+
+**Q46.** If `a ★ b = 2a + 3b`, and `5 ★ 4 = 22`, then `7 ★ 6 = ?`
+
+- (a) 34
+- (b) 30
+- (c) 36
+- (d) 32
+
+---
+
+**Q47.** In a farm, there are some **cows and hens**. If total **heads = 35** and total **legs = 94**, how many **cows** are there?
+
+- (a) 12
+- (b) 23
+- (c) 10
+- (d) 14
+
+---
+
+**Q48.** In a meeting of **12 people**, every person shakes hands with every other person **exactly once**. How many total handshakes take place?
+
+- (a) 66
+- (b) 60
+- (c) 72
+- (d) 132
+
+---
+
+**Q49.** A monkey climbs a **60 ft** pole. Every day it climbs **5 ft** and slips back **3 ft** at night. On which day will it first reach the top?
+
+- (a) Day 28
+- (b) Day 30
+- (c) Day 29
+- (d) Day 31
+
+---
+
+**Q50.** A **40 m** wooden log is cut into **4 m** pieces. If each cut takes **3 minutes**, what is the total time required?
+
+- (a) 27 min
+- (b) 24 min
+- (c) 33 min
+- (d) 30 min
 
 ---
 

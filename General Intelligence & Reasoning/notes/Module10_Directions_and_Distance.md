@@ -39,120 +39,455 @@ When standing **upside down** (head down, legs up):
 ## Part B: 50 PYQ-Model Practice Questions (English)
 
 ### Type 1: Final Facing Direction (Q1–Q12)
-1. Facing **North**, Ravi turns **Right, Left, Right, Right**. Which direction is he facing now?
-   (a) North &nbsp; (b) East &nbsp; (c) West &nbsp; (d) South
-2. Facing **East**, Neha turns **Left, Left, Right**. Which direction is she facing now?
-   (a) North &nbsp; (b) South &nbsp; (c) West &nbsp; (d) East
-3. Facing **South**, Ajay turns **Right, Right, Left, Right, Right**. Which direction is he facing now?
-   (a) North &nbsp; (b) East &nbsp; (c) South &nbsp; (d) West
-4. Facing **West**, Kiran turns **Left, Right, Left, Left**. Which direction is he facing now?
-   (a) West &nbsp; (b) East &nbsp; (c) South &nbsp; (d) North
-5. Facing **North**, Sita makes **3 consecutive Left turns**. Which direction is she facing now?
-   (a) North &nbsp; (b) East &nbsp; (c) South &nbsp; (d) West
-6. Facing **South-East**, Manoj takes **2 Right turns** (`90°` each). Which direction is he facing now?
-   (a) North-East &nbsp; (b) North &nbsp; (c) North-West &nbsp; (d) South-West
-7. Facing **North-East**, Pooja takes **3 Left turns** (`90°` each). Which direction is she facing now?
-   (a) East &nbsp; (b) North-West &nbsp; (c) South-West &nbsp; (d) South-East
-8. Facing **East**, Vivek turns **Right, Left, Right, Right, Left**. Which direction is he facing now?
-   (a) North &nbsp; (b) South &nbsp; (c) East &nbsp; (d) West
-9. Facing **South**, Rani takes **4 Left turns**. Which direction is she facing now?
-   (a) North &nbsp; (b) South &nbsp; (c) West &nbsp; (d) East
-10. Facing **West**, Arun turns **Right, Right, Right, Left**. Which direction is he facing now?
-    (a) North &nbsp; (b) East &nbsp; (c) South &nbsp; (d) West
-11. Facing **North-West**, Deepak turns **Left, Right, Right** (`90°` each). Which direction is he facing now?
-    (a) South-West &nbsp; (b) South-East &nbsp; (c) North-East &nbsp; (d) East
-12. Facing **South-West**, Priya takes **3 Right turns** (`90°` each). Which direction is she facing now?
-    (a) South &nbsp; (b) South-East &nbsp; (c) North-East &nbsp; (d) North-West
+
+**Q1.** Facing **North**, Ravi turns **Right, Left, Right, Right**. Which direction is he facing now?
+
+- (a) North
+- (b) East
+- (c) West
+- (d) South
+
+---
+
+**Q2.** Facing **East**, Neha turns **Left, Left, Right**. Which direction is she facing now?
+
+- (a) North
+- (b) South
+- (c) West
+- (d) East
+
+---
+
+**Q3.** Facing **South**, Ajay turns **Right, Right, Left, Right, Right**. Which direction is he facing now?
+
+- (a) North
+- (b) East
+- (c) South
+- (d) West
+
+---
+
+**Q4.** Facing **West**, Kiran turns **Left, Right, Left, Left**. Which direction is he facing now?
+
+- (a) West
+- (b) East
+- (c) South
+- (d) North
+
+---
+
+**Q5.** Facing **North**, Sita makes **3 consecutive Left turns**. Which direction is she facing now?
+
+- (a) North
+- (b) East
+- (c) South
+- (d) West
+
+---
+
+**Q6.** Facing **South-East**, Manoj takes **2 Right turns** (`90°` each). Which direction is he facing now?
+
+- (a) North-East
+- (b) North
+- (c) North-West
+- (d) South-West
+
+---
+
+**Q7.** Facing **North-East**, Pooja takes **3 Left turns** (`90°` each). Which direction is she facing now?
+
+- (a) East
+- (b) North-West
+- (c) South-West
+- (d) South-East
+
+---
+
+**Q8.** Facing **East**, Vivek turns **Right, Left, Right, Right, Left**. Which direction is he facing now?
+
+- (a) North
+- (b) South
+- (c) East
+- (d) West
+
+---
+
+**Q9.** Facing **South**, Rani takes **4 Left turns**. Which direction is she facing now?
+
+- (a) North
+- (b) South
+- (c) West
+- (d) East
+
+---
+
+**Q10.** Facing **West**, Arun turns **Right, Right, Right, Left**. Which direction is he facing now?
+
+- (a) North
+- (b) East
+- (c) South
+- (d) West
+
+---
+
+**Q11.** Facing **North-West**, Deepak turns **Left, Right, Right** (`90°` each). Which direction is he facing now?
+
+- (a) South-West
+- (b) South-East
+- (c) North-East
+- (d) East
+
+---
+
+**Q12.** Facing **South-West**, Priya takes **3 Right turns** (`90°` each). Which direction is she facing now?
+
+- (a) South
+- (b) South-East
+- (c) North-East
+- (d) North-West
 
 ### Type 2: Shortest Distance & Direction From Start (Q13–Q22)
-13. A man walks **3 km North**, turns Right and walks **4 km**. How far and in which direction is he from the **starting point**?
-    (a) 5 km, NW &nbsp; (b) 5 km, E &nbsp; (c) 7 km, NE &nbsp; (d) 5 km, NE
-14. Walking **5 m East**, Rohan turns Right and walks **12 m**. What is his shortest distance and direction from start?
-    (a) 13 m, SE &nbsp; (b) 12 m, S &nbsp; (c) 17 m, SE &nbsp; (d) 13 m, NE
-15. A girl walks **10 m North**, turns Right and walks **6 m**, then turns Right and walks **2 m**. How far and in which direction is she from start?
-    (a) 8 m, N &nbsp; (b) 14 m, NE &nbsp; (c) 10 m, SE &nbsp; (d) 10 m, NE
-16. A boy walks **8 km South**, turns Left and walks **15 km**. Find his shortest distance and direction from start.
-    (a) 17 km, NE &nbsp; (b) 17 km, SW &nbsp; (c) 17 km, SE &nbsp; (d) 23 km, SE
-17. Walking **12 m West**, Meera turns Right and walks **9 m**, turns Right and walks **12 m**, then turns Left and walks **6 m**. How far and in which direction is she from start?
-    (a) 12 m, North &nbsp; (b) 15 m, South &nbsp; (c) 15 m, North &nbsp; (d) 18 m, East
-18. Ramesh walks **20 m North**, turns Right and walks **15 m**, then turns Right and walks **20 m**. How far and in which direction is he from start?
-    (a) 15 m, East &nbsp; (b) 20 m, South &nbsp; (c) 15 m, West &nbsp; (d) 25 m, East
-19. A cyclist rides **7 km East**, turns Left and rides **24 km**. Shortest distance and direction from start?
-    (a) 25 km, NE &nbsp; (b) 31 km, NE &nbsp; (c) 25 km, NW &nbsp; (d) 25 km, SE
-20. A dog runs **6 m North**, turns Right and runs **8 m**, turns Right and runs **6 m**, then turns Left and runs **8 m**. How far and in which direction is it from start?
-    (a) 12 m, North &nbsp; (b) 10 m, East &nbsp; (c) 16 m, East &nbsp; (d) 16 m, West
-21. A car moves **9 km South**, turns Right and moves **40 km**. Shortest distance and direction from start?
-    (a) 41 km, NW &nbsp; (b) 49 km, SW &nbsp; (c) 41 km, SW &nbsp; (d) 41 km, SE
-22. Suresh walks **15 m West**, turns Left and walks **10 m**, turns Left and walks **3 m**, then turns Left and walks **5 m**. How far and in which direction is he from start?
-    (a) 13 m, SW &nbsp; (b) 17 m, SW &nbsp; (c) 13 m, SE &nbsp; (d) 12 m, W
+
+**Q13.** A man walks **3 km North**, turns Right and walks **4 km**. How far and in which direction is he from the **starting point**?
+
+- (a) 5 km, NW
+- (b) 5 km, E
+- (c) 7 km, NE
+- (d) 5 km, NE
+
+---
+
+**Q14.** Walking **5 m East**, Rohan turns Right and walks **12 m**. What is his shortest distance and direction from start?
+
+- (a) 13 m, SE
+- (b) 12 m, S
+- (c) 17 m, SE
+- (d) 13 m, NE
+
+---
+
+**Q15.** A girl walks **10 m North**, turns Right and walks **6 m**, then turns Right and walks **2 m**. How far and in which direction is she from start?
+
+- (a) 8 m, N
+- (b) 14 m, NE
+- (c) 10 m, SE
+- (d) 10 m, NE
+
+---
+
+**Q16.** A boy walks **8 km South**, turns Left and walks **15 km**. Find his shortest distance and direction from start.
+
+- (a) 17 km, NE
+- (b) 17 km, SW
+- (c) 17 km, SE
+- (d) 23 km, SE
+
+---
+
+**Q17.** Walking **12 m West**, Meera turns Right and walks **9 m**, turns Right and walks **12 m**, then turns Left and walks **6 m**. How far and in which direction is she from start?
+
+- (a) 12 m, North
+- (b) 15 m, South
+- (c) 15 m, North
+- (d) 18 m, East
+
+---
+
+**Q18.** Ramesh walks **20 m North**, turns Right and walks **15 m**, then turns Right and walks **20 m**. How far and in which direction is he from start?
+
+- (a) 15 m, East
+- (b) 20 m, South
+- (c) 15 m, West
+- (d) 25 m, East
+
+---
+
+**Q19.** A cyclist rides **7 km East**, turns Left and rides **24 km**. Shortest distance and direction from start?
+
+- (a) 25 km, NE
+- (b) 31 km, NE
+- (c) 25 km, NW
+- (d) 25 km, SE
+
+---
+
+**Q20.** A dog runs **6 m North**, turns Right and runs **8 m**, turns Right and runs **6 m**, then turns Left and runs **8 m**. How far and in which direction is it from start?
+
+- (a) 12 m, North
+- (b) 10 m, East
+- (c) 16 m, East
+- (d) 16 m, West
+
+---
+
+**Q21.** A car moves **9 km South**, turns Right and moves **40 km**. Shortest distance and direction from start?
+
+- (a) 41 km, NW
+- (b) 49 km, SW
+- (c) 41 km, SW
+- (d) 41 km, SE
+
+---
+
+**Q22.** Suresh walks **15 m West**, turns Left and walks **10 m**, turns Left and walks **3 m**, then turns Left and walks **5 m**. How far and in which direction is he from start?
+
+- (a) 13 m, SW
+- (b) 17 m, SW
+- (c) 13 m, SE
+- (d) 12 m, W
 
 ### Type 3: Degree / Clockwise–Anticlockwise Rotation (Q23–Q30)
-23. Facing **North**, Anil turns `90°` **clockwise** and then `45°` **anticlockwise**. Final direction?
-    (a) E &nbsp; (b) NW &nbsp; (c) SE &nbsp; (d) NE
-24. Facing **East**, Divya turns `135°` **CW**, then `90°` **ACW**. Final direction?
-    (a) SE &nbsp; (b) SW &nbsp; (c) S &nbsp; (d) NE
-25. Facing **South**, Mohan turns `135°` **ACW**, then `90°` **CW**. Final direction?
-    (a) SW &nbsp; (b) E &nbsp; (c) SE &nbsp; (d) NE
-26. Facing **North-West**, Ravi turns `90°` **CW**, then `180°` **CW**, then `45°` **ACW**. Final direction?
-    (a) South-West &nbsp; (b) South &nbsp; (c) South-East &nbsp; (d) East
-27. Facing **West**, Geeta turns `45°` **CW**, then `180°` **CW**, then `270°` **ACW**. Final direction?
-    (a) SE &nbsp; (b) NW &nbsp; (c) S &nbsp; (d) SW
-28. Facing **North-East**, Prem turns `90°` **ACW**, then `225°` **CW**. Final direction?
-    (a) South &nbsp; (b) East &nbsp; (c) North &nbsp; (d) West
-29. Facing **South-East**, Lata turns `180°` **CW**, then `135°` **ACW**, then `45°` **CW**. Final direction?
-    (a) NE &nbsp; (b) W &nbsp; (c) SW &nbsp; (d) NW
-30. Facing **North**, Hari turns `45°` **CW**, `135°` **ACW**, `90°` **CW**, and `45°` **ACW**. Final direction?
-    (a) NW &nbsp; (b) NE &nbsp; (c) N &nbsp; (d) W
+
+**Q23.** Facing **North**, Anil turns `90°` **clockwise** and then `45°` **anticlockwise**. Final direction?
+
+- (a) E
+- (b) NW
+- (c) SE
+- (d) NE
+
+---
+
+**Q24.** Facing **East**, Divya turns `135°` **CW**, then `90°` **ACW**. Final direction?
+
+- (a) SE
+- (b) SW
+- (c) S
+- (d) NE
+
+---
+
+**Q25.** Facing **South**, Mohan turns `135°` **ACW**, then `90°` **CW**. Final direction?
+
+- (a) SW
+- (b) E
+- (c) SE
+- (d) NE
+
+---
+
+**Q26.** Facing **North-West**, Ravi turns `90°` **CW**, then `180°` **CW**, then `45°` **ACW**. Final direction?
+
+- (a) South-West
+- (b) South
+- (c) South-East
+- (d) East
+
+---
+
+**Q27.** Facing **West**, Geeta turns `45°` **CW**, then `180°` **CW**, then `270°` **ACW**. Final direction?
+
+- (a) SE
+- (b) NW
+- (c) S
+- (d) SW
+
+---
+
+**Q28.** Facing **North-East**, Prem turns `90°` **ACW**, then `225°` **CW**. Final direction?
+
+- (a) South
+- (b) East
+- (c) North
+- (d) West
+
+---
+
+**Q29.** Facing **South-East**, Lata turns `180°` **CW**, then `135°` **ACW**, then `45°` **CW**. Final direction?
+
+- (a) NE
+- (b) W
+- (c) SW
+- (d) NW
+
+---
+
+**Q30.** Facing **North**, Hari turns `45°` **CW**, `135°` **ACW**, `90°` **CW**, and `45°` **ACW**. Final direction?
+
+- (a) NW
+- (b) NE
+- (c) N
+- (d) W
 
 ### Type 4: Sunrise & Sunset Shadow Models (Q31–Q36)
-31. One **morning** after sunrise, **Gopal** was standing facing a pole. The shadow of the pole fell exactly to his **right**. Which direction was Gopal facing?
-    (a) South &nbsp; (b) West &nbsp; (c) East &nbsp; (d) North
-32. One **morning**, **Asha** and **Bina** were talking face to face. If Bina's shadow fell to Asha's **left**, which direction was **Bina** facing?
-    (a) South &nbsp; (b) North &nbsp; (c) East &nbsp; (d) West
-33. One **evening** before sunset, **Amit** and **Sumit** were talking face to face. If Amit's shadow fell to his own **right**, which direction was **Sumit** facing?
-    (a) North &nbsp; (b) South &nbsp; (c) West &nbsp; (d) East
-34. One **evening** before sunset, **Reena** walks so that her shadow falls **directly in front of her**. Which direction is she walking?
-    (a) East &nbsp; (b) North &nbsp; (c) South &nbsp; (d) West
-35. One **morning**, **Arjun** noticed his shadow fell **directly behind him**. Which direction was Arjun facing?
-    (a) West &nbsp; (b) North &nbsp; (c) East &nbsp; (d) South
-36. One **evening** before sunset, two friends **P** and **Q** stood face to face. P's shadow fell to **Q's left**. Which direction was **Q** facing?
-    (a) West &nbsp; (b) North &nbsp; (c) South &nbsp; (d) East
+
+**Q31.** One **morning** after sunrise, **Gopal** was standing facing a pole. The shadow of the pole fell exactly to his **right**. Which direction was Gopal facing?
+
+- (a) South
+- (b) West
+- (c) East
+- (d) North
+
+---
+
+**Q32.** One **morning**, **Asha** and **Bina** were talking face to face. If Bina's shadow fell to Asha's **left**, which direction was **Bina** facing?
+
+- (a) South
+- (b) North
+- (c) East
+- (d) West
+
+---
+
+**Q33.** One **evening** before sunset, **Amit** and **Sumit** were talking face to face. If Amit's shadow fell to his own **right**, which direction was **Sumit** facing?
+
+- (a) North
+- (b) South
+- (c) West
+- (d) East
+
+---
+
+**Q34.** One **evening** before sunset, **Reena** walks so that her shadow falls **directly in front of her**. Which direction is she walking?
+
+- (a) East
+- (b) North
+- (c) South
+- (d) West
+
+---
+
+**Q35.** One **morning**, **Arjun** noticed his shadow fell **directly behind him**. Which direction was Arjun facing?
+
+- (a) West
+- (b) North
+- (c) East
+- (d) South
+
+---
+
+**Q36.** One **evening** before sunset, two friends **P** and **Q** stood face to face. P's shadow fell to **Q's left**. Which direction was **Q** facing?
+
+- (a) West
+- (b) North
+- (c) South
+- (d) East
 
 ### Type 5: Renamed Directions & Clock-Hand Directions (Q37–Q42)
-37. If **South-East** becomes **North**, what will **West** become?
-    (a) South-East &nbsp; (b) South-West &nbsp; (c) North-East &nbsp; (d) North-West
-38. If **North-East** becomes **West**, what will **South** become?
-    (a) North-West &nbsp; (b) North-East &nbsp; (c) East &nbsp; (d) South-East
-39. If **South** becomes **North-East**, what will **East** become?
-    (a) North-East &nbsp; (b) South-West &nbsp; (c) South &nbsp; (d) North-West
-40. If **North** becomes **South-West**, what will **South-East** become?
-    (a) East &nbsp; (b) North &nbsp; (c) West &nbsp; (d) South
-41. A clock reads **3:00 PM**. If the **minute hand** points towards **North-East**, in which direction does the **hour hand** point?
-    (a) South-West &nbsp; (b) North-West &nbsp; (c) South-East &nbsp; (d) East
-42. A clock reads **4:30 PM**. If the **minute hand** points towards **East**, in which direction does the **hour hand** point?
-    (a) North-West &nbsp; (b) North-East &nbsp; (c) South-East &nbsp; (d) North
+
+**Q37.** If **South-East** becomes **North**, what will **West** become?
+
+- (a) South-East
+- (b) South-West
+- (c) North-East
+- (d) North-West
+
+---
+
+**Q38.** If **North-East** becomes **West**, what will **South** become?
+
+- (a) North-West
+- (b) North-East
+- (c) East
+- (d) South-East
+
+---
+
+**Q39.** If **South** becomes **North-East**, what will **East** become?
+
+- (a) North-East
+- (b) South-West
+- (c) South
+- (d) North-West
+
+---
+
+**Q40.** If **North** becomes **South-West**, what will **South-East** become?
+
+- (a) East
+- (b) North
+- (c) West
+- (d) South
+
+---
+
+**Q41.** A clock reads **3:00 PM**. If the **minute hand** points towards **North-East**, in which direction does the **hour hand** point?
+
+- (a) South-West
+- (b) North-West
+- (c) South-East
+- (d) East
+
+---
+
+**Q42.** A clock reads **4:30 PM**. If the **minute hand** points towards **East**, in which direction does the **hour hand** point?
+
+- (a) North-West
+- (b) North-East
+- (c) South-East
+- (d) North
 
 ### Type 6: Reverse Start & Relative Position (Q43–Q47)
-43. Starting from an unknown direction, a man takes turns: **Left, Right, Left**. Now he is facing **East**. Which direction was he facing **originally**?
-    (a) East &nbsp; (b) West &nbsp; (c) North &nbsp; (d) South
-44. A girl makes turns: **Right, Right, Left** and ends up facing **North**. Which direction did she start facing?
-    (a) North &nbsp; (b) East &nbsp; (c) South &nbsp; (d) West
-45. A person takes turns: **Left, Left, Right, Left** and finishes facing **South-West**. What was the starting direction?
-    (a) North &nbsp; (b) North-West &nbsp; (c) South-East &nbsp; (d) North-East
-46. Town `B` is **East** of Town `A`. Town `C` is **North** of Town `B`. Town `D` is **East** of Town `C`. In which direction is **Town `D` with respect to Town `A`**?
-    (a) North-East &nbsp; (b) North-West &nbsp; (c) South-West &nbsp; (d) South-East
-47. `P` is `10 m` **South** of `Q`. `R` is `10 m` **West** of `P`. In which direction is **`Q` from `R`**?
-    (a) South-West &nbsp; (b) South-East &nbsp; (c) North-West &nbsp; (d) North-East
+
+**Q43.** Starting from an unknown direction, a man takes turns: **Left, Right, Left**. Now he is facing **East**. Which direction was he facing **originally**?
+
+- (a) East
+- (b) West
+- (c) North
+- (d) South
+
+---
+
+**Q44.** A girl makes turns: **Right, Right, Left** and ends up facing **North**. Which direction did she start facing?
+
+- (a) North
+- (b) East
+- (c) South
+- (d) West
+
+---
+
+**Q45.** A person takes turns: **Left, Left, Right, Left** and finishes facing **South-West**. What was the starting direction?
+
+- (a) North
+- (b) North-West
+- (c) South-East
+- (d) North-East
+
+---
+
+**Q46.** Town `B` is **East** of Town `A`. Town `C` is **North** of Town `B`. Town `D` is **East** of Town `C`. In which direction is **Town `D` with respect to Town `A`**?
+
+- (a) North-East
+- (b) North-West
+- (c) South-West
+- (d) South-East
+
+---
+
+**Q47.** `P` is `10 m` **South** of `Q`. `R` is `10 m` **West** of `P`. In which direction is **`Q` from `R`**?
+
+- (a) South-West
+- (b) South-East
+- (c) North-West
+- (d) North-East
 
 ### Type 7: Coded Directions & Yoga Head-Down Trick (Q48–Q50)
 *(For Q48–Q49: **`A # B`** = `A` is **North** of `B`; **`A @ B`** = `A` is **South** of `B`; **`A $ B`** = `A` is **East** of `B`; **`A % B`** = `A` is **West** of `B`)*
 
-48. In **`P $ Q # R`**, in which direction is **`P` with respect to `R`**?
-    (a) South-West &nbsp; (b) North-West &nbsp; (c) North-East &nbsp; (d) South-East
-49. In **`M @ N % O`**, in which direction is **`O` with respect to `M`**?
-    (a) South-East &nbsp; (b) South-West &nbsp; (c) North-West &nbsp; (d) North-East
-50. One morning, a man is performing **yoga with his head down and legs up**. If his face is towards the **West**, in which direction will his **left hand** point?
-    (a) South &nbsp; (b) North &nbsp; (c) East &nbsp; (d) West
+**Q48.** In **`P $ Q # R`**, in which direction is **`P` with respect to `R`**?
+
+- (a) South-West
+- (b) North-West
+- (c) North-East
+- (d) South-East
+
+---
+
+**Q49.** In **`M @ N % O`**, in which direction is **`O` with respect to `M`**?
+
+- (a) South-East
+- (b) South-West
+- (c) North-West
+- (d) North-East
+
+---
+
+**Q50.** One morning, a man is performing **yoga with his head down and legs up**. If his face is towards the **West**, in which direction will his **left hand** point?
+
+- (a) South
+- (b) North
+- (c) East
+- (d) West
 
 ---
 

@@ -29,122 +29,460 @@
 ## Part B: 50 PYQ-Model Practice Questions (English)
 
 ### Type 1: Pointing to a Person / Photograph (Q1–Q14)
-1. Pointing to a photograph of a boy, **Ramesh** said, *"He is the son of the only daughter of my mother."* How is Ramesh related to that boy?
-   (a) Father &nbsp; (b) Maternal Uncle &nbsp; (c) Brother &nbsp; (d) Grandfather
-2. Pointing to a woman, **Rohan** said, *"Her mother's only daughter is my mother."* How is Rohan related to that woman?
-   (a) Son &nbsp; (b) Nephew &nbsp; (c) Husband &nbsp; (d) Brother
-3. Pointing to a man in a photograph, a **woman** said, *"His brother's father is the only son of my grandfather."* How is the woman related to the man in the photograph?
-   (a) Sister &nbsp; (b) Aunt &nbsp; (c) Daughter &nbsp; (d) Mother
-4. Pointing to a girl, **Arjun** said, *"She is the daughter of the only son of my grandfather."* How is that girl related to Arjun?
-   (a) Aunt &nbsp; (b) Sister &nbsp; (c) Cousin &nbsp; (d) Mother
-5. Pointing to a man on stage, **Kavya** said, *"He is the brother of the daughter of the wife of my husband."* How is the man on stage related to Kavya?
-   (a) Son &nbsp; (b) Husband &nbsp; (c) Cousin &nbsp; (d) Brother
-6. Introducing a boy, a **girl** said, *"He is the son of the daughter of the father of my uncle."* How is the boy related to the girl?
-   (a) Father &nbsp; (b) Uncle &nbsp; (c) Brother &nbsp; (d) Nephew
-7. Pointing to a lady, **Suresh** said, *"She is the mother of my brother's father's only daughter."* How is that lady related to Suresh?
-   (a) Grandmother &nbsp; (b) Sister &nbsp; (c) Wife &nbsp; (d) Mother
-8. **A** says to **B**, *"My father's only son is your son's father."* (Assume A is male.) How is A related to B?
-   (a) Uncle &nbsp; (b) Brother &nbsp; (c) Father &nbsp; (d) Husband
-9. Pointing to a photograph, **Vikram** said, *"I have no brother or sister, but that man's father is my father's son."* Whose photograph was it?
-   (a) His nephew's &nbsp; (b) His son's &nbsp; (c) His own &nbsp; (d) His father's
-10. Pointing to an old man, **Kiran** said, *"His son is my son's uncle."* How is the old man related to Kiran?
-    (a) Brother &nbsp; (b) Uncle &nbsp; (c) Father &nbsp; (d) Grandfather
-11. Introducing a woman, **Shashank** said, *"She is the mother of the only daughter of my son."* How is that woman related to Shashank?
-    (a) Daughter-in-law &nbsp; (b) Wife &nbsp; (c) Sister-in-law &nbsp; (d) Daughter
-12. Pointing to a boy, **Meena** said, *"He is the only grandson of my mother's husband."* (Assume Meena has no sibling with a child, and Meena has a son.) Who is the boy to Meena?
-    (a) Nephew &nbsp; (b) Son &nbsp; (c) Brother &nbsp; (d) Cousin
-13. Pointing to a man, **Priya** said, *"His mother is the only daughter of my mother."* How is Priya related to that man?
-    (a) Grandmother &nbsp; (b) Mother &nbsp; (c) Sister &nbsp; (d) Aunt
-14. Pointing to a photograph, **Ravi** said, *"She is the daughter of my father's only daughter-in-law."* (Assume Ravi is the only son of his father and is married.) How is the girl related to Ravi?
-    (a) Cousin &nbsp; (b) Sister &nbsp; (c) Daughter &nbsp; (d) Niece
+
+**Q1.** Pointing to a photograph of a boy, **Ramesh** said, *"He is the son of the only daughter of my mother."* How is Ramesh related to that boy?
+
+- (a) Father
+- (b) Maternal Uncle
+- (c) Brother
+- (d) Grandfather
+
+---
+
+**Q2.** Pointing to a woman, **Rohan** said, *"Her mother's only daughter is my mother."* How is Rohan related to that woman?
+
+- (a) Son
+- (b) Nephew
+- (c) Husband
+- (d) Brother
+
+---
+
+**Q3.** Pointing to a man in a photograph, a **woman** said, *"His brother's father is the only son of my grandfather."* How is the woman related to the man in the photograph?
+
+- (a) Sister
+- (b) Aunt
+- (c) Daughter
+- (d) Mother
+
+---
+
+**Q4.** Pointing to a girl, **Arjun** said, *"She is the daughter of the only son of my grandfather."* How is that girl related to Arjun?
+
+- (a) Aunt
+- (b) Sister
+- (c) Cousin
+- (d) Mother
+
+---
+
+**Q5.** Pointing to a man on stage, **Kavya** said, *"He is the brother of the daughter of the wife of my husband."* How is the man on stage related to Kavya?
+
+- (a) Son
+- (b) Husband
+- (c) Cousin
+- (d) Brother
+
+---
+
+**Q6.** Introducing a boy, a **girl** said, *"He is the son of the daughter of the father of my uncle."* How is the boy related to the girl?
+
+- (a) Father
+- (b) Uncle
+- (c) Brother
+- (d) Nephew
+
+---
+
+**Q7.** Pointing to a lady, **Suresh** said, *"She is the mother of my brother's father's only daughter."* How is that lady related to Suresh?
+
+- (a) Grandmother
+- (b) Sister
+- (c) Wife
+- (d) Mother
+
+---
+
+**Q8.** **A** says to **B**, *"My father's only son is your son's father."* (Assume A is male.) How is A related to B?
+
+- (a) Uncle
+- (b) Brother
+- (c) Father
+- (d) Husband
+
+---
+
+**Q9.** Pointing to a photograph, **Vikram** said, *"I have no brother or sister, but that man's father is my father's son."* Whose photograph was it?
+
+- (a) His nephew's
+- (b) His son's
+- (c) His own
+- (d) His father's
+
+---
+
+**Q10.** Pointing to an old man, **Kiran** said, *"His son is my son's uncle."* How is the old man related to Kiran?
+
+- (a) Brother
+- (b) Uncle
+- (c) Father
+- (d) Grandfather
+
+---
+
+**Q11.** Introducing a woman, **Shashank** said, *"She is the mother of the only daughter of my son."* How is that woman related to Shashank?
+
+- (a) Daughter-in-law
+- (b) Wife
+- (c) Sister-in-law
+- (d) Daughter
+
+---
+
+**Q12.** Pointing to a boy, **Meena** said, *"He is the only grandson of my mother's husband."* (Assume Meena has no sibling with a child, and Meena has a son.) Who is the boy to Meena?
+
+- (a) Nephew
+- (b) Son
+- (c) Brother
+- (d) Cousin
+
+---
+
+**Q13.** Pointing to a man, **Priya** said, *"His mother is the only daughter of my mother."* How is Priya related to that man?
+
+- (a) Grandmother
+- (b) Mother
+- (c) Sister
+- (d) Aunt
+
+---
+
+**Q14.** Pointing to a photograph, **Ravi** said, *"She is the daughter of my father's only daughter-in-law."* (Assume Ravi is the only son of his father and is married.) How is the girl related to Ravi?
+
+- (a) Cousin
+- (b) Sister
+- (c) Daughter
+- (d) Niece
 
 ### Type 2: Family Tree Puzzle Chains (Q15–Q26)
-15. `A` is the brother of `B`. `B` is the sister of `C`. `C` is the father of `D`. How is `A` related to `D`?
-    (a) Paternal Uncle &nbsp; (b) Brother &nbsp; (c) Grandfather &nbsp; (d) Maternal Uncle
-16. `P` is the father of `Q`, but `Q` is not the son of `P`. How is `Q` related to `P`?
-    (a) Nephew &nbsp; (b) Niece &nbsp; (c) Cousin &nbsp; (d) Daughter
-17. `A` is the mother of `B`. `B` is the brother of `C`. `D` is the husband of `C`. How is `A` related to `D`?
-    (a) Grandmother &nbsp; (b) Mother-in-law &nbsp; (c) Mother &nbsp; (d) Aunt
-18. `X` is the sister of `Y`. `Y` is married to `Z`. `Z` is the son of `M`. `M` is the wife of `N`. How is `N` related to `Y`?
-    (a) Father-in-law &nbsp; (b) Brother-in-law &nbsp; (c) Uncle &nbsp; (d) Father
-19. `E` is the son of `A`. `D` is the son of `B`. `E` is married to `C`. `C` is `B`'s daughter. How is `D` related to `E`?
-    (a) Brother &nbsp; (b) Uncle &nbsp; (c) Brother-in-law &nbsp; (d) Father-in-law
-20. `A` and `B` are brothers. `C` and `D` are sisters. `A`'s son is `D`'s brother. How is `B` related to `C`?
-    (a) Brother &nbsp; (b) Paternal Uncle &nbsp; (c) Father &nbsp; (d) Grandfather
-21. `M` is the daughter of `N`. `N` is the husband of `O`. `O` is the sister of `P`. `P` is the son of `Q`. How is `Q` related to `M`?
-    (a) Maternal Grandfather &nbsp; (b) Maternal Grandmother &nbsp; (c) Paternal Grandfather &nbsp; (d) Cannot be determined
-22. `K` is the brother of `N` and `X`. `Y` is the mother of `N`, and `Z` is the father of `K`. Which statement is **definitely NOT true**?
-    (a) `K` is the son of `Z` &nbsp; (b) `Z` is the father of `X` &nbsp; (c) `N` is the brother of `X` &nbsp; (d) `Y` is the wife of `Z`
-23. In a family of 6 members (`A, B, C, D, E, F`), there are two married couples. `D` is the grandmother of `A` and mother of `B`. `C` is the wife of `B` and mother of `F`. `F` is the granddaughter of `E`. Who is `C` to `A`?
-    (a) Daughter &nbsp; (b) Aunt &nbsp; (c) Mother &nbsp; (d) Grandmother
-24. `A` is `B`'s sister. `C` is `B`'s mother. `D` is `C`'s father. `E` is `D`'s mother. How is `A` related to `D`?
-    (a) Granddaughter &nbsp; (b) Grandmother &nbsp; (c) Daughter &nbsp; (d) Grandfather
-25. `R` is the mother of `S` and `T`. If `U` is the husband of `T`, how is `R` related to `U`?
-    (a) Aunt &nbsp; (b) Mother-in-law &nbsp; (c) Sister-in-law &nbsp; (d) Mother
-26. `A` is the sister of `B`. `B` is the mother of `C`. `D` is the husband of `A`. How is `D` related to `C`?
-    (a) Paternal Uncle &nbsp; (b) Maternal Uncle &nbsp; (c) Cousin &nbsp; (d) Father
+
+**Q15.** `A` is the brother of `B`. `B` is the sister of `C`. `C` is the father of `D`. How is `A` related to `D`?
+
+- (a) Paternal Uncle
+- (b) Brother
+- (c) Grandfather
+- (d) Maternal Uncle
+
+---
+
+**Q16.** `P` is the father of `Q`, but `Q` is not the son of `P`. How is `Q` related to `P`?
+
+- (a) Nephew
+- (b) Niece
+- (c) Cousin
+- (d) Daughter
+
+---
+
+**Q17.** `A` is the mother of `B`. `B` is the brother of `C`. `D` is the husband of `C`. How is `A` related to `D`?
+
+- (a) Grandmother
+- (b) Mother-in-law
+- (c) Mother
+- (d) Aunt
+
+---
+
+**Q18.** `X` is the sister of `Y`. `Y` is married to `Z`. `Z` is the son of `M`. `M` is the wife of `N`. How is `N` related to `Y`?
+
+- (a) Father-in-law
+- (b) Brother-in-law
+- (c) Uncle
+- (d) Father
+
+---
+
+**Q19.** `E` is the son of `A`. `D` is the son of `B`. `E` is married to `C`. `C` is `B`'s daughter. How is `D` related to `E`?
+
+- (a) Brother
+- (b) Uncle
+- (c) Brother-in-law
+- (d) Father-in-law
+
+---
+
+**Q20.** `A` and `B` are brothers. `C` and `D` are sisters. `A`'s son is `D`'s brother. How is `B` related to `C`?
+
+- (a) Brother
+- (b) Paternal Uncle
+- (c) Father
+- (d) Grandfather
+
+---
+
+**Q21.** `M` is the daughter of `N`. `N` is the husband of `O`. `O` is the sister of `P`. `P` is the son of `Q`. How is `Q` related to `M`?
+
+- (a) Maternal Grandfather
+- (b) Maternal Grandmother
+- (c) Paternal Grandfather
+- (d) Cannot be determined
+
+---
+
+**Q22.** `K` is the brother of `N` and `X`. `Y` is the mother of `N`, and `Z` is the father of `K`. Which statement is **definitely NOT true**?
+
+- (a) `K` is the son of `Z`
+- (b) `Z` is the father of `X`
+- (c) `N` is the brother of `X`
+- (d) `Y` is the wife of `Z`
+
+---
+
+**Q23.** In a family of 6 members (`A, B, C, D, E, F`), there are two married couples. `D` is the grandmother of `A` and mother of `B`. `C` is the wife of `B` and mother of `F`. `F` is the granddaughter of `E`. Who is `C` to `A`?
+
+- (a) Daughter
+- (b) Aunt
+- (c) Mother
+- (d) Grandmother
+
+---
+
+**Q24.** `A` is `B`'s sister. `C` is `B`'s mother. `D` is `C`'s father. `E` is `D`'s mother. How is `A` related to `D`?
+
+- (a) Granddaughter
+- (b) Grandmother
+- (c) Daughter
+- (d) Grandfather
+
+---
+
+**Q25.** `R` is the mother of `S` and `T`. If `U` is the husband of `T`, how is `R` related to `U`?
+
+- (a) Aunt
+- (b) Mother-in-law
+- (c) Sister-in-law
+- (d) Mother
+
+---
+
+**Q26.** `A` is the sister of `B`. `B` is the mother of `C`. `D` is the husband of `A`. How is `D` related to `C`?
+
+- (a) Paternal Uncle
+- (b) Maternal Uncle
+- (c) Cousin
+- (d) Father
 
 ### Type 3: Coded Blood Relations — High RRB Frequency! (Q27–Q40)
 *(For Q27–Q33: **`A + B`** = `A` is **father** of `B`; **`A − B`** = `A` is **mother** of `B`; **`A × B`** = `A` is **brother** of `B`; **`A ÷ B`** = `A` is **sister** of `B`)*
 
-27. In `P + Q ÷ R × S`, how is **`P`** related to **`S`**?
-    (a) Father &nbsp; (b) Grandfather &nbsp; (c) Uncle &nbsp; (d) Brother
-28. In `A − B × C + D`, how is **`A`** related to **`D`**?
-    (a) Maternal Grandmother &nbsp; (b) Mother &nbsp; (c) Paternal Grandmother &nbsp; (d) Aunt
-29. In `M × N − P ÷ Q`, how is **`M`** related to **`Q`**?
-    (a) Paternal Uncle &nbsp; (b) Maternal Uncle &nbsp; (c) Brother &nbsp; (d) Father
-30. In `K ÷ L − M + N`, how is **`K`** related to **`M`**?
-    (a) Mother &nbsp; (b) Sister &nbsp; (c) Paternal Aunt &nbsp; (d) Maternal Aunt
-31. Which of the following means **`P` is the paternal uncle of `R`**?
-    (a) `P ÷ Q + R` &nbsp; (b) `P + Q × R` &nbsp; (c) `P × Q − R` &nbsp; (d) `P × Q + R`
-32. Which of the following means **`M` is the maternal grandmother of `T`**?
-    (a) `M − N − T` &nbsp; (b) `M ÷ N − T` &nbsp; (c) `M − N + T` &nbsp; (d) `M + N − T`
-33. In `X + Y ÷ Z − W`, how is **`Y`** related to **`W`**?
-    (a) Paternal Aunt &nbsp; (b) Mother &nbsp; (c) Maternal Aunt &nbsp; (d) Sister
+**Q27.** In `P + Q ÷ R × S`, how is **`P`** related to **`S`**?
+
+- (a) Father
+- (b) Grandfather
+- (c) Uncle
+- (d) Brother
+
+---
+
+**Q28.** In `A − B × C + D`, how is **`A`** related to **`D`**?
+
+- (a) Maternal Grandmother
+- (b) Mother
+- (c) Paternal Grandmother
+- (d) Aunt
+
+---
+
+**Q29.** In `M × N − P ÷ Q`, how is **`M`** related to **`Q`**?
+
+- (a) Paternal Uncle
+- (b) Maternal Uncle
+- (c) Brother
+- (d) Father
+
+---
+
+**Q30.** In `K ÷ L − M + N`, how is **`K`** related to **`M`**?
+
+- (a) Mother
+- (b) Sister
+- (c) Paternal Aunt
+- (d) Maternal Aunt
+
+---
+
+**Q31.** Which of the following means **`P` is the paternal uncle of `R`**?
+
+- (a) `P ÷ Q + R`
+- (b) `P + Q × R`
+- (c) `P × Q − R`
+- (d) `P × Q + R`
+
+---
+
+**Q32.** Which of the following means **`M` is the maternal grandmother of `T`**?
+
+- (a) `M − N − T`
+- (b) `M ÷ N − T`
+- (c) `M − N + T`
+- (d) `M + N − T`
+
+---
+
+**Q33.** In `X + Y ÷ Z − W`, how is **`Y`** related to **`W`**?
+
+- (a) Paternal Aunt
+- (b) Mother
+- (c) Maternal Aunt
+- (d) Sister
+
+---
 
 *(For Q34–Q40: **`A @ B`** = `A` is **husband** of `B`; **`A # B`** = `A` is **wife** of `B`; **`A $ B`** = `A` is **son** of `B`; **`A % B`** = `A` is **daughter** of `B`)*
 
-34. In `P $ Q @ R`, how is **`P`** related to **`R`**?
-    (a) Father &nbsp; (b) Daughter &nbsp; (c) Son &nbsp; (d) Brother
-35. In `A % B # C`, how is **`C`** related to **`A`**?
-    (a) Father &nbsp; (b) Uncle &nbsp; (c) Brother &nbsp; (d) Grandfather
-36. In `P $ Q # R $ S`, how is **`P`** related to **`S`**?
-    (a) Nephew &nbsp; (b) Son &nbsp; (c) Grandson &nbsp; (d) Father
-37. In `D % E @ F`, how is **`F`** related to **`D`**?
-    (a) Aunt &nbsp; (b) Father &nbsp; (c) Sister &nbsp; (d) Mother
-38. In `G $ H % J @ K`, how is **`G`** related to **`K`**?
-    (a) Brother &nbsp; (b) Son &nbsp; (c) Nephew &nbsp; (d) Grandson
-39. Which of the following means **`X` is the daughter-in-law of `Z`**?
-    (a) `X @ Y % Z` &nbsp; (b) `X $ Y # Z` &nbsp; (c) `X % Y @ Z` &nbsp; (d) `X # Y $ Z`
-40. In `R % S $ T`, how is **`R`** related to **`T`**?
-    (a) Sister &nbsp; (b) Daughter &nbsp; (c) Niece &nbsp; (d) Granddaughter
+**Q34.** In `P $ Q @ R`, how is **`P`** related to **`R`**?
+
+- (a) Father
+- (b) Daughter
+- (c) Son
+- (d) Brother
+
+---
+
+**Q35.** In `A % B # C`, how is **`C`** related to **`A`**?
+
+- (a) Father
+- (b) Uncle
+- (c) Brother
+- (d) Grandfather
+
+---
+
+**Q36.** In `P $ Q # R $ S`, how is **`P`** related to **`S`**?
+
+- (a) Nephew
+- (b) Son
+- (c) Grandson
+- (d) Father
+
+---
+
+**Q37.** In `D % E @ F`, how is **`F`** related to **`D`**?
+
+- (a) Aunt
+- (b) Father
+- (c) Sister
+- (d) Mother
+
+---
+
+**Q38.** In `G $ H % J @ K`, how is **`G`** related to **`K`**?
+
+- (a) Brother
+- (b) Son
+- (c) Nephew
+- (d) Grandson
+
+---
+
+**Q39.** Which of the following means **`X` is the daughter-in-law of `Z`**?
+
+- (a) `X @ Y % Z`
+- (b) `X $ Y # Z`
+- (c) `X % Y @ Z`
+- (d) `X # Y $ Z`
+
+---
+
+**Q40.** In `R % S $ T`, how is **`R`** related to **`T`**?
+
+- (a) Sister
+- (b) Daughter
+- (c) Niece
+- (d) Granddaughter
 
 ### Type 4: Linked Family Mini-Sets (Q41–Q46)
 *(Read carefully for Q41–Q43: There are 6 members `A, B, C, D, E, F` in a family. `B` is the son of `C`, but `C` is not the mother of `B`. `A` and `C` are a married couple. `E` is the brother of `C`. `D` is the daughter of `A`. `F` is the brother of `B`.)*
-41. Who is the **mother of `B`**?
-    (a) `E` &nbsp; (b) `C` &nbsp; (c) `D` &nbsp; (d) `A`
-42. How many **male** members are there in the family?
-    (a) 4 &nbsp; (b) 5 &nbsp; (c) 3 &nbsp; (d) 2
-43. How is **`F`** related to **`E`**?
-    (a) Nephew &nbsp; (b) Uncle &nbsp; (c) Son &nbsp; (d) Brother
+
+**Q41.** Who is the **mother of `B`**?
+
+- (a) `E`
+- (b) `C`
+- (c) `D`
+- (d) `A`
+
+---
+
+**Q42.** How many **male** members are there in the family?
+
+- (a) 4
+- (b) 5
+- (c) 3
+- (d) 2
+
+---
+
+**Q43.** How is **`F`** related to **`E`**?
+
+- (a) Nephew
+- (b) Uncle
+- (c) Son
+- (d) Brother
+
+---
 
 *(Read carefully for Q44–Q46: `P` is the grandfather of `Q`, who is the sister of `R`. `S` is the mother of `R` and daughter-in-law of `P`. `T` is the only son of `P`.)*
-44. How is **`T`** related to **`S`**?
-    (a) Husband &nbsp; (b) Father-in-law &nbsp; (c) Father &nbsp; (d) Brother
-45. How is **`R`** related to **`P`**?
-    (a) Granddaughter &nbsp; (b) Son &nbsp; (c) Cannot be determined &nbsp; (d) Grandson
-46. How is **`Q`** related to **`S`**?
-    (a) Son &nbsp; (b) Daughter &nbsp; (c) Niece &nbsp; (d) Sister
+
+**Q44.** How is **`T`** related to **`S`**?
+
+- (a) Husband
+- (b) Father-in-law
+- (c) Father
+- (d) Brother
+
+---
+
+**Q45.** How is **`R`** related to **`P`**?
+
+- (a) Granddaughter
+- (b) Son
+- (c) Cannot be determined
+- (d) Grandson
+
+---
+
+**Q46.** How is **`Q`** related to **`S`**?
+
+- (a) Son
+- (b) Daughter
+- (c) Niece
+- (d) Sister
 
 ### Type 5: Tougher Traps & Edge Cases (Q47–Q50)
-47. `P` is the brother of `Q`. `Q` is the son of `R`. `S` is the daughter of `T`. `R` is the mother of `S`. How is **`T`** related to **`P`**?
-    (a) Uncle &nbsp; (b) Father &nbsp; (c) Grandfather &nbsp; (d) Mother
-48. `A` is the father of `B`, and `B` is the mother of `C`. `C` is the only child of `B`. `D` is the son-in-law of `A`. If `B` has no sister, how is **`D`** related to **`C`**?
-    (a) Uncle &nbsp; (b) Brother &nbsp; (c) Grandfather &nbsp; (d) Father
-49. `M` is the sister of `N`. `O` is the father of `N`. `P` is the mother of `Q`. `M` is the daughter of `P`. How is **`Q`** related to **`O`**?
-    (a) Son &nbsp; (b) Son or Daughter &nbsp; (c) Nephew &nbsp; (d) Daughter
-50. Pointing to a boy, **Sunita** said, *"He is the son of my husband's mother's only son."* How is Sunita related to that boy?
-    (a) Sister &nbsp; (b) Aunt &nbsp; (c) Mother &nbsp; (d) Grandmother
+
+**Q47.** `P` is the brother of `Q`. `Q` is the son of `R`. `S` is the daughter of `T`. `R` is the mother of `S`. How is **`T`** related to **`P`**?
+
+- (a) Uncle
+- (b) Father
+- (c) Grandfather
+- (d) Mother
+
+---
+
+**Q48.** `A` is the father of `B`, and `B` is the mother of `C`. `C` is the only child of `B`. `D` is the son-in-law of `A`. If `B` has no sister, how is **`D`** related to **`C`**?
+
+- (a) Uncle
+- (b) Brother
+- (c) Grandfather
+- (d) Father
+
+---
+
+**Q49.** `M` is the sister of `N`. `O` is the father of `N`. `P` is the mother of `Q`. `M` is the daughter of `P`. How is **`Q`** related to **`O`**?
+
+- (a) Son
+- (b) Son or Daughter
+- (c) Nephew
+- (d) Daughter
+
+---
+
+**Q50.** Pointing to a boy, **Sunita** said, *"He is the son of my husband's mother's only son."* How is Sunita related to that boy?
+
+- (a) Sister
+- (b) Aunt
+- (c) Mother
+- (d) Grandmother
 
 ---
 

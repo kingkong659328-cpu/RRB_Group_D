@@ -29,130 +29,466 @@
 > **Instructions:** Set a timer (**30–35 minutes** for all 50 Qs on your first practice). Avoid blind guessing (`-1/3` negative marking habit!). Mark wrong / >60 sec Qs in `Error_Log.md`.
 
 ### Type 1: Direct, Progressive, Alternating & Conditional Shifts (Q1–Q10)
-1. In a code language, `RAILWAY` is written as `TCKNYCA`. How is `GROUP` written in that code?
-   (a) HSQVR &nbsp; (b) IUQWS &nbsp; (c) ITQWR &nbsp; (d) ITQVR
-2. If `ENGINE` is coded as `CLEGLC`, how is `TICKET` coded?
-   (a) SHBIDR &nbsp; (b) RHBIDR &nbsp; (c) RGAICR &nbsp; (d) RGAJDS
-3. If `SIGNAL` is coded as `TKJRFR`, how is `BRIDGE` coded?
-   (a) DTKHLK &nbsp; (b) CSKHFK &nbsp; (c) CTLHLK &nbsp; (d) CTLHGL
-4. If `TRACK` is coded as `VQCBM`, how is `PLANE` coded?
-   (a) QMCMG &nbsp; (b) RKBNG &nbsp; (c) RKCMG &nbsp; (d) RLBMG
-5. In a certain code, `METRO` is written as `PHWUR`. How is `ROUTE` written?
-   (a) URXWH &nbsp; (b) VSXWH &nbsp; (c) UQWUH &nbsp; (d) URXWG
-6. If `BRIDGE` is coded as `APFZBY`, how is `SILVER` coded?
-   (a) RGISZL &nbsp; (b) SGIRZM &nbsp; (c) RGHRYL &nbsp; (d) RGIRZL
-7. If `COACH` is coded as `DNBBI`, how is `BRAKE` coded?
-   (a) CQBJD &nbsp; (b) AQBJF &nbsp; (c) CSBLF &nbsp; (d) CQBJF
-8. If `STATION` is coded as `TVBVJQO`, how is `EXPRESS` coded?
-   (a) FZQTFUT &nbsp; (b) FZPTFUS &nbsp; (c) FZQTGUT &nbsp; (d) FYQTFUT
-9. If `PLANET` is coded as `RNBPFV` (vowels and consonants follow different shifts), how is `ORANGE` coded?
-   (a) PTBPIF &nbsp; (b) PTBPJF &nbsp; (c) PTBOIF &nbsp; (d) QTBPIF
-10. If `TICKET` is coded as `UJDJDS`, how is `SYSTEM` coded?
-    (a) TZTSDL &nbsp; (b) TZTSDM &nbsp; (c) TZTUDL &nbsp; (d) RZTSDL
+
+**Q1.** In a code language, `RAILWAY` is written as `TCKNYCA`. How is `GROUP` written in that code?
+
+- (a) HSQVR
+- (b) IUQWS
+- (c) ITQWR
+- (d) ITQVR
+
+---
+
+**Q2.** If `ENGINE` is coded as `CLEGLC`, how is `TICKET` coded?
+
+- (a) SHBIDR
+- (b) RHBIDR
+- (c) RGAICR
+- (d) RGAJDS
+
+---
+
+**Q3.** If `SIGNAL` is coded as `TKJRFR`, how is `BRIDGE` coded?
+
+- (a) DTKHLK
+- (b) CSKHFK
+- (c) CTLHLK
+- (d) CTLHGL
+
+---
+
+**Q4.** If `TRACK` is coded as `VQCBM`, how is `PLANE` coded?
+
+- (a) QMCMG
+- (b) RKBNG
+- (c) RKCMG
+- (d) RLBMG
+
+---
+
+**Q5.** In a certain code, `METRO` is written as `PHWUR`. How is `ROUTE` written?
+
+- (a) URXWH
+- (b) VSXWH
+- (c) UQWUH
+- (d) URXWG
+
+---
+
+**Q6.** If `BRIDGE` is coded as `APFZBY`, how is `SILVER` coded?
+
+- (a) RGISZL
+- (b) SGIRZM
+- (c) RGHRYL
+- (d) RGIRZL
+
+---
+
+**Q7.** If `COACH` is coded as `DNBBI`, how is `BRAKE` coded?
+
+- (a) CQBJD
+- (b) AQBJF
+- (c) CSBLF
+- (d) CQBJF
+
+---
+
+**Q8.** If `STATION` is coded as `TVBVJQO`, how is `EXPRESS` coded?
+
+- (a) FZQTFUT
+- (b) FZPTFUS
+- (c) FZQTGUT
+- (d) FYQTFUT
+
+---
+
+**Q9.** If `PLANET` is coded as `RNBPFV` (vowels and consonants follow different shifts), how is `ORANGE` coded?
+
+- (a) PTBPIF
+- (b) PTBPJF
+- (c) PTBOIF
+- (d) QTBPIF
+
+---
+
+**Q10.** If `TICKET` is coded as `UJDJDS`, how is `SYSTEM` coded?
+
+- (a) TZTSDL
+- (b) TZTSDM
+- (c) TZTUDL
+- (d) RZTSDL
 
 ### Type 2: Reverse Order, Cross-Pair & Half-Swap Shifts (Q11–Q16)
-11. If `GARDEN` is coded as `OFESBH`, how is `FLOWER` coded?
-    (a) REXPMG &nbsp; (b) SFXPLG &nbsp; (c) SFXPMG &nbsp; (d) SFXOMG
-12. If `DRIVER` is coded as `QDUHQC`, how is `MASTER` coded?
-    (a) QDSRZM &nbsp; (b) QDSRZL &nbsp; (c) QCTRYL &nbsp; (d) RDSRZL
-13. If `SILVER` is coded as `JTWMSF`, how is `GOLDEN` coded?
-    (a) PHELOF &nbsp; (b) QHEMOF &nbsp; (c) PHEMOF &nbsp; (d) PHFMOF
-14. If `MARKET` is coded as `TCOVGM`, how is `PLANET` coded?
-    (a) DMRVGP &nbsp; (b) CNRVFP &nbsp; (c) CNQVGP &nbsp; (d) CNRVGP
-15. If `SCHOOL` is coded as `PPMTDI`, how is `SYSTEM` coded?
-    (a) UEMTYT &nbsp; (b) TFNUZT &nbsp; (c) UFNUZU &nbsp; (d) UFNTZT
-16. If `MOBILE` is coded as `FKJAPL`, how is `DOCTOR` coded?
-    (a) SNUBPD &nbsp; (b) TNUBPC &nbsp; (c) SMUBPC &nbsp; (d) SNUBPC
+
+**Q11.** If `GARDEN` is coded as `OFESBH`, how is `FLOWER` coded?
+
+- (a) REXPMG
+- (b) SFXPLG
+- (c) SFXPMG
+- (d) SFXOMG
+
+---
+
+**Q12.** If `DRIVER` is coded as `QDUHQC`, how is `MASTER` coded?
+
+- (a) QDSRZM
+- (b) QDSRZL
+- (c) QCTRYL
+- (d) RDSRZL
+
+---
+
+**Q13.** If `SILVER` is coded as `JTWMSF`, how is `GOLDEN` coded?
+
+- (a) PHELOF
+- (b) QHEMOF
+- (c) PHEMOF
+- (d) PHFMOF
+
+---
+
+**Q14.** If `MARKET` is coded as `TCOVGM`, how is `PLANET` coded?
+
+- (a) DMRVGP
+- (b) CNRVFP
+- (c) CNQVGP
+- (d) CNRVGP
+
+---
+
+**Q15.** If `SCHOOL` is coded as `PPMTDI`, how is `SYSTEM` coded?
+
+- (a) UEMTYT
+- (b) TFNUZT
+- (c) UFNUZU
+- (d) UFNTZT
+
+---
+
+**Q16.** If `MOBILE` is coded as `FKJAPL`, how is `DOCTOR` coded?
+
+- (a) SNUBPD
+- (b) TNUBPC
+- (c) SMUBPC
+- (d) SNUBPC
 
 ### Type 3: Opposite-Letter Coding (Q17–Q22)
-17. If `TRAIN` is coded as `GIZRM`, how is `LIGHT` coded?
-    (a) ORTHG &nbsp; (b) NRTSG &nbsp; (c) ORTSG &nbsp; (d) OQTSG
-18. If `BOARD` is coded as `WIZLY`, how is `SOUND` coded?
-    (a) HLFMV &nbsp; (b) WMFLH &nbsp; (c) WMFKH &nbsp; (d) VMFLH
-19. If `CAT` is coded as `YAH`, how is `DOG` coded?
-    (a) XMU &nbsp; (b) WLT &nbsp; (c) YMV &nbsp; (d) XMV
-20. If `WORK` is coded as `DLIP`, how is `PLAY` coded?
-    (a) KOZC &nbsp; (b) KOZB &nbsp; (c) KPZB &nbsp; (d) LOZB
-21. If `RAIL` is coded as `IBRM`, how is `GATE` coded?
-    (a) UBGF &nbsp; (b) TZGF &nbsp; (c) TBGF &nbsp; (d) TAGE
-22. If `FAST` is coded as `TYGF`, how is `SLOW` coded?
-    (a) GNKC &nbsp; (b) GNKD &nbsp; (c) HNLD &nbsp; (d) GMLC
+
+**Q17.** If `TRAIN` is coded as `GIZRM`, how is `LIGHT` coded?
+
+- (a) ORTHG
+- (b) NRTSG
+- (c) ORTSG
+- (d) OQTSG
+
+---
+
+**Q18.** If `BOARD` is coded as `WIZLY`, how is `SOUND` coded?
+
+- (a) HLFMV
+- (b) WMFLH
+- (c) WMFKH
+- (d) VMFLH
+
+---
+
+**Q19.** If `CAT` is coded as `YAH`, how is `DOG` coded?
+
+- (a) XMU
+- (b) WLT
+- (c) YMV
+- (d) XMV
+
+---
+
+**Q20.** If `WORK` is coded as `DLIP`, how is `PLAY` coded?
+
+- (a) KOZC
+- (b) KOZB
+- (c) KPZB
+- (d) LOZB
+
+---
+
+**Q21.** If `RAIL` is coded as `IBRM`, how is `GATE` coded?
+
+- (a) UBGF
+- (b) TZGF
+- (c) TBGF
+- (d) TAGE
+
+---
+
+**Q22.** If `FAST` is coded as `TYGF`, how is `SLOW` coded?
+
+- (a) GNKC
+- (b) GNKD
+- (c) HNLD
+- (d) GMLC
 
 ### Type 4: Internal Rearrangement & Swapping — New CEN 08/2024 Trend (Q23–Q28)
-23. If `SMART` is coded as `AMRST`, how is `POWER` coded?
-    (a) EORPW &nbsp; (b) EPRWO &nbsp; (c) EOPWR &nbsp; (d) EOPRW
-24. If `MANGO` is coded as `ONMGA`, how is `TRAIN` coded?
-    (a) TRNIA &nbsp; (b) RTNIA &nbsp; (c) TRNAI &nbsp; (d) TRNIG
-25. If `RAILWAY` is coded as `AIARLWY`, how is `STATION` coded?
-    (a) AIOSNTT &nbsp; (b) AIOSTTN &nbsp; (c) AIOSTNT &nbsp; (d) IAOTSTN
-26. If `GARDEN` is coded as `AGDRNE`, how is `BRIDGE` coded?
-    (a) BRDIEG &nbsp; (b) RBDIEG &nbsp; (c) RBEIDG &nbsp; (d) RBIDEG
-27. If `STRONG` is coded as `RTSGNO`, how is `FRIEND` coded?
-    (a) IRFDEN &nbsp; (b) RFINDN &nbsp; (c) IRFDNE &nbsp; (d) IRFEND
-28. If `CRICKET` is coded as `CCEIKRT`, how is `RAILWAY` coded?
-    (a) AAILRYW &nbsp; (b) AAIRLWY &nbsp; (c) AAIWRLY &nbsp; (d) AAILRWY
+
+**Q23.** If `SMART` is coded as `AMRST`, how is `POWER` coded?
+
+- (a) EORPW
+- (b) EPRWO
+- (c) EOPWR
+- (d) EOPRW
+
+---
+
+**Q24.** If `MANGO` is coded as `ONMGA`, how is `TRAIN` coded?
+
+- (a) TRNIA
+- (b) RTNIA
+- (c) TRNAI
+- (d) TRNIG
+
+---
+
+**Q25.** If `RAILWAY` is coded as `AIARLWY`, how is `STATION` coded?
+
+- (a) AIOSNTT
+- (b) AIOSTTN
+- (c) AIOSTNT
+- (d) IAOTSTN
+
+---
+
+**Q26.** If `GARDEN` is coded as `AGDRNE`, how is `BRIDGE` coded?
+
+- (a) BRDIEG
+- (b) RBDIEG
+- (c) RBEIDG
+- (d) RBIDEG
+
+---
+
+**Q27.** If `STRONG` is coded as `RTSGNO`, how is `FRIEND` coded?
+
+- (a) IRFDEN
+- (b) RFINDN
+- (c) IRFDNE
+- (d) IRFEND
+
+---
+
+**Q28.** If `CRICKET` is coded as `CCEIKRT`, how is `RAILWAY` coded?
+
+- (a) AAILRYW
+- (b) AAIRLWY
+- (c) AAIWRLY
+- (d) AAILRWY
 
 ### Type 5: Place-Value & Number Coding (Q29–Q36)
-29. If `RED = 27` and `BLUE = 40`, then `GREEN = ?`
-    (a) 51 &nbsp; (b) 50 &nbsp; (c) 49 &nbsp; (d) 48
-30. If `CAT = 48` and `BAT = 46`, then `MAT = ?`
-    (a) 64 &nbsp; (b) 68 &nbsp; (c) 70 &nbsp; (d) 66
-31. If `GO = 32` and `SUN = 27`, then `STAR = ?`
-    (a) 50 &nbsp; (b) 52 &nbsp; (c) 58 &nbsp; (d) 48
-32. If `PEN = 105`, then `BOOK = ?`
-    (a) 168 &nbsp; (b) 129 &nbsp; (c) 172 &nbsp; (d) 176
-33. If `CAR = 3-1-18`, then `BUS = ?`
-    (a) 3-21-19 &nbsp; (b) 2-21-19 &nbsp; (c) 2-20-19 &nbsp; (d) 2-21-18
-34. If `APPLE = 6` and `ORANGE = 21`, then `ENGINE = ?`
-    (a) 15 &nbsp; (b) 19 &nbsp; (c) 18 &nbsp; (d) 20
-35. If `DOG = 29` and `LION = 54`, then `TIGER = ?`
-    (a) 64 &nbsp; (b) 59 &nbsp; (c) 65 &nbsp; (d) 62
-36. If `SKY = 10` and `RAIL = 17`, then `TRAIN = ?`
-    (a) 27 &nbsp; (b) 26 &nbsp; (c) 25 &nbsp; (d) 24
+
+**Q29.** If `RED = 27` and `BLUE = 40`, then `GREEN = ?`
+
+- (a) 51
+- (b) 50
+- (c) 49
+- (d) 48
+
+---
+
+**Q30.** If `CAT = 48` and `BAT = 46`, then `MAT = ?`
+
+- (a) 64
+- (b) 68
+- (c) 70
+- (d) 66
+
+---
+
+**Q31.** If `GO = 32` and `SUN = 27`, then `STAR = ?`
+
+- (a) 50
+- (b) 52
+- (c) 58
+- (d) 48
+
+---
+
+**Q32.** If `PEN = 105`, then `BOOK = ?`
+
+- (a) 168
+- (b) 129
+- (c) 172
+- (d) 176
+
+---
+
+**Q33.** If `CAR = 3-1-18`, then `BUS = ?`
+
+- (a) 3-21-19
+- (b) 2-21-19
+- (c) 2-20-19
+- (d) 2-21-18
+
+---
+
+**Q34.** If `APPLE = 6` and `ORANGE = 21`, then `ENGINE = ?`
+
+- (a) 15
+- (b) 19
+- (c) 18
+- (d) 20
+
+---
+
+**Q35.** If `DOG = 29` and `LION = 54`, then `TIGER = ?`
+
+- (a) 64
+- (b) 59
+- (c) 65
+- (d) 62
+
+---
+
+**Q36.** If `SKY = 10` and `RAIL = 17`, then `TRAIN = ?`
+
+- (a) 27
+- (b) 26
+- (c) 25
+- (d) 24
 
 ### Type 6: Word / Message Substitution & `"is called"` (Q37–Q44)
-37. In a code language:
+
+**Q37.** In a code language:
     - `'pit na som'` means `'bring me water'`
     - `'na jo tod'` means `'water is life'`
     - `'tub od pit'` means `'give me toy'`
     What is the code for **`water`**?
-    (a) som &nbsp; (b) na &nbsp; (c) pit &nbsp; (d) jo
-38. In the same code above (Q37), what is the code for **`bring`**?
-    (a) pit &nbsp; (b) na &nbsp; (c) tod &nbsp; (d) som
-39. In a code language:
+
+- (a) som
+- (b) na
+- (c) pit
+- (d) jo
+
+---
+
+**Q38.** In the same code above (Q37), what is the code for **`bring`**?
+
+- (a) pit
+- (b) na
+- (c) tod
+- (d) som
+
+---
+
+**Q39.** In a code language:
     - `'la mi po'` means `'train is fast'`
     - `'mi ki su'` means `'fast and safe'`
     - `'su po re'` means `'safe is good'`
     What is the code for **`train`**?
-    (a) re &nbsp; (b) la &nbsp; (c) po &nbsp; (d) mi
-40. In a code language:
+
+- (a) re
+- (b) la
+- (c) po
+- (d) mi
+
+---
+
+**Q40.** In a code language:
     - `'1 2 3'` means `'bright little boy'`
     - `'1 4 5'` means `'tall big boy'`
     - `'6 3 7'` means `'beautiful little flower'`
     Which digit stands for **`bright`**?
-    (a) 1 &nbsp; (b) 3 &nbsp; (c) 4 &nbsp; (d) 2
-41. If `'sky'` is called `'star'`, `'star'` is called `'cloud'`, `'cloud'` is called `'earth'`, `'earth'` is called `'tree'`, and `'tree'` is called `'book'`, then where do **birds fly**?
-    (a) sky &nbsp; (b) earth &nbsp; (c) cloud &nbsp; (d) star
-42. If `'white'` is called `'blue'`, `'blue'` is called `'red'`, `'red'` is called `'yellow'`, `'yellow'` is called `'green'`, and `'green'` is called `'black'`, what is the colour of **human blood**?
-    (a) yellow &nbsp; (b) red &nbsp; (c) green &nbsp; (d) blue
-43. If `'pen'` is called `'book'`, `'book'` is called `'bag'`, `'bag'` is called `'pencil'`, and `'pencil'` is called `'eraser'`, what does a student use to **carry books**?
-    (a) eraser &nbsp; (b) bag &nbsp; (c) book &nbsp; (d) pencil
-44. If `'air'` is called `'green'`, `'green'` is called `'blue'`, `'blue'` is called `'sky'`, `'sky'` is called `'yellow'`, and `'yellow'` is called `'water'`, what is the colour of a **clear sky**?
-    (a) yellow &nbsp; (b) sky &nbsp; (c) green &nbsp; (d) blue
+
+- (a) 1
+- (b) 3
+- (c) 4
+- (d) 2
+
+---
+
+**Q41.** If `'sky'` is called `'star'`, `'star'` is called `'cloud'`, `'cloud'` is called `'earth'`, `'earth'` is called `'tree'`, and `'tree'` is called `'book'`, then where do **birds fly**?
+
+- (a) sky
+- (b) earth
+- (c) cloud
+- (d) star
+
+---
+
+**Q42.** If `'white'` is called `'blue'`, `'blue'` is called `'red'`, `'red'` is called `'yellow'`, `'yellow'` is called `'green'`, and `'green'` is called `'black'`, what is the colour of **human blood**?
+
+- (a) yellow
+- (b) red
+- (c) green
+- (d) blue
+
+---
+
+**Q43.** If `'pen'` is called `'book'`, `'book'` is called `'bag'`, `'bag'` is called `'pencil'`, and `'pencil'` is called `'eraser'`, what does a student use to **carry books**?
+
+- (a) eraser
+- (b) bag
+- (c) book
+- (d) pencil
+
+---
+
+**Q44.** If `'air'` is called `'green'`, `'green'` is called `'blue'`, `'blue'` is called `'sky'`, `'sky'` is called `'yellow'`, and `'yellow'` is called `'water'`, what is the colour of a **clear sky**?
+
+- (a) yellow
+- (b) sky
+- (c) green
+- (d) blue
 
 ### Type 7: Digit-Root, Direct Digit, Symbol & Reverse Decoding (Q45–Q50)
-45. If `TRACK` is coded as `2-9-1-3-2`, how is `SIGNAL` coded?
-    (a) 19-9-7-14-1-12 &nbsp; (b) 1-9-7-5-1-3 &nbsp; (c) 9-9-7-5-1-3 &nbsp; (d) 1-9-7-4-1-3
-46. If `ROSE` is coded as `1815195`, how is `CODE` coded?
-    (a) 31546 &nbsp; (b) 31554 &nbsp; (c) 31455 &nbsp; (d) 31545
-47. If `D = 4` and `COVER = 63`, then `BASIS = ?`
-    (a) 50 &nbsp; (b) 55 &nbsp; (c) 49 &nbsp; (d) 54
-48. In a certain code, every letter is shifted forward by **+2**. Which word is coded as **`UVQPG`**?
-    (a) STONE &nbsp; (b) STORE &nbsp; (c) SHONE &nbsp; (d) STOMP
-49. In a certain code, letters are shifted forward sequentially by **`+1, +2, +3, +4, +5, +6`**. Which original word is coded as **`TKJRFR`**?
-    (a) SINGER &nbsp; (b) SIGMAL &nbsp; (c) SIGNAL &nbsp; (d) SINGLE
-50. In a certain code, a word is **reversed** and each letter is replaced by its **opposite letter**. Which word is coded as **`MZVOX`**?
-    (a) CLEAN &nbsp; (b) LEARN &nbsp; (c) CLEAR &nbsp; (d) CREAM
+
+**Q45.** If `TRACK` is coded as `2-9-1-3-2`, how is `SIGNAL` coded?
+
+- (a) 19-9-7-14-1-12
+- (b) 1-9-7-5-1-3
+- (c) 9-9-7-5-1-3
+- (d) 1-9-7-4-1-3
+
+---
+
+**Q46.** If `ROSE` is coded as `1815195`, how is `CODE` coded?
+
+- (a) 31546
+- (b) 31554
+- (c) 31455
+- (d) 31545
+
+---
+
+**Q47.** If `D = 4` and `COVER = 63`, then `BASIS = ?`
+
+- (a) 50
+- (b) 55
+- (c) 49
+- (d) 54
+
+---
+
+**Q48.** In a certain code, every letter is shifted forward by **+2**. Which word is coded as **`UVQPG`**?
+
+- (a) STONE
+- (b) STORE
+- (c) SHONE
+- (d) STOMP
+
+---
+
+**Q49.** In a certain code, letters are shifted forward sequentially by **`+1, +2, +3, +4, +5, +6`**. Which original word is coded as **`TKJRFR`**?
+
+- (a) SINGER
+- (b) SIGMAL
+- (c) SIGNAL
+- (d) SINGLE
+
+---
+
+**Q50.** In a certain code, a word is **reversed** and each letter is replaced by its **opposite letter**. Which word is coded as **`MZVOX`**?
+
+- (a) CLEAN
+- (b) LEARN
+- (c) CLEAR
+- (d) CREAM
 
 ---
 
