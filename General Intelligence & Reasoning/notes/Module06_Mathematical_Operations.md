@@ -517,57 +517,302 @@
 
 ---
 
-## Part D: Detailed Column-Wise Solutions (with Shortcuts)
+## Part D: Detailed Solutions (Vertical — Easy Step-by-Step + Shortcuts)
 
-| Q# | Model | Rewritten Expression & Steps | Shortcut / Trap Check |
-| :-: | :--- | :--- | :--- |
-| **1** | Sign sub | `18 + 24 ÷ 6 × 3 − 5` = `18 + 4×3 − 5` = `18 + 12 − 5` = **`25`** | Do `24 ÷ 6 = 4` then `× 3` |
-| **2** | Sign sub | `45 ÷ 9 + 12 × 2 − 7` = `5 + 24 − 7` = **`22`** | Keep `+` and `−` till last |
-| **3** | Sign sub | `36 ÷ 4 × 5 + 8 − 11` = `9×5 + 8 − 11` = `45 − 3` = **`42`** | `8 − 11 = −3` saves a step |
-| **4** | Sign sub | `64 ÷ 8 × 4 − 9 + 15` = `8×4 − 9 + 15` = `32 + 6` = **`38`** | Don't do `9 + 15 = 24` then `32 − 24`! Watch signs: `−9 + 15 = +6` |
-| **5** | Sign sub | `20 × 3 + 48 ÷ 6 − 14` = `60 + 8 − 14` = **`54`** | Solve `×` & `÷` chunks separately |
-| **6** | Sign sub | `100 ÷ 20 + 7 × 6 − 18` = `5 + 42 − 18` = **`29`** | `÷` stays `÷` here! |
-| **7** | Sign sub | `15 + 40 ÷ 8 × 7 − 20` = `15 + 35 − 20` = **`30`** | `40 ÷ 8 = 5; 5×7 = 35` |
-| **8** | Bracket + sub | `(28 + 14) ÷ 7 × 5 − 6` = `42 ÷ 7 × 5 − 6` = `30 − 6` = **`24`** | Always solve `( )` first |
-| **9** | Sign sub | `72 ÷ 9 + 16 × 3 − 25` = `8 + 48 − 25` = **`31`** | `48 − 25 = 23; +8 = 31` |
-| **10** | Sign sub | `14 × 4 − 36 ÷ 6 + 9` = `56 − 6 + 9` = **`59`** | `−6 + 9 = +3` |
-| **11** | Sign sub | `81 ÷ 9 × 6 − 17 + 12` = `54 − 17 + 12` = **`49`** | `−17 + 12 = −5` |
-| **12** | Sign sub | `54 ÷ 6 + 11 × 4 − 19` = `9 + 44 − 19` = **`34`** | `53 − 19 = 34` |
-| **13** | Letter sub | `32 ÷ 8 × 6 + 14 − 9` = `4×6 + 5` = **`29`** | `14 − 9 = +5` |
-| **14** | Letter sub | `18 × 4 − 42 ÷ 7 + 16` = `72 − 6 + 16` = **`82`** | `−6 + 16 = +10` |
-| **15** | Letter sub | `90 ÷ 15 × 7 + 22 − 11` = `6×7 + 11` = **`53`** | `90 ÷ 15 = 6` exact |
-| **16** | Letter sub | `25 + 63 ÷ 9 × 4 − 13` = `25 + 28 − 13` = **`40`** | `25 − 13 = 12; +28 = 40` |
-| **17** | Letter sub | `48 ÷ 6 + 15 × 3 − 28` = `8 + 45 − 28` = **`25`** | `53 − 28 = 25` |
-| **18** | Symbol + `()` | `(35 − 11) ÷ 4 × 9 + 7` = `24 ÷ 4 × 9 + 7` = `54 + 7` = **`61`** | Bracket first → `24` |
-| **19** | Symbol sub | `12 × 5 + 56 ÷ 8 − 19` = `60 + 7 − 19` = **`48`** | `67 − 19 = 48` |
-| **20** | Symbol sub | `84 ÷ 12 × 5 − 8 + 14` = `35 + 6` = **`41`** | `84 ÷ 12 = 7` |
-| **21** | Symbol sub | `16 × 3 − 45 ÷ 5 + 21` = `48 − 9 + 21` = **`60`** | `−9 + 21 = +12` |
-| **22** | Symbol sub | `108 ÷ 9 + 8 × 4 − 15` = `12 + 32 − 15` = **`29`** | `108 ÷ 9 = 12` |
-| **23** | Swap signs | Swap **`+` and `−`**: `15 + 8×2 − 12÷4` = `15 + 16 − 3` = **`28`** | Original gave `2` (far too small → make `+` precede `8×2`!) |
-| **24** | Swap signs | Swap **`×` and `÷`**: `24 ÷ 6 × 3 + 5 − 4` = `4×3 + 1` = **`13`** | `24×6÷3=48` was way bigger than 13 |
-| **25** | Swap signs | Swap **`+` and `÷`**: `12 ÷ 4 × 3 − 6 + 2` = `9 − 6 + 2` = **`5`** | Original `21` too big; put `÷` at `12 ÷ 4`! |
-| **26** | Swap signs | Swap **`−` and `÷`**: `20 ÷ 5 + 4×3 − 7` = `4 + 12 − 7` = **`9`** | `3 ÷ 7` is fraction! Move `÷` immediately! |
-| **27** | Swap signs | Swap **`+` and `×`**: `16 × 2 − 10÷5 + 8` = `32 − 2 + 8` = **`38`** | RHS big → put `×` on `16` and `2` |
-| **28** | Swap signs | Swap **`−` and `×`**: `30 ÷ 5 × 4 + 6 − 12` = `24 + 6 − 12` = **`18`** | `6 × 12 = 72` was huge; swap `×` away! |
-| **29** | Swap signs | Swap **`×` and `+`**: `8 × 6 − 18÷3 + 4` = `48 − 6 + 4` = **`46`** | Need `48` to reach `46`! |
-| **30** | Swap signs | Swap **`÷` and `+`**: `42 ÷ 7 × 2 − 9 + 15` = `12 − 9 + 15` = **`18`** | `9 ÷ 15` is fraction! Move `÷` immediately! |
-| **31** | Swap numbers | Swap **`4` and `8`**: `16÷4 + 8×3 − 5` = `4 + 24 − 5` = **`23`** | Bigger number next to `×3` increases total |
-| **32** | Swap numbers | Swap **`6` and `3`**: `18÷3 × 6 + 7 − 5` = `36 + 2` = **`38`** | Putting smaller `3` in denominator boosts value! |
-| **33** | Swap numbers | Swap **`5` and `10`**: `40÷10 + 5×2 − 6` = `4 + 10 − 6` = **`8`** | Bigger `10` in denominator lowers value |
-| **34** | Swap numbers | Swap **`3` and `9`**: `27÷3 × 9 + 4 − 1` = `81 + 3` = **`84`** | Need `81` from `27 ÷ 3 × 9` |
-| **35** | Swap numbers | Swap **`12` and `6`**: `24÷6 + 12×3 − 4` = `4 + 36 − 4` = **`36`** | Smaller divisor `6` + larger multiplier `12` |
-| **36** | Swap numbers | Swap **`7` and `14`**: `28÷7 + 14×3 − 8` = `4 + 42 − 8` = **`38`** | `14 × 3 = 42` hits near 38 |
-| **37** | Sign + Num | `18 ÷ 6 + 3 × 2 − 5` = `3 + 6 − 5` = **`4`** | Do **both** swaps cleanly on rough paper first! |
-| **38** | Sign + Num | `24 × 4 ÷ 12 + 6 − 8` = `96 ÷ 12 − 2` = `8 − 2` = **`6`** | Note `24 × 4 ÷ 12 = (24 ÷ 12) × 4 = 8` (easy!) |
-| **39** | Operator set | `24 ÷ 6 × 4 + 7 − 5` = `16 + 7 − 5` = **`18`** | `24 ÷ 6 = 4` exact integer! |
-| **40** | Operator set | `36 ÷ 9 + 8 × 3 − 4` = `4 + 24 − 4` = **`24`** | Check `÷` positions first |
-| **41** | Operator set | `45 ÷ 5 × 2 − 6 + 11` = `18 − 6 + 11` = **`23`** | `45 ÷ 5 = 9` exact! |
-| **42** | Operator set | `56 ÷ 8 × 3 + 10 − 9` = `21 + 1` = **`22`** | `56 ÷ 8 = 7` exact! |
-| **43** | Operator set | `18 × 3 − 24 ÷ 6 + 5` = `54 − 4 + 5` = **`55`** | `24 ÷ 6 = 4` sits in the middle |
-| **44** | Operator set | `64 ÷ 8 + 12 × 2 − 11` = `8 + 24 − 11` = **`21`** | `64 ÷ 8 = 8` exact! |
-| **45** | Custom op | `8² − 5 = 64 − 5` = **`59`** | Spot `6² − 4 = 32` first |
-| **46** | Custom op | `2(7) + 3(6) = 14 + 18` = **`32`** | Check `2(5)+3(4)=10+12=22` |
-| **47** | Heads & legs | Cows = `(94 − 2×35) / 2` = `(94−70)/2` = **`12`** | Alt: Assume all 35 hens → `70` legs; extra `24 ÷ 2 = 12` cows! |
-| **48** | Handshakes | `n(n−1)/2 = 12×11 / 2` = **`66`** | Never do `12×11` without dividing by `2`! |
-| **49** | Climbing pole | Net `2 ft/day`. After `28` full days = `56 ft`. **Day 29:** `56 + 5 = 61 ≥ 60` → **`Day 29`** | Trap: `60/2 = 30` is WRONG! Stop on reaching top before slipping! |
-| **50** | Log cuts | `40 ÷ 4 = 10` pieces → **`10 − 1 = 9` cuts** → `9 × 3` = **`27 min`** | Trap: `10 × 3 = 30` is WRONG! Last piece needs no cut! |
+### Q1 — Sign sub
+- **Rewritten Expression & Steps:** `18 + 24 ÷ 6 × 3 − 5` = `18 + 4×3 − 5` = `18 + 12 − 5` = **`25`**
+- **Shortcut / Trap Check:** Do `24 ÷ 6 = 4` then `× 3`
+
+---
+
+### Q2 — Sign sub
+- **Rewritten Expression & Steps:** `45 ÷ 9 + 12 × 2 − 7` = `5 + 24 − 7` = **`22`**
+- **Shortcut / Trap Check:** Keep `+` and `−` till last
+
+---
+
+### Q3 — Sign sub
+- **Rewritten Expression & Steps:** `36 ÷ 4 × 5 + 8 − 11` = `9×5 + 8 − 11` = `45 − 3` = **`42`**
+- **Shortcut / Trap Check:** `8 − 11 = −3` saves a step
+
+---
+
+### Q4 — Sign sub
+- **Rewritten Expression & Steps:** `64 ÷ 8 × 4 − 9 + 15` = `8×4 − 9 + 15` = `32 + 6` = **`38`**
+- **Shortcut / Trap Check:** Don't do `9 + 15 = 24` then `32 − 24`! Watch signs: `−9 + 15 = +6`
+
+---
+
+### Q5 — Sign sub
+- **Rewritten Expression & Steps:** `20 × 3 + 48 ÷ 6 − 14` = `60 + 8 − 14` = **`54`**
+- **Shortcut / Trap Check:** Solve `×` & `÷` chunks separately
+
+---
+
+### Q6 — Sign sub
+- **Rewritten Expression & Steps:** `100 ÷ 20 + 7 × 6 − 18` = `5 + 42 − 18` = **`29`**
+- **Shortcut / Trap Check:** `÷` stays `÷` here!
+
+---
+
+### Q7 — Sign sub
+- **Rewritten Expression & Steps:** `15 + 40 ÷ 8 × 7 − 20` = `15 + 35 − 20` = **`30`**
+- **Shortcut / Trap Check:** `40 ÷ 8 = 5; 5×7 = 35`
+
+---
+
+### Q8 — Bracket + sub
+- **Rewritten Expression & Steps:** `(28 + 14) ÷ 7 × 5 − 6` = `42 ÷ 7 × 5 − 6` = `30 − 6` = **`24`**
+- **Shortcut / Trap Check:** Always solve `( )` first
+
+---
+
+### Q9 — Sign sub
+- **Rewritten Expression & Steps:** `72 ÷ 9 + 16 × 3 − 25` = `8 + 48 − 25` = **`31`**
+- **Shortcut / Trap Check:** `48 − 25 = 23; +8 = 31`
+
+---
+
+### Q10 — Sign sub
+- **Rewritten Expression & Steps:** `14 × 4 − 36 ÷ 6 + 9` = `56 − 6 + 9` = **`59`**
+- **Shortcut / Trap Check:** `−6 + 9 = +3`
+
+---
+
+### Q11 — Sign sub
+- **Rewritten Expression & Steps:** `81 ÷ 9 × 6 − 17 + 12` = `54 − 17 + 12` = **`49`**
+- **Shortcut / Trap Check:** `−17 + 12 = −5`
+
+---
+
+### Q12 — Sign sub
+- **Rewritten Expression & Steps:** `54 ÷ 6 + 11 × 4 − 19` = `9 + 44 − 19` = **`34`**
+- **Shortcut / Trap Check:** `53 − 19 = 34`
+
+---
+
+### Q13 — Letter sub
+- **Rewritten Expression & Steps:** `32 ÷ 8 × 6 + 14 − 9` = `4×6 + 5` = **`29`**
+- **Shortcut / Trap Check:** `14 − 9 = +5`
+
+---
+
+### Q14 — Letter sub
+- **Rewritten Expression & Steps:** `18 × 4 − 42 ÷ 7 + 16` = `72 − 6 + 16` = **`82`**
+- **Shortcut / Trap Check:** `−6 + 16 = +10`
+
+---
+
+### Q15 — Letter sub
+- **Rewritten Expression & Steps:** `90 ÷ 15 × 7 + 22 − 11` = `6×7 + 11` = **`53`**
+- **Shortcut / Trap Check:** `90 ÷ 15 = 6` exact
+
+---
+
+### Q16 — Letter sub
+- **Rewritten Expression & Steps:** `25 + 63 ÷ 9 × 4 − 13` = `25 + 28 − 13` = **`40`**
+- **Shortcut / Trap Check:** `25 − 13 = 12; +28 = 40`
+
+---
+
+### Q17 — Letter sub
+- **Rewritten Expression & Steps:** `48 ÷ 6 + 15 × 3 − 28` = `8 + 45 − 28` = **`25`**
+- **Shortcut / Trap Check:** `53 − 28 = 25`
+
+---
+
+### Q18 — Symbol + `()`
+- **Rewritten Expression & Steps:** `(35 − 11) ÷ 4 × 9 + 7` = `24 ÷ 4 × 9 + 7` = `54 + 7` = **`61`**
+- **Shortcut / Trap Check:** Bracket first → `24`
+
+---
+
+### Q19 — Symbol sub
+- **Rewritten Expression & Steps:** `12 × 5 + 56 ÷ 8 − 19` = `60 + 7 − 19` = **`48`**
+- **Shortcut / Trap Check:** `67 − 19 = 48`
+
+---
+
+### Q20 — Symbol sub
+- **Rewritten Expression & Steps:** `84 ÷ 12 × 5 − 8 + 14` = `35 + 6` = **`41`**
+- **Shortcut / Trap Check:** `84 ÷ 12 = 7`
+
+---
+
+### Q21 — Symbol sub
+- **Rewritten Expression & Steps:** `16 × 3 − 45 ÷ 5 + 21` = `48 − 9 + 21` = **`60`**
+- **Shortcut / Trap Check:** `−9 + 21 = +12`
+
+---
+
+### Q22 — Symbol sub
+- **Rewritten Expression & Steps:** `108 ÷ 9 + 8 × 4 − 15` = `12 + 32 − 15` = **`29`**
+- **Shortcut / Trap Check:** `108 ÷ 9 = 12`
+
+---
+
+### Q23 — Swap signs
+- **Rewritten Expression & Steps:** Swap **`+` and `−`**: `15 + 8×2 − 12÷4` = `15 + 16 − 3` = **`28`**
+- **Shortcut / Trap Check:** Original gave `2` (far too small → make `+` precede `8×2`!)
+
+---
+
+### Q24 — Swap signs
+- **Rewritten Expression & Steps:** Swap **`×` and `÷`**: `24 ÷ 6 × 3 + 5 − 4` = `4×3 + 1` = **`13`**
+- **Shortcut / Trap Check:** `24×6÷3=48` was way bigger than 13
+
+---
+
+### Q25 — Swap signs
+- **Rewritten Expression & Steps:** Swap **`+` and `÷`**: `12 ÷ 4 × 3 − 6 + 2` = `9 − 6 + 2` = **`5`**
+- **Shortcut / Trap Check:** Original `21` too big; put `÷` at `12 ÷ 4`!
+
+---
+
+### Q26 — Swap signs
+- **Rewritten Expression & Steps:** Swap **`−` and `÷`**: `20 ÷ 5 + 4×3 − 7` = `4 + 12 − 7` = **`9`**
+- **Shortcut / Trap Check:** `3 ÷ 7` is fraction! Move `÷` immediately!
+
+---
+
+### Q27 — Swap signs
+- **Rewritten Expression & Steps:** Swap **`+` and `×`**: `16 × 2 − 10÷5 + 8` = `32 − 2 + 8` = **`38`**
+- **Shortcut / Trap Check:** RHS big → put `×` on `16` and `2`
+
+---
+
+### Q28 — Swap signs
+- **Rewritten Expression & Steps:** Swap **`−` and `×`**: `30 ÷ 5 × 4 + 6 − 12` = `24 + 6 − 12` = **`18`**
+- **Shortcut / Trap Check:** `6 × 12 = 72` was huge; swap `×` away!
+
+---
+
+### Q29 — Swap signs
+- **Rewritten Expression & Steps:** Swap **`×` and `+`**: `8 × 6 − 18÷3 + 4` = `48 − 6 + 4` = **`46`**
+- **Shortcut / Trap Check:** Need `48` to reach `46`!
+
+---
+
+### Q30 — Swap signs
+- **Rewritten Expression & Steps:** Swap **`÷` and `+`**: `42 ÷ 7 × 2 − 9 + 15` = `12 − 9 + 15` = **`18`**
+- **Shortcut / Trap Check:** `9 ÷ 15` is fraction! Move `÷` immediately!
+
+---
+
+### Q31 — Swap numbers
+- **Rewritten Expression & Steps:** Swap **`4` and `8`**: `16÷4 + 8×3 − 5` = `4 + 24 − 5` = **`23`**
+- **Shortcut / Trap Check:** Bigger number next to `×3` increases total
+
+---
+
+### Q32 — Swap numbers
+- **Rewritten Expression & Steps:** Swap **`6` and `3`**: `18÷3 × 6 + 7 − 5` = `36 + 2` = **`38`**
+- **Shortcut / Trap Check:** Putting smaller `3` in denominator boosts value!
+
+---
+
+### Q33 — Swap numbers
+- **Rewritten Expression & Steps:** Swap **`5` and `10`**: `40÷10 + 5×2 − 6` = `4 + 10 − 6` = **`8`**
+- **Shortcut / Trap Check:** Bigger `10` in denominator lowers value
+
+---
+
+### Q34 — Swap numbers
+- **Rewritten Expression & Steps:** Swap **`3` and `9`**: `27÷3 × 9 + 4 − 1` = `81 + 3` = **`84`**
+- **Shortcut / Trap Check:** Need `81` from `27 ÷ 3 × 9`
+
+---
+
+### Q35 — Swap numbers
+- **Rewritten Expression & Steps:** Swap **`12` and `6`**: `24÷6 + 12×3 − 4` = `4 + 36 − 4` = **`36`**
+- **Shortcut / Trap Check:** Smaller divisor `6` + larger multiplier `12`
+
+---
+
+### Q36 — Swap numbers
+- **Rewritten Expression & Steps:** Swap **`7` and `14`**: `28÷7 + 14×3 − 8` = `4 + 42 − 8` = **`38`**
+- **Shortcut / Trap Check:** `14 × 3 = 42` hits near 38
+
+---
+
+### Q37 — Sign + Num
+- **Rewritten Expression & Steps:** `18 ÷ 6 + 3 × 2 − 5` = `3 + 6 − 5` = **`4`**
+- **Shortcut / Trap Check:** Do **both** swaps cleanly on rough paper first!
+
+---
+
+### Q38 — Sign + Num
+- **Rewritten Expression & Steps:** `24 × 4 ÷ 12 + 6 − 8` = `96 ÷ 12 − 2` = `8 − 2` = **`6`**
+- **Shortcut / Trap Check:** Note `24 × 4 ÷ 12 = (24 ÷ 12) × 4 = 8` (easy!)
+
+---
+
+### Q39 — Operator set
+- **Rewritten Expression & Steps:** `24 ÷ 6 × 4 + 7 − 5` = `16 + 7 − 5` = **`18`**
+- **Shortcut / Trap Check:** `24 ÷ 6 = 4` exact integer!
+
+---
+
+### Q40 — Operator set
+- **Rewritten Expression & Steps:** `36 ÷ 9 + 8 × 3 − 4` = `4 + 24 − 4` = **`24`**
+- **Shortcut / Trap Check:** Check `÷` positions first
+
+---
+
+### Q41 — Operator set
+- **Rewritten Expression & Steps:** `45 ÷ 5 × 2 − 6 + 11` = `18 − 6 + 11` = **`23`**
+- **Shortcut / Trap Check:** `45 ÷ 5 = 9` exact!
+
+---
+
+### Q42 — Operator set
+- **Rewritten Expression & Steps:** `56 ÷ 8 × 3 + 10 − 9` = `21 + 1` = **`22`**
+- **Shortcut / Trap Check:** `56 ÷ 8 = 7` exact!
+
+---
+
+### Q43 — Operator set
+- **Rewritten Expression & Steps:** `18 × 3 − 24 ÷ 6 + 5` = `54 − 4 + 5` = **`55`**
+- **Shortcut / Trap Check:** `24 ÷ 6 = 4` sits in the middle
+
+---
+
+### Q44 — Operator set
+- **Rewritten Expression & Steps:** `64 ÷ 8 + 12 × 2 − 11` = `8 + 24 − 11` = **`21`**
+- **Shortcut / Trap Check:** `64 ÷ 8 = 8` exact!
+
+---
+
+### Q45 — Custom op
+- **Rewritten Expression & Steps:** `8² − 5 = 64 − 5` = **`59`**
+- **Shortcut / Trap Check:** Spot `6² − 4 = 32` first
+
+---
+
+### Q46 — Custom op
+- **Rewritten Expression & Steps:** `2(7) + 3(6) = 14 + 18` = **`32`**
+- **Shortcut / Trap Check:** Check `2(5)+3(4)=10+12=22`
+
+---
+
+### Q47 — Heads & legs
+- **Rewritten Expression & Steps:** Cows = `(94 − 2×35) / 2` = `(94−70)/2` = **`12`**
+- **Shortcut / Trap Check:** Alt: Assume all 35 hens → `70` legs; extra `24 ÷ 2 = 12` cows!
+
+---
+
+### Q48 — Handshakes
+- **Rewritten Expression & Steps:** `n(n−1)/2 = 12×11 / 2` = **`66`**
+- **Shortcut / Trap Check:** Never do `12×11` without dividing by `2`!
+
+---
+
+### Q49 — Climbing pole
+- **Rewritten Expression & Steps:** Net `2 ft/day`. After `28` full days = `56 ft`. **Day 29:** `56 + 5 = 61 ≥ 60` → **`Day 29`**
+- **Shortcut / Trap Check:** Trap: `60/2 = 30` is WRONG! Stop on reaching top before slipping!
+
+---
+
+### Q50 — Log cuts
+- **Rewritten Expression & Steps:** `40 ÷ 4 = 10` pieces → **`10 − 1 = 9` cuts** → `9 × 3` = **`27 min`**
+- **Shortcut / Trap Check:** Trap: `10 × 3 = 30` is WRONG! Last piece needs no cut!

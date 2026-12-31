@@ -9,7 +9,7 @@
 ## Locked Workflow
 1. **Before Learning:** Get Module Brief (subtopics, expected Qs, exact depth needed).
 2. **Learn / Brush-Up:** New topic → crisp 30–40 min YouTube video; Already-learned → 10 min quick notes glance.
-3. **Practice:** Complete **Notes + 50 PYQ-model English Qs + Key + Column-wise Detailed Solutions** in `notes/`.
+3. **Practice:** Complete **Notes + 50 PYQ-model English Qs + Key + Vertical Card Solutions (with `---` dividers & shortcuts)** in `notes/`.
 4. **Weekly Revision:** **100 PYQ-model Qs** strictly from that week's completed modules (every Sunday).
 5. **Error Log:** Record every wrong / >60 sec Q inside `Error_Log.md`.
 6. **Post-Syllabus:** Multiple revisions + real online CBT timer mocks + daily PYQ shift speed drills.
@@ -29,7 +29,7 @@
 | **7** | **Mod 6: Mathematical Operations** | **2–3** | Easy–Mod | • BODMAS, Sign/Letter/Symbol sub<br>• Sign/Number interchange, Missing signs<br>• *Mini Arithmetical Reasoning* | `50Q READY — TODAY` | [Mod 6](notes/Module06_Mathematical_Operations.md) | — |
 | **8** | **Mod 7: Venn Diagrams** | **1–2** | Easy | • 3-circle logical templates<br>• Data-based counting (`only`, `at least 2`) | `PENDING` | — | — |
 | **9** | **Mod 8: Syllogism** | **2–3** | Moderate | • 2 & 3 stmts, Either–Or<br>• Possibility, *"Only a few"* basic | `PENDING` | — | — |
-| **10** | **Mod 9: Blood Relations** | **1–2** | Easy–Mod | • Pointing/Photo, Family Tree<br>• **Coded Relations**, Gender-trap | `50Q READY — TODAY` | [Mod 9](notes/Module09_Blood_Relations.md) | — |
+| **10** | **Mod 9: Blood Relations** | **1–2** | Easy–Mod | • Pointing/Photo, Family Tree<br>• **Coded Relations**, Gender-trap | `DONE` | [Mod 9](notes/Module09_Blood_Relations.md) | **50/50** *(100% acc; speed to improve)* |
 | **11** | **Mod 10: Directions & Distance** | **1–2** | Easy–Mod | • L–R cancel, Pythagoras shortest dist<br>• Degrees, Shadow, Renamed, Clock, Coded | `50Q READY — TODAY` | [Mod 10](notes/Module10_Directions_and_Distance.md) | — |
 | **12** | **Mod 11: Order, Ranking, Jumbling & Alphabet Test** | **1–2** | Easy | • `L+R-1`, Overlap, Interchange, Compare<br>• Dictionary, Jumbling, Word form, Letter pairs | `PENDING` | — | — |
 | **13** | **Mod 12: Inequalities** | **0–2** | Easy | • Direct gate trick, Either–Or, Coded basic | `PENDING` | — | — |

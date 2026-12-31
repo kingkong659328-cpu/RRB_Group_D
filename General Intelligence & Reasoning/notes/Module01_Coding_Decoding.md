@@ -509,57 +509,302 @@
 
 ---
 
-## Part D: Detailed Column-Wise Solutions (with Shortcuts / Alternate Ways)
+## Part D: Detailed Solutions (Vertical — Easy Step-by-Step + Shortcuts)
 
-| Q# | Model / Pattern | Step-by-Step Solution | Shortcut / Alternate Way |
-| :-: | :--- | :--- | :--- |
-| **1** | Fixed `+2` shift | `G+2=I, R+2=T, O+2=Q, U+2=W, P+2=R` → **`ITQWR`** | Check `I` & `W` (`U+2=W`) → only `(c)` |
-| **2** | Fixed `−2` shift | `T-2=R, I-2=G, C-2=A, K-2=I, E-2=C, T-2=R` → **`RGAICR`** | First 2 letters `RG` + `A` kills `(b),(d),(a)` |
-| **3** | Progressive `+1,+2,+3,+4,+5,+6` | `B+1=C, R+2=T, I+3=L, D+4=H, G+5=L, E+6=K` → **`CTLHLK`** | Check last letter: `E(5)+6=11=K`; check 5th `G+5=L` → `(c)` |
-| **4** | Alternating `+2,−1` | `P+2=R, L-1=K, A+2=C, N-1=M, E+2=G` → **`RKCMG`** | Check 3rd letter `A+2=C` immediately gives `(c)` |
-| **5** | Fixed `+3` shift | `R+3=U, O+3=R, U+3=X, T+3=W, E+3=H` → **`URXWH`** | Check last `E+3=H` & 2nd `O+3=R` → `(a)` |
-| **6** | Progressive `−1,−2,…,−6` | `S-1=R, I-2=G, L-3=I, V-4=R, E-5=Z, R-6=L` → **`RGIRZL`** | Wrap-around: `E(5)−5=0=Z(26)`! |
-| **7** | Alternating `+1,−1` | `B+1=C, R-1=Q, A+1=B, K-1=J, E+1=F` → **`CQBJF`** | `R−1=Q`, `E+1=F` → instantly `(d)` |
-| **8** | Alternating `+1,+2` | `E+1=F, X+2=Z, P+1=Q, R+2=T, E+1=F, S+2=U, S+1=T` → **`FZQTFUT`** | Check last letter `S+1=T` & 3rd `P+1=Q` → `(a)` |
-| **9** | Vowel `+1`, Consonant `+2` | `O(V)+1=P, R+2=T, A(V)+1=B, N+2=P, G+2=I, E(V)+1=F` → **`PTBPIF`** | Spotting `A→B` (`+1`) & `P→R` (`+2`) reveals V/C rule fast |
-| **10** | 1st half `+1`, 2nd half `−1` | `SYS(+1)=TZT`; `TEM(−1)=SDL` → **`TZTSDL`** | Compare `TIC→UJD` (+1) vs `KET→JDS` (−1) |
-| **11** | Reverse word, then `+1` | `FLOWER` rev=`REWOLF`; `+1` → **`SFXPMG`** | Alt: shift `+1` first (`GMPXFS`), then reverse! |
-| **12** | Reverse word, then `−1` | `MASTER` rev=`RETSAM`; `−1` → **`QDSRZL`** | Alt: `R-1=Q` starts code; `M-1=L` ends code → `(b)` |
-| **13** | Pairwise swap, then `+1` | `GO\|LD\|EN` → `OG\|DL\|NE`; `+1` → **`PHEMOF`** | Notice `S↔I` became `J↔T` (both `+1`!) |
-| **14** | 3-3 split reverse, then `+2` | `PLA\|NET` → `ALP\|TEN`; `+2` → **`CNRVGP`** | `MARKET` → `RAM\|TEK` → `TCOVGM` |
-| **15** | Swap halves (3-3), then `+1` | `SYS\|TEM` → `TEM\|SYS`; `+1` → **`UFNTZT`** | Compare `SCH\|OOL` → `OOL\|SCH` → `+1` |
-| **16** | Reverse, then `+1,−1,+1,−1…` | `DOCTOR` rev=`ROTCOD`; `+1,-1,+1,-1,+1,-1` → **`SNUBPC`** | Last letter `D−1=C`, first `R+1=S` |
-| **17** | Direct Opposite pairs | `L↔O, I↔R, G↔T, H↔S, T↔G` → **`ORTSG`** | Recall mnemonics: `LO, IR, GT, HS, GT` |
-| **18** | Reverse + Opposite | `SOUND` rev=`DNUOS` → Opp: **`WMFLH`** | Alt: Opp of `SOUND`=`HLFMW`, then reverse! |
-| **19** | Opposite + `+1` | `DOG` Opp=`WLT`; `+1` → **`XMU`** | Check `CAT`: Opp=`XZG` → `+1` = `YAH` |
-| **20** | Direct Opposite pairs | `P↔K, L↔O, A↔Z, Y↔B` → **`KOZB`** | Mnemonics: `KP, LO, AZ, BY` |
-| **21** | Odd pos Opp, Even pos `+1` | `G→T, A+1→B, T→G, E+1→F` → **`TBGF`** | Check `RAIL`: `R→I, A+1→B, I→R, L+1→M` |
-| **22** | Opposite − `1` | `SLOW` Opp=`HOLD`; `−1` → **`GNKC`** | Check `FAST`: Opp=`UZHG`; `−1` = `TYGF` |
-| **23** | Letters sorted A→Z | `POWER` → **`EOPRW`** | New CEN trend! Same letters = check sort first |
-| **24** | Letters sorted Z→A | `TRAIN` → **`TRNIA`** | Largest letter `T`, smallest `A` |
-| **25** | Vowels first, then Consonants | `STATION`: vowels `A,I,O`; cons `S,T,T,N` → **`AIOSTTN`** | Preserve original order inside each group! |
-| **26** | Pairwise adjacent swap | `BR\|ID\|GE` → `RB\|DI\|EG` → **`RBDIEG`** | Exact 2-letter swap, no shift |
-| **27** | Reverse each 3-letter half | `FRI\|END` → `IRF\|DNE` → **`IRFDNE`** | Notice `STR→RTS` and `ONG→GNO` |
-| **28** | Alphabetical sort (with repeats) | `RAILWAY` → **`AAILRWY`** | Keep duplicate letters (`A, A`) in sorted order |
-| **29** | Forward sum | `G(7)+R(18)+E(5)+E(5)+N(14)` = **`49`** | Verify: `RED=18+5+4=27`, `BLUE=2+12+21+5=40` |
-| **30** | Forward sum × `2` | `M(13)+A(1)+T(20)=34`; `34×2` = **`68`** | Verify: `CAT=24×2=48`, `BAT=23×2=46` |
-| **31** | Reverse (`27−pos`) sum | `S(8)+T(7)+A(26)+R(9)` = **`50`** | Alt: `4×27 − (19+20+1+18) = 108 − 58 = 50`! |
-| **32** | Forward sum × `word length` | `B(2)+O(15)+O(15)+K(11)=43`; `43×4` = **`172`** | Verify: `PEN=(16+5+14)×3=35×3=105` |
-| **33** | Direct place values w/ `-` | `B=2, U=21, S=19` → **`2-21-19`** | Check `U=21` (`T=20`, so `U=21`!) |
-| **34** | Sum of **Vowels only** | `ENGINE`: `E(5)+I(9)+E(5)` = **`19`** | Verify: `APPLE=A+E=6`, `ORANGE=O+A+E=21` |
-| **35** | Forward sum + `word length` | `T(20)+I(9)+G(7)+E(5)+R(18)+5` = `59+5` = **`64`** | Verify: `DOG=26+3=29`, `LION=50+4=54` |
-| **36** | `(Number of letters)² + 1` | `TRAIN` has `5` letters → `5²+1` = **`26`** | Verify: `SKY: 3²+1=10`, `RAIL: 4²+1=17` |
-| **37** | Common word cancel | Lines 1 & 2 share `'water'` & `'na'` → **`na`** | Ignore rest of sentence once unique match found |
-| **38** | Elimination from Q37 | Line 1: `'pit'`=`'me'` (common w/ L3), `'na'`=`'water'` → left **`som`** | Cancel known words in Line 1 fast |
-| **39** | Common word cancel | L1 & L2 share `'fast'`=`'mi'`; L1 & L3 share `'is'`=`'po'` → left **`la`** | Only 1 word remains in Line 1 |
-| **40** | Common word cancel | L1 & L2 share `'boy'`=`1`; L1 & L3 share `'little'`=`3` → left **`2`** | Exact 10-sec digit elimination |
-| **41** | `"is called"` (1-step!) | Birds fly in `sky` → `'sky'` is called **`star`** | STOP after 1 jump! Never chain to `'cloud'` |
-| **42** | `"is called"` (1-step!) | Blood is `red` → `'red'` is called **`yellow`** | Jump directly to question at the end first |
-| **43** | `"is called"` (1-step!) | Carry books in `bag` → `'bag'` is called **`pencil`** | Read only final query + matching rule line |
-| **44** | `"is called"` (1-step!) | Clear sky is `blue` → `'blue'` is called **`sky`** | Careful: `"clear sky"` colour = `blue`, NOT word `sky`! |
-| **45** | Single-digit root of pos | `S(19→10→1), I(9), G(7), N(14→5), A(1), L(12→3)` → **`1-9-7-5-1-3`** | Remember `19 → 1+9=10 → 1+0=1` (repeat till 1 digit) |
-| **46** | Concatenated place values | `C=3, O=15, D=4, E=5` → **`31545`** | No hyphens — check `O=15` and `D=4` carefully |
-| **47** | Forward sum | `B(2)+A(1)+S(19)+I(9)+S(19)` = **`50`** | Verify `COVER=3+15+22+5+18=63` |
-| **48** | Reverse decoding (`−2`) | `U-2=S, V-2=T, Q-2=O, P-2=N, G-2=E` → **`STONE`** | Alt: test options by adding `+2`! |
-| **49** | Reverse progressive (`−1..−6`) | `T-1=S, K-2=I, J-3=G, R-4=N, F-5=A, R-6=L` → **`SIGNAL`** | Notice forward shift = `+1..+6`, reverse = `−1..−6` |
-| **50** | Opposite + Reverse | `MZVOX` Opp=`NAECL`; rev → **`CLEAN`** | Alt: Opp & rev commute! Reverse first (`XOVZM`) → Opp = `CLEAN` |
+### Q1 — Fixed `+2` shift
+- **Logic / Solution:** `G+2=I, R+2=T, O+2=Q, U+2=W, P+2=R` → **`ITQWR`**
+- **Shortcut / Alternate Way:** Check `I` & `W` (`U+2=W`) → only `(c)`
+
+---
+
+### Q2 — Fixed `−2` shift
+- **Logic / Solution:** `T-2=R, I-2=G, C-2=A, K-2=I, E-2=C, T-2=R` → **`RGAICR`**
+- **Shortcut / Alternate Way:** First 2 letters `RG` + `A` kills `(b),(d),(a)`
+
+---
+
+### Q3 — Progressive `+1,+2,+3,+4,+5,+6`
+- **Logic / Solution:** `B+1=C, R+2=T, I+3=L, D+4=H, G+5=L, E+6=K` → **`CTLHLK`**
+- **Shortcut / Alternate Way:** Check last letter: `E(5)+6=11=K`; check 5th `G+5=L` → `(c)`
+
+---
+
+### Q4 — Alternating `+2,−1`
+- **Logic / Solution:** `P+2=R, L-1=K, A+2=C, N-1=M, E+2=G` → **`RKCMG`**
+- **Shortcut / Alternate Way:** Check 3rd letter `A+2=C` immediately gives `(c)`
+
+---
+
+### Q5 — Fixed `+3` shift
+- **Logic / Solution:** `R+3=U, O+3=R, U+3=X, T+3=W, E+3=H` → **`URXWH`**
+- **Shortcut / Alternate Way:** Check last `E+3=H` & 2nd `O+3=R` → `(a)`
+
+---
+
+### Q6 — Progressive `−1,−2,…,−6`
+- **Logic / Solution:** `S-1=R, I-2=G, L-3=I, V-4=R, E-5=Z, R-6=L` → **`RGIRZL`**
+- **Shortcut / Alternate Way:** Wrap-around: `E(5)−5=0=Z(26)`!
+
+---
+
+### Q7 — Alternating `+1,−1`
+- **Logic / Solution:** `B+1=C, R-1=Q, A+1=B, K-1=J, E+1=F` → **`CQBJF`**
+- **Shortcut / Alternate Way:** `R−1=Q`, `E+1=F` → instantly `(d)`
+
+---
+
+### Q8 — Alternating `+1,+2`
+- **Logic / Solution:** `E+1=F, X+2=Z, P+1=Q, R+2=T, E+1=F, S+2=U, S+1=T` → **`FZQTFUT`**
+- **Shortcut / Alternate Way:** Check last letter `S+1=T` & 3rd `P+1=Q` → `(a)`
+
+---
+
+### Q9 — Vowel `+1`, Consonant `+2`
+- **Logic / Solution:** `O(V)+1=P, R+2=T, A(V)+1=B, N+2=P, G+2=I, E(V)+1=F` → **`PTBPIF`**
+- **Shortcut / Alternate Way:** Spotting `A→B` (`+1`) & `P→R` (`+2`) reveals V/C rule fast
+
+---
+
+### Q10 — 1st half `+1`, 2nd half `−1`
+- **Logic / Solution:** `SYS(+1)=TZT`; `TEM(−1)=SDL` → **`TZTSDL`**
+- **Shortcut / Alternate Way:** Compare `TIC→UJD` (+1) vs `KET→JDS` (−1)
+
+---
+
+### Q11 — Reverse word, then `+1`
+- **Logic / Solution:** `FLOWER` rev=`REWOLF`; `+1` → **`SFXPMG`**
+- **Shortcut / Alternate Way:** Alt: shift `+1` first (`GMPXFS`), then reverse!
+
+---
+
+### Q12 — Reverse word, then `−1`
+- **Logic / Solution:** `MASTER` rev=`RETSAM`; `−1` → **`QDSRZL`**
+- **Shortcut / Alternate Way:** Alt: `R-1=Q` starts code; `M-1=L` ends code → `(b)`
+
+---
+
+### Q13 — Pairwise swap, then `+1`
+- **Logic / Solution:** `GO|LD|EN` → `OG|DL|NE`; `+1` → **`PHEMOF`**
+- **Shortcut / Alternate Way:** Notice `S↔I` became `J↔T` (both `+1`!)
+
+---
+
+### Q14 — 3-3 split reverse, then `+2`
+- **Logic / Solution:** `PLA|NET` → `ALP|TEN`; `+2` → **`CNRVGP`**
+- **Shortcut / Alternate Way:** `MARKET` → `RAM|TEK` → `TCOVGM`
+
+---
+
+### Q15 — Swap halves (3-3), then `+1`
+- **Logic / Solution:** `SYS|TEM` → `TEM|SYS`; `+1` → **`UFNTZT`**
+- **Shortcut / Alternate Way:** Compare `SCH|OOL` → `OOL|SCH` → `+1`
+
+---
+
+### Q16 — Reverse, then `+1,−1,+1,−1…`
+- **Logic / Solution:** `DOCTOR` rev=`ROTCOD`; `+1,-1,+1,-1,+1,-1` → **`SNUBPC`**
+- **Shortcut / Alternate Way:** Last letter `D−1=C`, first `R+1=S`
+
+---
+
+### Q17 — Direct Opposite pairs
+- **Logic / Solution:** `L↔O, I↔R, G↔T, H↔S, T↔G` → **`ORTSG`**
+- **Shortcut / Alternate Way:** Recall mnemonics: `LO, IR, GT, HS, GT`
+
+---
+
+### Q18 — Reverse + Opposite
+- **Logic / Solution:** `SOUND` rev=`DNUOS` → Opp: **`WMFLH`**
+- **Shortcut / Alternate Way:** Alt: Opp of `SOUND`=`HLFMW`, then reverse!
+
+---
+
+### Q19 — Opposite + `+1`
+- **Logic / Solution:** `DOG` Opp=`WLT`; `+1` → **`XMU`**
+- **Shortcut / Alternate Way:** Check `CAT`: Opp=`XZG` → `+1` = `YAH`
+
+---
+
+### Q20 — Direct Opposite pairs
+- **Logic / Solution:** `P↔K, L↔O, A↔Z, Y↔B` → **`KOZB`**
+- **Shortcut / Alternate Way:** Mnemonics: `KP, LO, AZ, BY`
+
+---
+
+### Q21 — Odd pos Opp, Even pos `+1`
+- **Logic / Solution:** `G→T, A+1→B, T→G, E+1→F` → **`TBGF`**
+- **Shortcut / Alternate Way:** Check `RAIL`: `R→I, A+1→B, I→R, L+1→M`
+
+---
+
+### Q22 — Opposite − `1`
+- **Logic / Solution:** `SLOW` Opp=`HOLD`; `−1` → **`GNKC`**
+- **Shortcut / Alternate Way:** Check `FAST`: Opp=`UZHG`; `−1` = `TYGF`
+
+---
+
+### Q23 — Letters sorted A→Z
+- **Logic / Solution:** `POWER` → **`EOPRW`**
+- **Shortcut / Alternate Way:** New CEN trend! Same letters = check sort first
+
+---
+
+### Q24 — Letters sorted Z→A
+- **Logic / Solution:** `TRAIN` → **`TRNIA`**
+- **Shortcut / Alternate Way:** Largest letter `T`, smallest `A`
+
+---
+
+### Q25 — Vowels first, then Consonants
+- **Logic / Solution:** `STATION`: vowels `A,I,O`; cons `S,T,T,N` → **`AIOSTTN`**
+- **Shortcut / Alternate Way:** Preserve original order inside each group!
+
+---
+
+### Q26 — Pairwise adjacent swap
+- **Logic / Solution:** `BR|ID|GE` → `RB|DI|EG` → **`RBDIEG`**
+- **Shortcut / Alternate Way:** Exact 2-letter swap, no shift
+
+---
+
+### Q27 — Reverse each 3-letter half
+- **Logic / Solution:** `FRI|END` → `IRF|DNE` → **`IRFDNE`**
+- **Shortcut / Alternate Way:** Notice `STR→RTS` and `ONG→GNO`
+
+---
+
+### Q28 — Alphabetical sort (with repeats)
+- **Logic / Solution:** `RAILWAY` → **`AAILRWY`**
+- **Shortcut / Alternate Way:** Keep duplicate letters (`A, A`) in sorted order
+
+---
+
+### Q29 — Forward sum
+- **Logic / Solution:** `G(7)+R(18)+E(5)+E(5)+N(14)` = **`49`**
+- **Shortcut / Alternate Way:** Verify: `RED=18+5+4=27`, `BLUE=2+12+21+5=40`
+
+---
+
+### Q30 — Forward sum × `2`
+- **Logic / Solution:** `M(13)+A(1)+T(20)=34`; `34×2` = **`68`**
+- **Shortcut / Alternate Way:** Verify: `CAT=24×2=48`, `BAT=23×2=46`
+
+---
+
+### Q31 — Reverse (`27−pos`) sum
+- **Logic / Solution:** `S(8)+T(7)+A(26)+R(9)` = **`50`**
+- **Shortcut / Alternate Way:** Alt: `4×27 − (19+20+1+18) = 108 − 58 = 50`!
+
+---
+
+### Q32 — Forward sum × `word length`
+- **Logic / Solution:** `B(2)+O(15)+O(15)+K(11)=43`; `43×4` = **`172`**
+- **Shortcut / Alternate Way:** Verify: `PEN=(16+5+14)×3=35×3=105`
+
+---
+
+### Q33 — Direct place values w/ `-`
+- **Logic / Solution:** `B=2, U=21, S=19` → **`2-21-19`**
+- **Shortcut / Alternate Way:** Check `U=21` (`T=20`, so `U=21`!)
+
+---
+
+### Q34 — Sum of **Vowels only**
+- **Logic / Solution:** `ENGINE`: `E(5)+I(9)+E(5)` = **`19`**
+- **Shortcut / Alternate Way:** Verify: `APPLE=A+E=6`, `ORANGE=O+A+E=21`
+
+---
+
+### Q35 — Forward sum + `word length`
+- **Logic / Solution:** `T(20)+I(9)+G(7)+E(5)+R(18)+5` = `59+5` = **`64`**
+- **Shortcut / Alternate Way:** Verify: `DOG=26+3=29`, `LION=50+4=54`
+
+---
+
+### Q36 — `(Number of letters)² + 1`
+- **Logic / Solution:** `TRAIN` has `5` letters → `5²+1` = **`26`**
+- **Shortcut / Alternate Way:** Verify: `SKY: 3²+1=10`, `RAIL: 4²+1=17`
+
+---
+
+### Q37 — Common word cancel
+- **Logic / Solution:** Lines 1 & 2 share `'water'` & `'na'` → **`na`**
+- **Shortcut / Alternate Way:** Ignore rest of sentence once unique match found
+
+---
+
+### Q38 — Elimination from Q37
+- **Logic / Solution:** Line 1: `'pit'`=`'me'` (common w/ L3), `'na'`=`'water'` → left **`som`**
+- **Shortcut / Alternate Way:** Cancel known words in Line 1 fast
+
+---
+
+### Q39 — Common word cancel
+- **Logic / Solution:** L1 & L2 share `'fast'`=`'mi'`; L1 & L3 share `'is'`=`'po'` → left **`la`**
+- **Shortcut / Alternate Way:** Only 1 word remains in Line 1
+
+---
+
+### Q40 — Common word cancel
+- **Logic / Solution:** L1 & L2 share `'boy'`=`1`; L1 & L3 share `'little'`=`3` → left **`2`**
+- **Shortcut / Alternate Way:** Exact 10-sec digit elimination
+
+---
+
+### Q41 — `"is called"` (1-step!)
+- **Logic / Solution:** Birds fly in `sky` → `'sky'` is called **`star`**
+- **Shortcut / Alternate Way:** STOP after 1 jump! Never chain to `'cloud'`
+
+---
+
+### Q42 — `"is called"` (1-step!)
+- **Logic / Solution:** Blood is `red` → `'red'` is called **`yellow`**
+- **Shortcut / Alternate Way:** Jump directly to question at the end first
+
+---
+
+### Q43 — `"is called"` (1-step!)
+- **Logic / Solution:** Carry books in `bag` → `'bag'` is called **`pencil`**
+- **Shortcut / Alternate Way:** Read only final query + matching rule line
+
+---
+
+### Q44 — `"is called"` (1-step!)
+- **Logic / Solution:** Clear sky is `blue` → `'blue'` is called **`sky`**
+- **Shortcut / Alternate Way:** Careful: `"clear sky"` colour = `blue`, NOT word `sky`!
+
+---
+
+### Q45 — Single-digit root of pos
+- **Logic / Solution:** `S(19→10→1), I(9), G(7), N(14→5), A(1), L(12→3)` → **`1-9-7-5-1-3`**
+- **Shortcut / Alternate Way:** Remember `19 → 1+9=10 → 1+0=1` (repeat till 1 digit)
+
+---
+
+### Q46 — Concatenated place values
+- **Logic / Solution:** `C=3, O=15, D=4, E=5` → **`31545`**
+- **Shortcut / Alternate Way:** No hyphens — check `O=15` and `D=4` carefully
+
+---
+
+### Q47 — Forward sum
+- **Logic / Solution:** `B(2)+A(1)+S(19)+I(9)+S(19)` = **`50`**
+- **Shortcut / Alternate Way:** Verify `COVER=3+15+22+5+18=63`
+
+---
+
+### Q48 — Reverse decoding (`−2`)
+- **Logic / Solution:** `U-2=S, V-2=T, Q-2=O, P-2=N, G-2=E` → **`STONE`**
+- **Shortcut / Alternate Way:** Alt: test options by adding `+2`!
+
+---
+
+### Q49 — Reverse progressive (`−1..−6`)
+- **Logic / Solution:** `T-1=S, K-2=I, J-3=G, R-4=N, F-5=A, R-6=L` → **`SIGNAL`**
+- **Shortcut / Alternate Way:** Notice forward shift = `+1..+6`, reverse = `−1..−6`
+
+---
+
+### Q50 — Opposite + Reverse
+- **Logic / Solution:** `MZVOX` Opp=`NAECL`; rev → **`CLEAN`**
+- **Shortcut / Alternate Way:** Alt: Opp & rev commute! Reverse first (`XOVZM`) → Opp = `CLEAN`
