@@ -508,302 +508,594 @@ When standing **upside down** (head down, legs up):
 
 ---
 
-## Part D: Detailed Solutions (Vertical — Easy Step-by-Step + Shortcuts)
+## Part D: Detailed Solutions (Fully Vertical — Line-by-Line Steps)
 
-### Q1 — Final facing
-- **Step-by-Step / Cancellation:** `R,L,R,R` → cancel 1 `R,L` = **`2R`** = opposite of `N` → **`S`**
-- **Shortcut / Alternate Way:** `2R` = `180°` opposite!
+### Q1 — Final facing — Ans: **(d)**
 
----
+**Steps:**
+- `R,L,R,R`
+- cancel 1 `R,L` = **`2R`** = opposite of `N`
+- **`S`**
 
-### Q2 — Final facing
-- **Step-by-Step / Cancellation:** `L,L,R` → cancel `L,R` = **`1L`** from `E` → **`N`**
-- **Shortcut / Alternate Way:** 1 line cancel = 3 sec
-
----
-
-### Q3 — Final facing
-- **Step-by-Step / Cancellation:** `R,R,L,R,R` → `3R = 1L` from `S` → **`E`**
-- **Shortcut / Alternate Way:** `4R − 1L = 3R = 1L`
+**Shortcut / Alternate Way:**
+- `2R` = `180°` opposite!
 
 ---
 
-### Q4 — Final facing
-- **Step-by-Step / Cancellation:** `L,R,L,L` → `2L` = opposite of `W` → **`E`**
-- **Shortcut / Alternate Way:** `2L` = `180°` opposite
+### Q2 — Final facing — Ans: **(a)**
+
+**Steps:**
+- `L,L,R`
+- cancel `L,R` = **`1L`** from `E`
+- **`N`**
+
+**Shortcut / Alternate Way:**
+- 1 line cancel = 3 sec
 
 ---
 
-### Q5 — Final facing
-- **Step-by-Step / Cancellation:** `3L = 1R` from `N` → **`E`**
-- **Shortcut / Alternate Way:** Never spin 3 times — do `1R`!
+### Q3 — Final facing — Ans: **(b)**
+
+**Steps:**
+- `R,R,L,R,R`
+- `3R = 1L` from `S`
+- **`E`**
+
+**Shortcut / Alternate Way:**
+- `4R − 1L = 3R = 1L`
 
 ---
 
-### Q6 — Final facing
-- **Step-by-Step / Cancellation:** `2R` = opposite of `SE` → **`NW`**
-- **Shortcut / Alternate Way:** `180°` flip directly
+### Q4 — Final facing — Ans: **(b)**
+
+**Steps:**
+- `L,R,L,L`
+- `2L` = opposite of `W`
+- **`E`**
+
+**Shortcut / Alternate Way:**
+- `2L` = `180°` opposite
 
 ---
 
-### Q7 — Final facing
-- **Step-by-Step / Cancellation:** `3L = 1R` (`+90°`) from `NE` → **`SE`**
-- **Shortcut / Alternate Way:** `NE + 90° CW = SE`
+### Q5 — Final facing — Ans: **(b)**
+
+**Steps:**
+- `3L = 1R` from `N`
+- **`E`**
+
+**Shortcut / Alternate Way:**
+- Never spin 3 times — do `1R`!
 
 ---
 
-### Q8 — Final facing
-- **Step-by-Step / Cancellation:** `R,L,R,R,L` → cancel 2 `R,L` = **`1R`** from `E` → **`S`**
-- **Shortcut / Alternate Way:** Count R=3, L=2 → net `1R`
+### Q6 — Final facing — Ans: **(c)**
+
+**Steps:**
+- `2R` = opposite of `SE`
+- **`NW`**
+
+**Shortcut / Alternate Way:**
+- `180°` flip directly
 
 ---
 
-### Q9 — Final facing
-- **Step-by-Step / Cancellation:** `4L = 0°` → same direction **`S`**
-- **Shortcut / Alternate Way:** Every `4L` or `4R` cancels completely
+### Q7 — Final facing — Ans: **(d)**
+
+**Steps:**
+- `3L = 1R` (`+90°`) from `NE`
+- **`SE`**
+
+**Shortcut / Alternate Way:**
+- `NE + 90° CW = SE`
 
 ---
 
-### Q10 — Final facing
-- **Step-by-Step / Cancellation:** `3R − 1L = 2R` = opposite of `W` → **`E`**
-- **Shortcut / Alternate Way:** Count R=3, L=1 → net `2R`
+### Q8 — Final facing — Ans: **(b)**
+
+**Steps:**
+- `R,L,R,R,L`
+- cancel 2 `R,L` = **`1R`** from `E`
+- **`S`**
+
+**Shortcut / Alternate Way:**
+- Count R=3, L=2 → net `1R`
 
 ---
 
-### Q11 — Final facing
-- **Step-by-Step / Cancellation:** `L,R,R` → net `1R` (`+90°`) from `NW` → **`NE`**
-- **Shortcut / Alternate Way:** `NW + 90° CW = NE`
+### Q9 — Final facing — Ans: **(b)**
+
+**Steps:**
+- `4L = 0°`
+- same direction **`S`**
+
+**Shortcut / Alternate Way:**
+- Every `4L` or `4R` cancels completely
 
 ---
 
-### Q12 — Final facing
-- **Step-by-Step / Cancellation:** `3R = 1L` (`−90°`) from `SW` → **`SE`**
-- **Shortcut / Alternate Way:** `SW − 90° ACW = SE`
+### Q10 — Final facing — Ans: **(b)**
+
+**Steps:**
+- `3R − 1L = 2R` = opposite of `W`
+- **`E`**
+
+**Shortcut / Alternate Way:**
+- Count R=3, L=1 → net `2R`
 
 ---
 
-### Q13 — Shortest dist
-- **Step-by-Step / Cancellation:** `N=3, E=4` → `√(3²+4²) =` **`5 km, NE`**
-- **Shortcut / Alternate Way:** Triple `3-4-5`
+### Q11 — Final facing — Ans: **(c)**
+
+**Steps:**
+- `L,R,R`
+- net `1R` (`+90°`) from `NW`
+- **`NE`**
+
+**Shortcut / Alternate Way:**
+- `NW + 90° CW = NE`
 
 ---
 
-### Q14 — Shortest dist
-- **Step-by-Step / Cancellation:** `E=5, S=12` → `√(5²+12²) =` **`13 m, SE`**
-- **Shortcut / Alternate Way:** Triple `5-12-13`
+### Q12 — Final facing — Ans: **(b)**
+
+**Steps:**
+- `3R = 1L` (`−90°`) from `SW`
+- **`SE`**
+
+**Shortcut / Alternate Way:**
+- `SW − 90° ACW = SE`
 
 ---
 
-### Q15 — Shortest dist
-- **Step-by-Step / Cancellation:** `N=10, E=6, S=2` → net `N=8, E=6` → **`10 m, NE`**
-- **Shortcut / Alternate Way:** Triple `6-8-10`
+### Q13 — Shortest dist — Ans: **(d)**
+
+**Steps:**
+- `N=3`
+- `E=4`
+- `√(3²+4²) =` **`5 km, NE`**
+
+**Shortcut / Alternate Way:**
+- Triple `3-4-5`
 
 ---
 
-### Q16 — Shortest dist
-- **Step-by-Step / Cancellation:** `S=8, E=15` *(Left of S is **E**!)* → **`17 km, SE`**
-- **Shortcut / Alternate Way:** Triple `8-15-17`! Watch Left of South!
+### Q14 — Shortest dist — Ans: **(a)**
+
+**Steps:**
+- `E=5`
+- `S=12`
+- `√(5²+12²) =` **`13 m, SE`**
+
+**Shortcut / Alternate Way:**
+- Triple `5-12-13`
 
 ---
 
-### Q17 — Shortest dist
-- **Step-by-Step / Cancellation:** `W=12, N=9, E=12, N=6` → net `N=15, W/E=0` → **`15 m, North`**
-- **Shortcut / Alternate Way:** `W12` cancels `E12`!
+### Q15 — Shortest dist — Ans: **(d)**
+
+**Steps:**
+- `N=10`
+- `E=6`
+- `S=2`
+- Net movement:
+  - `N=8`
+  - `E=6`
+- **`10 m, NE`**
+
+**Shortcut / Alternate Way:**
+- Triple `6-8-10`
 
 ---
 
-### Q18 — Shortest dist
-- **Step-by-Step / Cancellation:** `N=20, E=15, S=20` → net `E=15` → **`15 m, East`**
-- **Shortcut / Alternate Way:** `N20` cancels `S20`!
+### Q16 — Shortest dist — Ans: **(c)**
+
+**Steps:**
+- `S=8, E=15` *(Left of S is **E**!)*
+- **`17 km, SE`**
+
+**Shortcut / Alternate Way:**
+- Triple `8-15-17`! Watch Left of South!
 
 ---
 
-### Q19 — Shortest dist
-- **Step-by-Step / Cancellation:** `E=7, N=24` *(Left of E is N)* → **`25 km, NE`**
-- **Shortcut / Alternate Way:** Triple `7-24-25`
+### Q17 — Shortest dist — Ans: **(c)**
+
+**Steps:**
+- `W=12`
+- `N=9`
+- `E=12`
+- `N=6`
+- Net movement:
+  - `N=15`
+  - `W/E=0`
+- **`15 m, North`**
+
+**Shortcut / Alternate Way:**
+- `W12` cancels `E12`!
 
 ---
 
-### Q20 — Shortest dist
-- **Step-by-Step / Cancellation:** `N=6, E=8, S=6, E=8` *(Left of S is E)* → **`16 m, East`**
-- **Shortcut / Alternate Way:** `N6` cancels `S6`; `E8+E8=16`
+### Q18 — Shortest dist — Ans: **(a)**
+
+**Steps:**
+- `N=20`
+- `E=15`
+- `S=20`
+- net `E=15`
+- **`15 m, East`**
+
+**Shortcut / Alternate Way:**
+- `N20` cancels `S20`!
 
 ---
 
-### Q21 — Shortest dist
-- **Step-by-Step / Cancellation:** `S=9, W=40` *(Right of S is W)* → **`41 km, SW`**
-- **Shortcut / Alternate Way:** Triple `9-40-41`
+### Q19 — Shortest dist — Ans: **(a)**
+
+**Steps:**
+- `E=7, N=24` *(Left of E is N)*
+- **`25 km, NE`**
+
+**Shortcut / Alternate Way:**
+- Triple `7-24-25`
 
 ---
 
-### Q22 — Shortest dist
-- **Step-by-Step / Cancellation:** `W=15, S=10, E=3, N=5` → net `W=12, S=5` → **`13 m, SW`**
-- **Shortcut / Alternate Way:** Triple `5-12-13`
+### Q20 — Shortest dist — Ans: **(c)**
+
+**Steps:**
+- `N=6, E=8, S=6, E=8` *(Left of S is E)*
+- **`16 m, East`**
+
+**Shortcut / Alternate Way:**
+- `N6` cancels `S6`; `E8+E8=16`
 
 ---
 
-### Q23 — Degree turn
-- **Step-by-Step / Cancellation:** `+90° − 45° = +45° CW` from `N` → **`NE`**
-- **Shortcut / Alternate Way:** 1 step clockwise on 8-compass
+### Q21 — Shortest dist — Ans: **(c)**
+
+**Steps:**
+- `S=9, W=40` *(Right of S is W)*
+- **`41 km, SW`**
+
+**Shortcut / Alternate Way:**
+- Triple `9-40-41`
 
 ---
 
-### Q24 — Degree turn
-- **Step-by-Step / Cancellation:** `+135° − 90° = +45° CW` from `E` → **`SE`**
-- **Shortcut / Alternate Way:** Each `45°` = 1 compass slot
+### Q22 — Shortest dist — Ans: **(a)**
+
+**Steps:**
+- `W=15`
+- `S=10`
+- `E=3`
+- `N=5`
+- Net movement:
+  - `W=12`
+  - `S=5`
+- **`13 m, SW`**
+
+**Shortcut / Alternate Way:**
+- Triple `5-12-13`
 
 ---
 
-### Q25 — Degree turn
-- **Step-by-Step / Cancellation:** `−135° + 90° = −45° ACW` from `S` → **`SE`**
-- **Shortcut / Alternate Way:** `ACW` from South moves Eastward!
+### Q23 — Degree turn — Ans: **(d)**
+
+**Steps:**
+- `+90° − 45° = +45° CW` from `N`
+- **`NE`**
+
+**Shortcut / Alternate Way:**
+- 1 step clockwise on 8-compass
 
 ---
 
-### Q26 — Degree turn
-- **Step-by-Step / Cancellation:** `+90° + 180° − 45° = +225° CW` (`5` slots) from `NW` → **`S`**
-- **Shortcut / Alternate Way:** `225° CW = 135° ACW` (3 slots back from NW = S!)
+### Q24 — Degree turn — Ans: **(a)**
+
+**Steps:**
+- `+135° − 90° = +45° CW` from `E`
+- **`SE`**
+
+**Shortcut / Alternate Way:**
+- Each `45°` = 1 compass slot
 
 ---
 
-### Q27 — Degree turn
-- **Step-by-Step / Cancellation:** `+45° + 180° − 270° = −45° ACW` from `W` → **`SW`**
-- **Shortcut / Alternate Way:** Cancel `180` first mentally!
+### Q25 — Degree turn — Ans: **(c)**
+
+**Steps:**
+- `−135° + 90° = −45° ACW` from `S`
+- **`SE`**
+
+**Shortcut / Alternate Way:**
+- `ACW` from South moves Eastward!
 
 ---
 
-### Q28 — Degree turn
-- **Step-by-Step / Cancellation:** `−90° + 225° = +135° CW` (`3` slots) from `NE` → **`S`**
-- **Shortcut / Alternate Way:** `NE → E → SE → S`
+### Q26 — Degree turn — Ans: **(b)**
+
+**Steps:**
+- `+90° + 180° − 45° = +225° CW` (`5` slots) from `NW`
+- **`S`**
+
+**Shortcut / Alternate Way:**
+- `225° CW = 135° ACW` (3 slots back from NW = S!)
 
 ---
 
-### Q29 — Degree turn
-- **Step-by-Step / Cancellation:** `+180° − 135° + 45° = +90° CW` (`2` slots) from `SE` → **`SW`**
-- **Shortcut / Alternate Way:** `SE + 90° CW = SW`
+### Q27 — Degree turn — Ans: **(d)**
+
+**Steps:**
+- `+45° + 180° − 270° = −45° ACW` from `W`
+- **`SW`**
+
+**Shortcut / Alternate Way:**
+- Cancel `180` first mentally!
 
 ---
 
-### Q30 — Degree turn
-- **Step-by-Step / Cancellation:** `+45° − 135° + 90° − 45° = −45° ACW` from `N` → **`NW`**
-- **Shortcut / Alternate Way:** `+45−45=0`, `−135+90=−45°`
+### Q28 — Degree turn — Ans: **(a)**
+
+**Steps:**
+- `−90° + 225° = +135° CW` (`3` slots) from `NE`
+- **`S`**
+
+**Shortcut / Alternate Way:**
+- `NE → E → SE → S`
 
 ---
 
-### Q31 — Morning shadow
-- **Step-by-Step / Cancellation:** Shadow is **West**. West is to Gopal's **right** ⇒ Gopal faces **`South`**
-- **Shortcut / Alternate Way:** Right = West only when facing **South**
+### Q29 — Degree turn — Ans: **(c)**
+
+**Steps:**
+- `+180° − 135° + 45° = +90° CW` (`2` slots) from `SE`
+- **`SW`**
+
+**Shortcut / Alternate Way:**
+- `SE + 90° CW = SW`
 
 ---
 
-### Q32 — Morning shadow
-- **Step-by-Step / Cancellation:** Shadow is **West**. West is Asha's **left** ⇒ Asha faces `North` ⇒ opposite **Bina faces `South`**
-- **Shortcut / Alternate Way:** Check whose name the question asks!
+### Q30 — Degree turn — Ans: **(a)**
+
+**Steps:**
+- `+45° − 135° + 90° − 45° = −45° ACW` from `N`
+- **`NW`**
+
+**Shortcut / Alternate Way:**
+- `+45−45=0`, `−135+90=−45°`
 
 ---
 
-### Q33 — Evening shadow
-- **Step-by-Step / Cancellation:** Shadow is **East**. East is Amit's **right** ⇒ Amit faces `North` ⇒ **Sumit faces `South`**
-- **Shortcut / Alternate Way:** Face-to-face = opposite directions
+### Q31 — Morning shadow — Ans: **(a)**
+
+**Steps:**
+- Shadow is **West**. West is to Gopal's **right**
+- Gopal faces **`South`**
+
+**Shortcut / Alternate Way:**
+- Right = West only when facing **South**
 
 ---
 
-### Q34 — Evening shadow
-- **Step-by-Step / Cancellation:** Shadow is **East**. Shadow in front ⇒ walking towards **`East`**
-- **Shortcut / Alternate Way:** Evening sun West → walk East
+### Q32 — Morning shadow — Ans: **(a)**
+
+**Steps:**
+- Shadow is **West**. West is Asha's **left**
+- Asha faces `North`
+- opposite **Bina faces `South`**
+
+**Shortcut / Alternate Way:**
+- Check whose name the question asks!
 
 ---
 
-### Q35 — Morning shadow
-- **Step-by-Step / Cancellation:** Shadow is **West**. Behind him ⇒ facing **`East`**
-- **Shortcut / Alternate Way:** Morning sun East → walk towards sun!
+### Q33 — Evening shadow — Ans: **(b)**
+
+**Steps:**
+- Shadow is **East**. East is Amit's **right**
+- Amit faces `North`
+- **Sumit faces `South`**
+
+**Shortcut / Alternate Way:**
+- Face-to-face = opposite directions
 
 ---
 
-### Q36 — Evening shadow
-- **Step-by-Step / Cancellation:** Shadow is **East**. East is Q's **left** ⇒ Q faces **`South`**
-- **Shortcut / Alternate Way:** Left = East only when facing **South**
+### Q34 — Evening shadow — Ans: **(a)**
+
+**Steps:**
+- Shadow is **East**. Shadow in front
+- walking towards **`East`**
+
+**Shortcut / Alternate Way:**
+- Evening sun West → walk East
 
 ---
 
-### Q37 — Renamed dir
-- **Step-by-Step / Cancellation:** `SE → N` = `−135° ACW` (`3` slots back). Apply to `W`: `W → SW → S →` **`SE`**
-- **Shortcut / Alternate Way:** Count slots on `N,NE,E,SE,S,SW,W,NW`!
+### Q35 — Morning shadow — Ans: **(c)**
+
+**Steps:**
+- Shadow is **West**. Behind him
+- facing **`East`**
+
+**Shortcut / Alternate Way:**
+- Morning sun East → walk towards sun!
 
 ---
 
-### Q38 — Renamed dir
-- **Step-by-Step / Cancellation:** `NE → W` = `−135° ACW` (`3` slots back). `S` minus 3 slots → **`NE`**
-- **Shortcut / Alternate Way:** `S→SE→E→NE`
+### Q36 — Evening shadow — Ans: **(c)**
+
+**Steps:**
+- Shadow is **East**. East is Q's **left**
+- Q faces **`South`**
+
+**Shortcut / Alternate Way:**
+- Left = East only when facing **South**
 
 ---
 
-### Q39 — Renamed dir
-- **Step-by-Step / Cancellation:** `S → NE` = `−135° ACW` (`3` slots back). `E` minus 3 slots → **`NW`**
-- **Shortcut / Alternate Way:** `E→NE→N→NW`
+### Q37 — Renamed dir — Ans: **(a)**
+
+**Steps:**
+- `SE → N` = `−135° ACW` (`3` slots back)
+- Apply to `W`: `W → SW → S → SE`
+- Answer: **`SE`**
+
+**Shortcut / Alternate Way:**
+- Count slots on `N,NE,E,SE,S,SW,W,NW`!
 
 ---
 
-### Q40 — Renamed dir
-- **Step-by-Step / Cancellation:** `N → SW` = `−135° ACW` (`3` slots back). `SE` minus 3 slots → **`N`**
-- **Shortcut / Alternate Way:** `SE→E→NE→N`
+### Q38 — Renamed dir — Ans: **(b)**
+
+**Steps:**
+- `NE → W` = `−135° ACW` (`3` slots back)
+- Apply to `S`: `S → SE → E → NE`
+- Answer: **`NE`**
+
+**Shortcut / Alternate Way:**
+- `S→SE→E→NE`
 
 ---
 
-### Q41 — Clock dir
-- **Step-by-Step / Cancellation:** At `3:00 PM`, minute hand = `12` (`N`), hour hand = `3` (`E` = `+90° CW`). Shift `N→NE` ⇒ `+90° CW` from `NE` = **`SE`**
-- **Shortcut / Alternate Way:** Always preserve `90° CW` gap!
+### Q39 — Renamed dir — Ans: **(d)**
+
+**Steps:**
+- `S → NE` = `−135° ACW` (`3` slots back)
+- Apply to `E`: `E → NE → N → NW`
+- Answer: **`NW`**
+
+**Shortcut / Alternate Way:**
+- `E→NE→N→NW`
 
 ---
 
-### Q42 — Clock dir
-- **Step-by-Step / Cancellation:** At `4:30 PM`, minute hand = `6` (`S`), hour hand = midway `4` & `5` (`SE`, `45° ACW` from `S`!). Given `6 → E` ⇒ `45° ACW` from `E` = **`NE`**
-- **Shortcut / Alternate Way:** Draw small clock face in 3 sec!
+### Q40 — Renamed dir — Ans: **(b)**
+
+**Steps:**
+- `N → SW` = `−135° ACW` (`3` slots back)
+- Apply to `SE`: `SE → E → NE → N`
+- Answer: **`N`**
+
+**Shortcut / Alternate Way:**
+- `SE→E→NE→N`
 
 ---
 
-### Q43 — Reverse start
-- **Step-by-Step / Cancellation:** `L,R,L` = net `1L` (`−90°`). Reverse it (`+90° CW`) from `E` → **`S`**
-- **Shortcut / Alternate Way:** Check: `S` + `1L` = `E`!
+### Q41 — Clock dir — Ans: **(c)**
+
+**Steps:**
+- At `3:00 PM`: minute hand = `12` (`N`), hour hand = `3` (`E` = `+90° CW`)
+- Shift `N → NE`
+- `+90° CW` from `NE` = **`SE`**
+
+**Shortcut / Alternate Way:**
+- Always preserve `90° CW` gap!
 
 ---
 
-### Q44 — Reverse start
-- **Step-by-Step / Cancellation:** `R,R,L` = net `1R` (`+90°`). Reverse (`−90° ACW`) from `N` → **`W`**
-- **Shortcut / Alternate Way:** Check: `W` + `1R` = `N`!
+### Q42 — Clock dir — Ans: **(b)**
+
+**Steps:**
+- At `4:30 PM`: minute hand = `6` (`S`), hour hand = midway `4` & `5` (`SE`, `45° ACW` from `S`!)
+- Shift `6 → E`
+- `45° ACW` from `E` = **`NE`**
+
+**Shortcut / Alternate Way:**
+- Draw small clock face in 3 sec!
 
 ---
 
-### Q45 — Reverse start
-- **Step-by-Step / Cancellation:** `L,L,R,L` = net `2L` (`180°`). Reverse of `SW` → **`NE`**
-- **Shortcut / Alternate Way:** Opposite of `SW` is `NE`
+### Q43 — Reverse start — Ans: **(d)**
+
+**Steps:**
+- `L,R,L` = net `1L` (`−90°`). Reverse it (`+90° CW`) from `E`
+- **`S`**
+
+**Shortcut / Alternate Way:**
+- Check: `S` + `1L` = `E`!
 
 ---
 
-### Q46 — Relative pos
-- **Step-by-Step / Cancellation:** `A →(E) B →(N) C →(E) D` ⇒ `D` is East & North of `A` → **`NE`**
-- **Shortcut / Alternate Way:** Both East & North = `NE`
+### Q44 — Reverse start — Ans: **(d)**
+
+**Steps:**
+- `R,R,L` = net `1R` (`+90°`). Reverse (`−90° ACW`) from `N`
+- **`W`**
+
+**Shortcut / Alternate Way:**
+- Check: `W` + `1R` = `N`!
 
 ---
 
-### Q47 — Relative pos
-- **Step-by-Step / Cancellation:** `Q →(S) P →(W) R` ⇒ going `R → Q` = East & North → **`NE`**
-- **Shortcut / Alternate Way:** Flip vector (`S,W` → `N,E`)!
+### Q45 — Reverse start — Ans: **(d)**
+
+**Steps:**
+- `L,L,R,L` = net `2L` (`180°`). Reverse of `SW`
+- **`NE`**
+
+**Shortcut / Alternate Way:**
+- Opposite of `SW` is `NE`
 
 ---
 
-### Q48 — Coded dir
-- **Step-by-Step / Cancellation:** `P` is `E` of `Q`; `Q` is `N` of `R` ⇒ `P` from `R` = **`NE`**
-- **Shortcut / Alternate Way:** Draw `R` first, step up to `Q`, right to `P`
+### Q46 — Relative pos — Ans: **(a)**
+
+**Steps:**
+- `A →(E) B →(N) C →(E) D`
+- `D` is East & North of `A`
+- Answer: **`NE`**
+
+**Shortcut / Alternate Way:**
+- Both East & North = `NE`
 
 ---
 
-### Q49 — Coded dir
-- **Step-by-Step / Cancellation:** `M` is `S` of `N`; `N` is `W` of `O` ⇒ `O` from `M` = `N` & `E` → **`NE`**
-- **Shortcut / Alternate Way:** Read carefully: `O` **from** `M`!
+### Q47 — Relative pos — Ans: **(d)**
+
+**Steps:**
+- `Q →(S) P →(W) R`
+- Going `R → Q` = East & North
+- Answer: **`NE`**
+
+**Shortcut / Alternate Way:**
+- Flip vector (`S,W` → `N,E`)!
 
 ---
 
-### Q50 — Yoga upside down
-- **Step-by-Step / Cancellation:** Normal: facing `W` ⇒ left hand points `S`. **Upside down:** flip L↔R ⇒ left hand points **`North`**
-- **Shortcut / Alternate Way:** Easy rule: normal facing `W` → right hand `N` → flip for head-down!
+### Q48 — Coded dir — Ans: **(c)**
+
+**Steps:**
+- `P` is `E` of `Q`
+- `Q` is `N` of `R`
+- `P` from `R` = **`NE`**
+
+**Shortcut / Alternate Way:**
+- Draw `R` first, step up to `Q`, right to `P`
+
+---
+
+### Q49 — Coded dir — Ans: **(d)**
+
+**Steps:**
+- `M` is `S` of `N`
+- `N` is `W` of `O`
+- `O` from `M` = `N` & `E`
+- **`NE`**
+
+**Shortcut / Alternate Way:**
+- Read carefully: `O` **from** `M`!
+
+---
+
+### Q50 — Yoga upside down — Ans: **(b)**
+
+**Steps:**
+- Normal: facing `W`
+- left hand points `S`. **Upside down:** flip L↔R
+- left hand points **`North`**
+
+**Shortcut / Alternate Way:**
+- Easy rule: normal facing `W` → right hand `N` → flip for head-down!

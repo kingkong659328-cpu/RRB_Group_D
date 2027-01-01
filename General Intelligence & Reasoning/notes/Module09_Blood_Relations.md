@@ -503,302 +503,588 @@
 
 ---
 
-## Part D: Detailed Solutions (Vertical — Easy Step-by-Step + Shortcuts)
+## Part D: Detailed Solutions (Fully Vertical — Line-by-Line Steps)
 
-### Q1 — Pointing
-- **Step-by-Step Tree / Decode:** `"only daughter of my mother"` = Ramesh's sister; her son = Ramesh's nephew → Ramesh is **Maternal Uncle**
-- **Shortcut / Trap Note:** Read **who is Ramesh to boy** (not boy to Ramesh!)
+### Q1 — Pointing — Ans: **(b)**
 
----
+**Steps:**
+- `"only daughter of my mother"` = Ramesh's sister
+- her son = Ramesh's nephew
+- Ramesh is **Maternal Uncle**
 
-### Q2 — Pointing
-- **Step-by-Step Tree / Decode:** `"her mother's only daughter"` = that woman herself = Rohan's mother → Rohan is **Son**
-- **Shortcut / Trap Note:** Woman = Rohan's mother
-
----
-
-### Q3 — Pointing
-- **Step-by-Step Tree / Decode:** `"only son of my grandfather"` = woman's father = man's brother's father → same father → **Sister**
-- **Shortcut / Trap Note:** Both share same father
+**Shortcut / Trap Note:**
+- Read **who is Ramesh to boy** (not boy to Ramesh!)
 
 ---
 
-### Q4 — Pointing
-- **Step-by-Step Tree / Decode:** `"only son of my grandfather"` = Arjun's father; his daughter = Arjun's **Sister**
-- **Shortcut / Trap Note:** `"only son of grandfather"` = father
+### Q2 — Pointing — Ans: **(a)**
+
+**Steps:**
+- `"her mother's only daughter"` = that woman herself = Rohan's mother
+- Rohan is **Son**
+
+**Shortcut / Trap Note:**
+- Woman = Rohan's mother
 
 ---
 
-### Q5 — Pointing
-- **Step-by-Step Tree / Decode:** `"wife of my husband"` = Kavya herself; her daughter's brother = Kavya's **Son**
-- **Shortcut / Trap Note:** Instant self-reference cancel!
+### Q3 — Pointing — Ans: **(a)**
+
+**Steps:**
+- `"only son of my grandfather"` = woman's father = man's brother's father
+- same father
+- **Sister**
+
+**Shortcut / Trap Note:**
+- Both share same father
 
 ---
 
-### Q6 — Pointing
-- **Step-by-Step Tree / Decode:** `"father of my uncle"` = grandfather; his daughter = mother (or aunt); her son = **Brother** *(closest option)*
-- **Shortcut / Trap Note:** Standard RRB key assumes maternal/direct mother
+### Q4 — Pointing — Ans: **(b)**
+
+**Steps:**
+- `"only son of my grandfather"` = Arjun's father
+- his daughter = Arjun's **Sister**
+
+**Shortcut / Trap Note:**
+- `"only son of grandfather"` = father
 
 ---
 
-### Q7 — Pointing
-- **Step-by-Step Tree / Decode:** `"my brother's father"` = Suresh's father; his only daughter = Suresh's sister; her mother = Suresh's **Mother**
-- **Shortcut / Trap Note:** Simplify from `"my"` outward
+### Q5 — Pointing — Ans: **(a)**
+
+**Steps:**
+- `"wife of my husband"` = Kavya herself
+- her daughter's brother = Kavya's **Son**
+
+**Shortcut / Trap Note:**
+- Instant self-reference cancel!
 
 ---
 
-### Q8 — Pointing
-- **Step-by-Step Tree / Decode:** A's father's only son (A is male) = A himself; A is B's son's father → A is B's **Husband**
-- **Shortcut / Trap Note:** Male + `"only son of my father"` = self!
+### Q6 — Pointing — Ans: **(c)**
+
+**Steps:**
+- `"father of my uncle"` = grandfather
+- his daughter = mother (or aunt)
+- her son = **Brother** *(closest option)*
+
+**Shortcut / Trap Note:**
+- Standard RRB key assumes maternal/direct mother
 
 ---
 
-### Q9 — Pointing
-- **Step-by-Step Tree / Decode:** No sibling ⇒ `"my father's son"` = Vikram himself → Vikram is man's father → **His son's** photo
-- **Shortcut / Trap Note:** Classic famous trap — NOT his own!
+### Q7 — Pointing — Ans: **(d)**
+
+**Steps:**
+- `"my brother's father"` = Suresh's father
+- his only daughter = Suresh's sister
+- her mother = Suresh's **Mother**
+
+**Shortcut / Trap Note:**
+- Simplify from `"my"` outward
 
 ---
 
-### Q10 — Pointing
-- **Step-by-Step Tree / Decode:** `"my son's uncle"` = Kiran's brother; old man's son is Kiran's brother → old man is **Father**
-- **Shortcut / Trap Note:** Standard direct answer
+### Q8 — Pointing — Ans: **(d)**
+
+**Steps:**
+- A's father's only son (A is male) = A himself
+- A is B's son's father
+- A is B's **Husband**
+
+**Shortcut / Trap Note:**
+- Male + `"only son of my father"` = self!
 
 ---
 
-### Q11 — Pointing
-- **Step-by-Step Tree / Decode:** Only daughter of Shashank's son = granddaughter; her mother = Shashank's **Daughter-in-law**
-- **Shortcut / Trap Note:** Generation down + married to son
+### Q9 — Pointing — Ans: **(b)**
+
+**Steps:**
+- No sibling
+- `"my father's son"` = Vikram himself
+- Vikram is man's father
+- **His son's** photo
+
+**Shortcut / Trap Note:**
+- Classic famous trap — NOT his own!
 
 ---
 
-### Q12 — Pointing
-- **Step-by-Step Tree / Decode:** `"mother's husband"` = father; father's only grandson = Meena's **Son**
-- **Shortcut / Trap Note:** Meena has a son, no sibling w/ child
+### Q10 — Pointing — Ans: **(c)**
+
+**Steps:**
+- `"my son's uncle"` = Kiran's brother
+- old man's son is Kiran's brother
+- old man is **Father**
+
+**Shortcut / Trap Note:**
+- Standard direct answer
 
 ---
 
-### Q13 — Pointing
-- **Step-by-Step Tree / Decode:** `"only daughter of my mother"` = Priya herself → Priya is man's mother → **Mother**
-- **Shortcut / Trap Note:** Female speaker + `"only daughter"` = self!
+### Q11 — Pointing — Ans: **(a)**
+
+**Steps:**
+- Only daughter of Shashank's son = granddaughter
+- her mother = Shashank's **Daughter-in-law**
+
+**Shortcut / Trap Note:**
+- Generation down + married to son
 
 ---
 
-### Q14 — Pointing
-- **Step-by-Step Tree / Decode:** `"father's only daughter-in-law"` = Ravi's wife; her daughter = Ravi's **Daughter**
-- **Shortcut / Trap Note:** Ravi is only son & married
+### Q12 — Pointing — Ans: **(b)**
+
+**Steps:**
+- `"mother's husband"` = father
+- father's only grandson = Meena's **Son**
+
+**Shortcut / Trap Note:**
+- Meena has a son, no sibling w/ child
 
 ---
 
-### Q15 — Family Tree
-- **Step-by-Step Tree / Decode:** `A(+) — B(−) — C(+)` and `C | D` ⇒ `A` is father's brother of `D` → **Paternal Uncle**
-- **Shortcut / Trap Note:** Check `C` gender (`+` father) ⇒ paternal!
+### Q13 — Pointing — Ans: **(b)**
+
+**Steps:**
+- `"only daughter of my mother"` = Priya herself
+- Priya is man's mother
+- **Mother**
+
+**Shortcut / Trap Note:**
+- Female speaker + `"only daughter"` = self!
 
 ---
 
-### Q16 — Logic trap
-- **Step-by-Step Tree / Decode:** Not a son, yet `P` is father ⇒ `Q` must be **Daughter**
-- **Shortcut / Trap Note:** Simple classic 5-second logic
+### Q14 — Pointing — Ans: **(c)**
+
+**Steps:**
+- `"father's only daughter-in-law"` = Ravi's wife
+- her daughter = Ravi's **Daughter**
+
+**Shortcut / Trap Note:**
+- Ravi is only son & married
 
 ---
 
-### Q17 — Family Tree
-- **Step-by-Step Tree / Decode:** `A(−) | B(+) — C(−) = D(+)` ⇒ `A` is wife `C`'s mother → **Mother-in-law**
-- **Shortcut / Trap Note:** Draw `=` for marriage
+### Q15 — Family Tree — Ans: **(a)**
+
+**Steps:**
+- `A(+) — B(−) — C(+)` and `C | D`
+- `A` is father's brother of `D`
+- **Paternal Uncle**
+
+**Shortcut / Trap Note:**
+- Check `C` gender (`+` father) ⇒ paternal!
 
 ---
 
-### Q18 — Family Tree
-- **Step-by-Step Tree / Decode:** `N(+) = M(−) | Z(+) = Y` ⇒ `N` is spouse `Z`'s father → **Father-in-law**
-- **Shortcut / Trap Note:** `M` is wife of `N` ⇒ `N` is male!
+### Q16 — Logic trap — Ans: **(d)**
+
+**Steps:**
+- Not a son, yet `P` is father
+- `Q` must be **Daughter**
+
+**Shortcut / Trap Note:**
+- Simple classic 5-second logic
 
 ---
 
-### Q19 — Family Tree
-- **Step-by-Step Tree / Decode:** `B | (C(−) = E(+))` & `B | D(+)` ⇒ `D` is wife `C`'s brother → **Brother-in-law**
-- **Shortcut / Trap Note:** Ignore `A` completely — distractor!
+### Q17 — Family Tree — Ans: **(b)**
+
+**Steps:**
+- `A(−) | B(+) — C(−) = D(+)`
+- `A` is wife `C`'s mother
+- **Mother-in-law**
+
+**Shortcut / Trap Note:**
+- Draw `=` for marriage
 
 ---
 
-### Q20 — Family Tree
-- **Step-by-Step Tree / Decode:** `A`'s son is `D`'s brother; `C` is `D`'s sister ⇒ `C` is `A`'s daughter; `B` is `A`'s brother → **Paternal Uncle**
-- **Shortcut / Trap Note:** `A` and `B` are brothers ⇒ male
+### Q18 — Family Tree — Ans: **(a)**
+
+**Steps:**
+- `N(+) = M(−) | Z(+) = Y`
+- `N` is spouse `Z`'s father
+- **Father-in-law**
+
+**Shortcut / Trap Note:**
+- `M` is wife of `N` ⇒ `N` is male!
 
 ---
 
-### Q21 — Gender trap
-- **Step-by-Step Tree / Decode:** `M(−) | N(+) = O(−) — P(+) | Q(?)` ⇒ `Q`'s gender is **NOT given!** → **Cannot be determined**
-- **Shortcut / Trap Note:** Always check if gender of asked person is fixed!
+### Q19 — Family Tree — Ans: **(c)**
+
+**Steps:**
+- `B | (C(−) = E(+))` & `B | D(+)`
+- `D` is wife `C`'s brother
+- **Brother-in-law**
+
+**Shortcut / Trap Note:**
+- Ignore `A` completely — distractor!
 
 ---
 
-### Q22 — Family Tree
-- **Step-by-Step Tree / Decode:** `Z(+) = Y(−) | (K(+), N(?), X(?))` ⇒ **`N`'s gender is unknown!** So "`N` is brother of `X`" is not certain
-- **Shortcut / Trap Note:** Options `(a),(d),(b)` are 100% true
+### Q20 — Family Tree — Ans: **(b)**
+
+**Steps:**
+- `A`'s son is `D`'s brother
+- `C` is `D`'s sister
+- `C` is `A`'s daughter
+- `B` is `A`'s brother
+- **Paternal Uncle**
+
+**Shortcut / Trap Note:**
+- `A` and `B` are brothers ⇒ male
 
 ---
 
-### Q23 — Family Tree
-- **Step-by-Step Tree / Decode:** `E(+) = D(−) | B(+) = C(−) | (A, F(−))` ⇒ `C` is **Mother** of `A`
-- **Shortcut / Trap Note:** 2 couples: `(D,E)` and `(B,C)`
+### Q21 — Gender trap — Ans: **(d)**
+
+**Steps:**
+- `M(−) | N(+) = O(−) — P(+) | Q(?)`
+- `Q`'s gender is **NOT given!**
+- **Cannot be determined**
+
+**Shortcut / Trap Note:**
+- Always check if gender of asked person is fixed!
 
 ---
 
-### Q24 — Family Tree
-- **Step-by-Step Tree / Decode:** `E(−) | D(+) | C(−) | (A(−), B)` ⇒ `A` is daughter's daughter of `D` → **Granddaughter**
-- **Shortcut / Trap Note:** 2 generations down + female `A`
+### Q22 — Family Tree — Ans: **(c)**
+
+**Steps:**
+- `Z(+) = Y(−) | (K(+), N(?), X(?))`
+- **`N`'s gender is unknown!** So "`N` is brother of `X`" is not certain
+
+**Shortcut / Trap Note:**
+- Options `(a),(d),(b)` are 100% true
 
 ---
 
-### Q25 — Family Tree
-- **Step-by-Step Tree / Decode:** `R(−) | (S, T(−) = U(+))` ⇒ `R` is wife's mother → **Mother-in-law**
-- **Shortcut / Trap Note:** Instant 2-line tree
+### Q23 — Family Tree — Ans: **(c)**
+
+**Steps:**
+- `E(+) = D(−) | B(+) = C(−) | (A, F(−))`
+- `C` is **Mother** of `A`
+
+**Shortcut / Trap Note:**
+- 2 couples: `(D,E)` and `(B,C)`
 
 ---
 
-### Q26 — Family Tree
-- **Step-by-Step Tree / Decode:** `D(+) = A(−) — B(−) | C` ⇒ `D` is husband of mother `B`'s sister `A` → **Maternal Uncle**
-- **Shortcut / Trap Note:** Husband of mother's sister = maternal uncle
+### Q24 — Family Tree — Ans: **(a)**
+
+**Steps:**
+- `E(−) | D(+) | C(−) | (A(−), B)`
+- `A` is daughter's daughter of `D`
+- **Granddaughter**
+
+**Shortcut / Trap Note:**
+- 2 generations down + female `A`
 
 ---
 
-### Q27 — Coded
-- **Step-by-Step Tree / Decode:** `P(+) | Q(−) — R(+) — S` ⇒ `P` is father of `S` → **Father**
-- **Shortcut / Trap Note:** Note: `Q, R, S` are siblings (same row!)
+### Q25 — Family Tree — Ans: **(b)**
+
+**Steps:**
+- `R(−) | (S, T(−) = U(+))`
+- `R` is wife's mother
+- **Mother-in-law**
+
+**Shortcut / Trap Note:**
+- Instant 2-line tree
 
 ---
 
-### Q28 — Coded
-- **Step-by-Step Tree / Decode:** `A(−) | B(+) — C(+) | D` ⇒ `A` is father `C`'s mother → **Paternal Grandmother**
-- **Shortcut / Trap Note:** Track side of `C` (`+` male ⇒ paternal!)
+### Q26 — Family Tree — Ans: **(b)**
+
+**Steps:**
+- `D(+) = A(−) — B(−) | C`
+- `D` is husband of mother `B`'s sister `A`
+- **Maternal Uncle**
+
+**Shortcut / Trap Note:**
+- Husband of mother's sister = maternal uncle
 
 ---
 
-### Q29 — Coded
-- **Step-by-Step Tree / Decode:** `M(+) — N(−) | P(−) — Q` ⇒ `M` is mother `N`'s brother → **Maternal Uncle**
-- **Shortcut / Trap Note:** `N` is female (`−`) ⇒ maternal!
+### Q27 — Coded — Ans: **(a)**
+
+**Steps:**
+- `P(+) | Q(−) — R(+) — S`
+- `P` is father of `S`
+- **Father**
+
+**Shortcut / Trap Note:**
+- Note: `Q, R, S` are siblings (same row!)
 
 ---
 
-### Q30 — Coded
-- **Step-by-Step Tree / Decode:** `K(−) — L(−) | M(+) | N` ⇒ `K` is mother `L`'s sister → **Maternal Aunt**
-- **Shortcut / Trap Note:** Shortcut: gen gap = +1, `K` female (`−`)
+### Q28 — Coded — Ans: **(c)**
+
+**Steps:**
+- `A(−) | B(+) — C(+) | D`
+- `A` is father `C`'s mother
+- **Paternal Grandmother**
+
+**Shortcut / Trap Note:**
+- Track side of `C` (`+` male ⇒ paternal!)
 
 ---
 
-### Q31 — Coded reverse
-- **Step-by-Step Tree / Decode:** `P × Q + R` ⇒ `P(+)` brother of `Q(+)` father of `R` → **Paternal Uncle**
-- **Shortcut / Trap Note:** Eliminate `(a)` (`P` female), `(c)` (maternal), `(b)` (`P` father!)
+### Q29 — Coded — Ans: **(b)**
+
+**Steps:**
+- `M(+) — N(−) | P(−) — Q`
+- `M` is mother `N`'s brother
+- **Maternal Uncle**
+
+**Shortcut / Trap Note:**
+- `N` is female (`−`) ⇒ maternal!
 
 ---
 
-### Q32 — Coded reverse
-- **Step-by-Step Tree / Decode:** `M − N − T` ⇒ `M(−)` mother of `N(−)` mother of `T` → **Maternal Grandmother**
-- **Shortcut / Trap Note:** Gen gap = +2 (`−` + `−`), eliminate `(d),(b)` immediately
+### Q30 — Coded — Ans: **(d)**
+
+**Steps:**
+- `K(−) — L(−) | M(+) | N`
+- `K` is mother `L`'s sister
+- **Maternal Aunt**
+
+**Shortcut / Trap Note:**
+- Shortcut: gen gap = +1, `K` female (`−`)
 
 ---
 
-### Q33 — Coded
-- **Step-by-Step Tree / Decode:** `X(+) | Y(−) — Z(−) | W` ⇒ `Y` is mother `Z`'s sister → **Maternal Aunt**
-- **Shortcut / Trap Note:** Ignore `X` — not needed!
+### Q31 — Coded reverse — Ans: **(d)**
+
+**Steps:**
+- `P × Q + R`
+- `P(+)` brother of `Q(+)` father of `R`
+- **Paternal Uncle**
+
+**Shortcut / Trap Note:**
+- Eliminate `(a)` (`P` female), `(c)` (maternal), `(b)` (`P` father!)
 
 ---
 
-### Q34 — Coded
-- **Step-by-Step Tree / Decode:** `P(+) | (Q(+) = R(−))` ⇒ `P` is son of `Q` & `R` → **Son**
-- **Shortcut / Trap Note:** Couple's son = son of both!
+### Q32 — Coded reverse — Ans: **(a)**
+
+**Steps:**
+- `M − N − T`
+- `M(−)` mother of `N(−)` mother of `T`
+- **Maternal Grandmother**
+
+**Shortcut / Trap Note:**
+- Gen gap = +2 (`−` + `−`), eliminate `(d),(b)` immediately
 
 ---
 
-### Q35 — Coded
-- **Step-by-Step Tree / Decode:** `A(−) | (B(−) = C(+))` ⇒ `C` is husband of mother `B` → **Father**
-- **Shortcut / Trap Note:** Eliminate `(c),(b),(d)` cleanly
+### Q33 — Coded — Ans: **(c)**
+
+**Steps:**
+- `X(+) | Y(−) — Z(−) | W`
+- `Y` is mother `Z`'s sister
+- **Maternal Aunt**
+
+**Shortcut / Trap Note:**
+- Ignore `X` — not needed!
 
 ---
 
-### Q36 — Coded
-- **Step-by-Step Tree / Decode:** `P(+) | (Q(−) = R(+)) | S` ⇒ `P` is son of `R` who is son of `S` → **Grandson**
-- **Shortcut / Trap Note:** 2 generations down + `P(+)`
+### Q34 — Coded — Ans: **(c)**
+
+**Steps:**
+- `P(+) | (Q(+) = R(−))`
+- `P` is son of `Q` & `R`
+- **Son**
+
+**Shortcut / Trap Note:**
+- Couple's son = son of both!
 
 ---
 
-### Q37 — Coded
-- **Step-by-Step Tree / Decode:** `D(−) | (E(+) = F(−))` ⇒ `F` is wife of father `E` → **Mother**
-- **Shortcut / Trap Note:** `E @ F` makes `F` female
+### Q35 — Coded — Ans: **(a)**
+
+**Steps:**
+- `A(−) | (B(−) = C(+))`
+- `C` is husband of mother `B`
+- **Father**
+
+**Shortcut / Trap Note:**
+- Eliminate `(c),(b),(d)` cleanly
 
 ---
 
-### Q38 — Coded
-- **Step-by-Step Tree / Decode:** `G(+) | H(−) | (J(+) = K(−))` ⇒ `G` is daughter's son of `K` → **Grandson**
-- **Shortcut / Trap Note:** 2 generations down + `G(+)`
+### Q36 — Coded — Ans: **(c)**
+
+**Steps:**
+- `P(+) | (Q(−) = R(+)) | S`
+- `P` is son of `R` who is son of `S`
+- **Grandson**
+
+**Shortcut / Trap Note:**
+- 2 generations down + `P(+)`
 
 ---
 
-### Q39 — Coded reverse
-- **Step-by-Step Tree / Decode:** `X # Y $ Z` ⇒ `X(−)` is wife of `Y(+)` who is son of `Z` → **Daughter-in-law**
-- **Shortcut / Trap Note:** Check gender: `X` must be female (`#`/`%`)! Kills `(b),(a)`
+### Q37 — Coded — Ans: **(d)**
+
+**Steps:**
+- `D(−) | (E(+) = F(−))`
+- `F` is wife of father `E`
+- **Mother**
+
+**Shortcut / Trap Note:**
+- `E @ F` makes `F` female
 
 ---
 
-### Q40 — Coded
-- **Step-by-Step Tree / Decode:** `R(−) | S(+) | T` ⇒ `R` is son's daughter of `T` → **Granddaughter**
-- **Shortcut / Trap Note:** 2 gen down + `R(−)`
+### Q38 — Coded — Ans: **(d)**
+
+**Steps:**
+- `G(+) | H(−) | (J(+) = K(−))`
+- `G` is daughter's son of `K`
+- **Grandson**
+
+**Shortcut / Trap Note:**
+- 2 generations down + `G(+)`
 
 ---
 
-### Q41 — Mini-set
-- **Step-by-Step Tree / Decode:** `C` is father (not mother) ⇒ married **`A` is Mother** (`A(−) = C(+)`)
-- **Shortcut / Trap Note:** Pair `A(−)` & `C(+)`
+### Q39 — Coded reverse — Ans: **(d)**
+
+**Steps:**
+- `X # Y $ Z`
+- `X(−)` is wife of `Y(+)` who is son of `Z`
+- **Daughter-in-law**
+
+**Shortcut / Trap Note:**
+- Check gender: `X` must be female (`#`/`%`)! Kills `(b),(a)`
 
 ---
 
-### Q42 — Mini-set
-- **Step-by-Step Tree / Decode:** Males: **`C, E, B, F`** = **`4`**; Females: `A, D` = `2`
-- **Shortcut / Trap Note:** Double-check every single letter!
+### Q40 — Coded — Ans: **(d)**
+
+**Steps:**
+- `R(−) | S(+) | T`
+- `R` is son's daughter of `T`
+- **Granddaughter**
+
+**Shortcut / Trap Note:**
+- 2 gen down + `R(−)`
 
 ---
 
-### Q43 — Mini-set
-- **Step-by-Step Tree / Decode:** `E(+) — C(+) | F(+)` ⇒ `F` is brother's son of `E` → **Nephew**
-- **Shortcut / Trap Note:** Male child of brother = nephew
+### Q41 — Mini-set — Ans: **(d)**
+
+**Steps:**
+- `C` is father (not mother)
+- married **`A` is Mother** (`A(−) = C(+)`)
+
+**Shortcut / Trap Note:**
+- Pair `A(−)` & `C(+)`
 
 ---
 
-### Q44 — Mini-set
-- **Step-by-Step Tree / Decode:** `P | T(+) = S(−) | (Q(−), R)` ⇒ `T` is **Husband** of `S`
-- **Shortcut / Trap Note:** `"only son of P"` + `S` daughter-in-law of `P`
+### Q42 — Mini-set — Ans: **(a)**
+
+**Steps:**
+- Males: **`C, E, B, F`** = **`4`**
+- Females: `A, D` = `2`
+
+**Shortcut / Trap Note:**
+- Double-check every single letter!
 
 ---
 
-### Q45 — Mini-set
-- **Step-by-Step Tree / Decode:** `R`'s gender is **NOT specified** (only `Q` is sister of `R`!) → **Cannot be determined**
-- **Shortcut / Trap Note:** Classic exam trap — never assume `R` is male!
+### Q43 — Mini-set — Ans: **(a)**
+
+**Steps:**
+- `E(+) — C(+) | F(+)`
+- `F` is brother's son of `E`
+- **Nephew**
+
+**Shortcut / Trap Note:**
+- Male child of brother = nephew
 
 ---
 
-### Q46 — Mini-set
-- **Step-by-Step Tree / Decode:** `Q` is sister of `R`, `S` is mother of `R` → `Q` is **Daughter** of `S`
-- **Shortcut / Trap Note:** Confirmed female (`sister`)
+### Q44 — Mini-set — Ans: **(a)**
+
+**Steps:**
+- `P | T(+) = S(−) | (Q(−), R)`
+- `T` is **Husband** of `S`
+
+**Shortcut / Trap Note:**
+- `"only son of P"` + `S` daughter-in-law of `P`
 
 ---
 
-### Q47 — Trap
-- **Step-by-Step Tree / Decode:** `R(−) = T(+) | (P(+), Q(+), S(−))` ⇒ `R` is mother, so spouse `T` must be **Father**
-- **Shortcut / Trap Note:** `P` shares parents `R` and `T`
+### Q45 — Mini-set — Ans: **(c)**
+
+**Steps:**
+- `R`'s gender is **NOT specified** (only `Q` is sister of `R`!)
+- **Cannot be determined**
+
+**Shortcut / Trap Note:**
+- Classic exam trap — never assume `R` is male!
 
 ---
 
-### Q48 — Trap
-- **Step-by-Step Tree / Decode:** `A(+) | B(−) = D(+) | C` (since `B` has no sister, `A`'s son-in-law `D` must be `B`'s husband!) → **Father**
-- **Shortcut / Trap Note:** `"no sister"` locks `D` to `B`
+### Q46 — Mini-set — Ans: **(b)**
+
+**Steps:**
+- `Q` is sister of `R`, `S` is mother of `R`
+- `Q` is **Daughter** of `S`
+
+**Shortcut / Trap Note:**
+- Confirmed female (`sister`)
 
 ---
 
-### Q49 — Trap
-- **Step-by-Step Tree / Decode:** `(P(−) = O(+)) | (M(−), N, Q(?))` ⇒ `Q`'s gender unknown → **Son or Daughter**
-- **Shortcut / Trap Note:** Both `P` & `O` are parents of `M, N, Q`
+### Q47 — Trap — Ans: **(b)**
+
+**Steps:**
+- `R(−) = T(+) | (P(+), Q(+), S(−))`
+- `R` is mother, so spouse `T` must be **Father**
+
+**Shortcut / Trap Note:**
+- `P` shares parents `R` and `T`
 
 ---
 
-### Q50 — Pointing
-- **Step-by-Step Tree / Decode:** `"husband's mother's only son"` = Sunita's husband himself! His son = Sunita's **Son** → Sunita is **Mother**
-- **Shortcut / Trap Note:** Simplify `"mother's only son"` = husband!
+### Q48 — Trap — Ans: **(d)**
+
+**Steps:**
+- `A(+) | B(−) = D(+) | C` (since `B` has no sister, `A`'s son-in-law `D` must be `B`'s husband!)
+- **Father**
+
+**Shortcut / Trap Note:**
+- `"no sister"` locks `D` to `B`
+
+---
+
+### Q49 — Trap — Ans: **(b)**
+
+**Steps:**
+- `(P(−) = O(+)) | (M(−), N, Q(?))`
+- `Q`'s gender unknown
+- **Son or Daughter**
+
+**Shortcut / Trap Note:**
+- Both `P` & `O` are parents of `M, N, Q`
+
+---
+
+### Q50 — Pointing — Ans: **(c)**
+
+**Steps:**
+- `"husband's mother's only son"` = Sunita's husband himself! His son = Sunita's **Son**
+- Sunita is **Mother**
+
+**Shortcut / Trap Note:**
+- Simplify `"mother's only son"` = husband!
