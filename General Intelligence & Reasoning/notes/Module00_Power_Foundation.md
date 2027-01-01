@@ -130,18 +130,42 @@
 
 ---
 
-## 7. Extra Pocket Formulas (Used Across Multiple Chapters)
+## 7. Frequently Asked Pythagorean Triplets (Directions & Maths)
 
-- **Most Common Pythagorean Triples (for Directions shortest distance):**
-  `3–4–5` | `6–8–10` | `5–12–13` | `8–15–17` | `7–24–25` | `9–40–41` | `20–21–29`
+> **Used directly in Directions (shortest distance) & Maths!** Memorize the **8 base triplets** + their multiples to avoid `√(a² + b²)` calculation completely.
+
+| Base Triplet (`a² + b² = c²`) | Common Exam Multiples (`×2, ×3, ×4, ×5`) |
+| :---: | :--- |
+| **`3 – 4 – 5`** *(Most Repeated!)* | `6-8-10`, `9-12-15`, `12-16-20`, `15-20-25`, `18-24-30`, `21-28-35`, `24-32-40` |
+| **`5 – 12 – 13`** | `10-24-26`, `15-36-39` |
+| **`7 – 24 – 25`** | `14-48-50` |
+| **`8 – 15 – 17`** | `16-30-34` |
+| **`9 – 40 – 41`** | — |
+| **`11 – 60 – 61`** | — |
+| **`12 – 35 – 37`** | — |
+| **`20 – 21 – 29`** | — |
+
+### Instant Memory Generator Formulas (Zero Cramming!)
+- **If smallest side `a` is ODD (`≥ 3`):** `(a, (a²−1)/2, (a²+1)/2)`
+  - Example: `a = 5` → `5, (25−1)/2, (25+1)/2` = **`5, 12, 13`**
+  - Example: `a = 7` → **`7, 24, 25`** | `a = 9` → **`9, 40, 41`** | `a = 11` → **`11, 60, 61`**
+- **If smallest side `a` is EVEN (`≥ 4`):** `(a, (a/2)²−1, (a/2)²+1)`
+  - Example: `a = 8` → `8, 16−1, 16+1` = **`8, 15, 17`**
+  - Example: `a = 12` → `12, 36−1, 36+1` = **`12, 35, 37`**
+
+---
+
+## 8. Extra Pocket Formulas (Used Across Multiple Chapters)
+
 - **BODMAS Priority:** **B**rackets → **O**rders (powers/roots) → **D**ivision → **M**ultiplication → **A**ddition → **S**ubtraction
 - **Clock Quick Numbers:** Minute hand = `6°/min` | Hour hand = `0.5°/min` | Angle = `|30H − 5.5M|`
 
 ---
 
-## 8. Daily 3-Minute Self-Drill Checklist (Close Notes & Say Aloud!)
+## 9. Daily 3-Minute Self-Drill Checklist (Close Notes & Say Aloud!)
 
 1. Pick any **10 random letters** → say forward value + reverse value + opposite pair in `< 20 sec`.
 2. Recite **squares 13² to 29²** randomly (not in order!).
 3. Recite **cubes 6³ to 15³**.
 4. Spot primes: quickly test `51, 53, 57, 59, 87, 89, 91, 97`.
+5. Recall the **8 base Pythagorean triplets**: `3-4-5`, `5-12-13`, `7-24-25`, `8-15-17`, `9-40-41`, `11-60-61`, `12-35-37`, `20-21-29`.

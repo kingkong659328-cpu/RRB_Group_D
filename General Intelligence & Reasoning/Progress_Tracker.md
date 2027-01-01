@@ -30,7 +30,7 @@
 | **8** | **Mod 7: Venn Diagrams** | **1–2** | Easy | • 3-circle logical templates<br>• Data-based counting (`only`, `at least 2`) | `PENDING` | — | — |
 | **9** | **Mod 8: Syllogism** | **2–3** | Moderate | • 2 & 3 stmts, Either–Or<br>• Possibility, *"Only a few"* basic | `PENDING` | — | — |
 | **10** | **Mod 9: Blood Relations** | **1–2** | Easy–Mod | • Pointing/Photo, Family Tree<br>• **Coded Relations**, Gender-trap | `DONE` | [Mod 9](notes/Module09_Blood_Relations.md) | **50/50** *(100% acc; speed to improve)* |
-| **11** | **Mod 10: Directions & Distance** | **1–2** | Easy–Mod | • L–R cancel, Pythagoras shortest dist<br>• Degrees, Shadow, Renamed, Clock, Coded | `50Q READY — TODAY` | [Mod 10](notes/Module10_Directions_and_Distance.md) | — |
+| **11** | **Mod 10: Directions & Distance** | **1–2** | Easy–Mod | • L–R cancel, Pythagoras shortest dist<br>• Degrees, Shadow, Renamed, Clock, Coded | `DONE` | [Mod 10](notes/Module10_Directions_and_Distance.md) | **45/50** *(90%; review Q37–40 & Q50)* |
 | **12** | **Mod 11: Order, Ranking, Jumbling & Alphabet Test** | **1–2** | Easy | • `L+R-1`, Overlap, Interchange, Compare<br>• Dictionary, Jumbling, Word form, Letter pairs | `PENDING` | — | — |
 | **13** | **Mod 12: Inequalities** | **0–2** | Easy | • Direct gate trick, Either–Or, Coded basic | `PENDING` | — | — |
 | **14** | **Mod 13: Seating Arrangement & Puzzles** | **2–4** | Moderate | • Linear (1/2 row), Circular, Square<br>• **Floor / Box / Day Puzzles** | `PENDING` | — | — |
